@@ -1,0 +1,182 @@
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+90 items to run (0 already in notools_gemini-2-5-flash_r1.jsonl), model gemini-2.5-flash
+T01-02      1.0s tools= 0 errs=0 tokens=70/147 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T01-04      1.0s tools= 0 errs=0 tokens=68/159 
+T01-03      1.0s tools= 0 errs=0 tokens=71/142 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T01-01      1.5s tools= 0 errs=0 tokens=73/269 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T03-02      1.0s tools= 0 errs=0 tokens=80/149 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T01-05      1.1s tools= 0 errs=0 tokens=72/191 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T03-03      1.0s tools= 0 errs=0 tokens=67/176 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T03-01      2.1s tools= 0 errs=0 tokens=65/404 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T03-04      1.2s tools= 0 errs=0 tokens=79/248 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T03-05      1.7s tools= 0 errs=0 tokens=76/361 
+T04-02      0.7s tools= 0 errs=0 tokens=62/93 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T04-01      1.8s tools= 0 errs=0 tokens=63/380 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T04-03      1.4s tools= 0 errs=0 tokens=61/251 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T04-04      1.9s tools= 0 errs=0 tokens=65/444 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T05-02      1.1s tools= 0 errs=0 tokens=57/185 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T05-01      1.7s tools= 0 errs=0 tokens=61/357 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T04-05      2.5s tools= 0 errs=0 tokens=61/500 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T05-03      1.2s tools= 0 errs=0 tokens=60/249 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T06-01      0.8s tools= 0 errs=0 tokens=76/89 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T05-04      1.8s tools= 0 errs=0 tokens=60/430 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T05-05      1.5s tools= 0 errs=0 tokens=56/303 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T06-02      0.8s tools= 0 errs=0 tokens=85/68 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-01      1.1s tools= 0 errs=0 tokens=93/207 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T06-05      1.6s tools= 0 errs=0 tokens=85/364 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T06-04      1.6s tools= 0 errs=0 tokens=87/379 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T06-03      2.3s tools= 0 errs=0 tokens=67/568 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-02      1.5s tools= 0 errs=0 tokens=90/288 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-05      1.2s tools= 0 errs=0 tokens=72/207 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-04      1.6s tools= 0 errs=0 tokens=100/330 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-03      1.7s tools= 0 errs=0 tokens=98/405 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-06      0.8s tools= 0 errs=0 tokens=102/122 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-07      1.0s tools= 0 errs=0 tokens=98/169 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-08      1.3s tools= 0 errs=0 tokens=105/249 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-09      1.4s tools= 0 errs=0 tokens=99/260 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T07-10      1.1s tools= 0 errs=0 tokens=88/246 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T08-01      1.0s tools= 0 errs=0 tokens=62/184 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T08-03      0.9s tools= 0 errs=0 tokens=62/95 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T08-02      1.1s tools= 0 errs=0 tokens=60/169 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T08-04      1.0s tools= 0 errs=0 tokens=69/188 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T08-05      1.1s tools= 0 errs=0 tokens=63/177 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T10-01      0.8s tools= 0 errs=0 tokens=59/107 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T10-03      1.2s tools= 0 errs=0 tokens=61/210 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T11-01      1.0s tools= 0 errs=0 tokens=60/134 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T10-04      2.3s tools= 0 errs=0 tokens=58/581 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T11-02      1.0s tools= 0 errs=0 tokens=63/138 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T10-02      3.4s tools= 0 errs=0 tokens=60/774 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T10-05      2.8s tools= 0 errs=0 tokens=63/628 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T11-03      1.2s tools= 0 errs=0 tokens=64/179 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T11-04      1.1s tools= 0 errs=0 tokens=66/178 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T11-05      1.1s tools= 0 errs=0 tokens=54/147 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T12-01      2.0s tools= 0 errs=0 tokens=50/462 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T12-02      1.6s tools= 0 errs=0 tokens=50/361 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T12-03      1.7s tools= 0 errs=0 tokens=53/348 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T12-04      1.6s tools= 0 errs=0 tokens=53/367 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T12-05      1.3s tools= 0 errs=0 tokens=52/305 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T13-01      2.3s tools= 0 errs=0 tokens=57/582 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T13-04      2.0s tools= 0 errs=0 tokens=56/480 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T13-03      3.0s tools= 0 errs=0 tokens=61/644 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T13-02      3.2s tools= 0 errs=0 tokens=58/800 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T14-02      0.9s tools= 0 errs=0 tokens=64/100 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T13-05      2.2s tools= 0 errs=0 tokens=59/544 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T14-01      1.6s tools= 0 errs=0 tokens=67/332 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T14-03      1.4s tools= 0 errs=0 tokens=73/319 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T14-05      0.8s tools= 0 errs=0 tokens=75/139 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T14-04      1.0s tools= 0 errs=0 tokens=71/139 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-02      1.2s tools= 0 errs=0 tokens=63/299 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-01      1.4s tools= 0 errs=0 tokens=64/344 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-03      1.5s tools= 0 errs=0 tokens=72/392 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-04      1.5s tools= 0 errs=0 tokens=70/394 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-05      1.6s tools= 0 errs=0 tokens=70/381 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-06      1.9s tools= 0 errs=0 tokens=74/409 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-07      1.5s tools= 0 errs=0 tokens=68/317 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-08      1.7s tools= 0 errs=0 tokens=66/416 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T16-01      0.7s tools= 0 errs=0 tokens=65/68 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-09      1.7s tools= 0 errs=0 tokens=68/407 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T16-02      1.0s tools= 0 errs=0 tokens=60/123 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T16-03      0.8s tools= 0 errs=0 tokens=66/135 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T15-10      2.0s tools= 0 errs=0 tokens=69/511 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T16-05      0.9s tools= 0 errs=0 tokens=62/84 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T16-04      1.1s tools= 0 errs=0 tokens=61/135 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T17-01      1.0s tools= 0 errs=0 tokens=58/167 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T17-02      0.7s tools= 0 errs=0 tokens=62/60 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T17-03      0.9s tools= 0 errs=0 tokens=59/152 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T17-04      1.0s tools= 0 errs=0 tokens=71/151 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T18-01      1.1s tools= 0 errs=0 tokens=73/200 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T17-05      1.4s tools= 0 errs=0 tokens=60/296 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T18-02      1.0s tools= 0 errs=0 tokens=71/158 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T18-03      1.2s tools= 0 errs=0 tokens=64/185 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T18-05      1.0s tools= 0 errs=0 tokens=70/133 
+Warning: there are non-text parts in the response: ['thought_signature'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+T18-04      1.4s tools= 0 errs=0 tokens=66/137 
+-> ./eval/output/runs/table2/notools_gemini-2-5-flash_r1.jsonl

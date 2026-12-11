@@ -1,0 +1,69 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+To determine the mean summer (JJA) maximum near-surface air temperature in Phoenix for 2070 under SSP3-7.0, you must extract and average daily tasmax values from regional or global climate model simulations using available ESGF datasets [T1] [T6] [T7].
+
+### Climate-Model Side
+- **Regional Climate Models (RCMs):** Three RCMs cover Phoenix: CRCM5, HIRHAM5, and REMO2015 [T1]. 
+- **Global Climate Models (GCMs):** 34 CMIP6 models produce `tasmax` under `ssp370` [T4], with 614 matching dataset records across multiple realization members (e.g., UKESM1-0-LL, EC-Earth3, MPI-ESM1-2-LR) [T6]. 
+- **File Availability:** Specific simulation files like UKESM1-0-LL (`r13i1p1f2` and `r14i1p1f2`) cover the 2050–2099 timeframe in four NetCDF files totaling 3.4 GB [T7].
+
+### Observation Side
+- **Location Entity:** Phoenix is recognized as a City entity in ClimatePub4KG [T0]. 
+- **Variable:** Daily Maximum Near-Surface Air Temperature (`tasmax`) [T2].
+
+### Connection & Limitations
+- **Join Keys & Linkages:** ClimatePub4kg links Phoenix to RCM domains [T1], while ESGF provides CMIP6 ScenarioMIP model simulations for `ssp370` [T6]. 
+- **Limitations:** CORDEX regional datasets in ESGF are currently cataloged under RCP8.5 rather than SSP3-7.0 [T5], meaning SSP3-7.0 queries rely directly on CMIP6 GCM outputs [T6].
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+Determining the exact number of days with a daily maximum temperature (`tasmax`) above 35 °C in Dhaka for the year 2050 under the SSP2-4.5 scenario requires downloading and post-processing daily netCDF data files, as metadata catalogs provide model availability rather than pre-calculated threshold exceedance counts [T0] [T1] [T2] [T3] [T4] [T5] [T6].
+
+### Climate-Model Side
+- ClimatePub4KG links the city of Dhaka [T0] to six regional climate models (CCLM5-0-2, COSMO-crCLIM-v1-1, HIRHAM5, REMO2009, REMO2015, and RegCM4-4) across CORDEX domains such as EAS-44, WAS-22, WAS-44, and CAS-22 [T1].
+- Global CMIP6 simulations on ESGF provide daily maximum near-surface air temperature (`tasmax`) under the `ssp245` experiment [T3] [T6]. There are 827 matching dataset records (including replica copies) across multiple global models (e.g., EC-Earth3, CanESM5, MPI-ESM1-2-LR, HadGEM3-GC31-LL, UKESM1-0-LL) [T6].
+
+### Observation Side
+- The knowledge graph and ESGF queries focus entirely on climate model simulations and projections rather than station-based observational threshold counts for Dhaka [T0] [T1] [T2] [T3] [T4] [T5] [T6].
+
+### Connection and Limitations
+- **Join Keys & Linkages:** ClimatePub4KG links Dhaka (`region = Dhaka`) to RCMs covering regional domains [T1], while ESGF provides global GCM datasets matching variable `tasmax` and experiment `ssp245` [T6]. 
+- **Limitations:** Direct CORDEX archive queries for `tasmax` under `ssp245` over Dhaka's RCM domains yielded 0 datasets in this search scope [T4]. Furthermore, ESGF metadata records are global and model-level rather than point-specific for Dhaka, meaning exact daily threshold frequencies require local spatial extraction and post-processing of underlying files [T6].
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+While the knowledge graph and ESGF archives do not store pre-calculated numerical forecast values for Cape Town in 2045 under SSP5-8.5, they provide extensive simulation datasets and model outputs (precipitation variable `pr`, experiment `ssp585`) necessary to compute this projection [T0] [T1] [T2] [T5]. To obtain the specific total, netCDF files from the available global and regional datasets must be accessed and spatially averaged for the year 2045.
+
+### Climate-Model Side
+- **CMIP6 Models:** 40 global climate models produce precipitation (`pr`) under the `ssp585` scenario, backed by 39 models with matching ESGF datasets totaling 1,517 records across models like CanESM5, MPI-ESM1-2-LR, and CESM2 [T5] [T6] [T7].
+- **CORDEX Regional Models:** 7 regional models cover Cape Town for precipitation (CCLM4-8-17, CCLM4-8-17-CLM3-5, CRCM5, HIRHAM5, RACMO22T, REMO2009, REMO2015) [T3], with 37 corresponding CORDEX datasets available under the high-end `rcp85` scenario [T4].
+
+### Observation Side
+- **Entities & Variables:** Cape Town is represented as a City entity in ClimatePub4KG [T0], and precipitation is tracked via multiple variables including standard precipitation `pr` and bioclimatic annual precipitation `BIO12` [T1].
+
+### How They Connect
+- **Merged Links & Join Keys:** ClimatePub4KG links Cape Town to regional climate models via spatial coverage relationships (COVERS_REGION) and links variables like `pr` to experiments such as `ssp585` [T2] [T3]. ESGF datasets connect through matching variable IDs (`pr`), experiment IDs (`ssp585`/`rcp85`), and model identifiers (`source_id` / `rcm_name`) [T4] [T6].
+
+### Limitations
+The knowledge graph provides dataset references rather than end-user numerical values, CORDEX datasets are global/domain-level rather than point-specific to Cape Town, and links span model-level metadata rather than specific run-level downscaling parameters [T4] [T7].
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+Determining the specific September mean Arctic sea-ice extent in 2040 under the ssp126 scenario requires querying or analyzing the underlying simulation NetCDF files, as metadata catalogs store file references rather than computed projections [T6]. However, relevant model experiments and dataset availability have been indexed for variables like sea-ice volume (`sivol`) and sea-ice area fraction (`sic`) [T1] [T3].
+
+- **Climate Model Side**: ClimatePub4KG identifies 28 models producing the sea-ice volume variable (`sivol`) under the `ssp126` scenario (including `UKESM1-0-LL`, `MPI-ESM1-2-LR`, `IPSL-CM6A-LR`, `CNRM-CM6-1`, and `ACCESS-CM2`) [T3].
+- **Observation Side**: ESGF provides matching CMIP6 monthly sea-ice simulation datasets (`SImon` table) under `ssp126`, with 99 total dataset records across models such as `MPI-ESM1-2-LR` (50 records), `UKESM1-0-LL` (16 records), `CNRM-CM6-1` (12 records), `IPSL-CM6A-LR` (8 records), `ACCESS-CM2` (10 records), `MPI-ESM1-2-HR` (2 records), and `CMCC-ESM2` (1 record) [T4] [T5].
+- **How They Connect**: ClimatePub4KG links models to variable and experiment IDs (joining `source_id`, `variable_id`, and `ssp126`), which cross-reference directly with ESGF dataset queries for table `SImon` [T3] [T4]. 
+
+*Limitations*: Dataset-usage links are sparse, and specific numerical values for September 2040 require downloading or accessing file objects (e.g., `sivol_SImon_UKESM1-0-LL_ssp126_r10i1p1f2_gn_201501-204912.nc`) via OPeNDAP or HTTP endpoints [T6].
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+Exact statistical percentiles such as the 99th-percentile daily near-surface wind speed for 2080 under RCP8.5 are not pre-calculated in the metadata; instead, users must download and analyze the underlying time-series NetCDF files from available CORDEX regional climate model datasets [T5] [T6].
+
+### Climate-Model Side
+- **Models & Domains:** 18 regional climate models cover Germany (e.g., REMO2015, HIRHAM5, RACMO22E, CCLM4-8-17) on CORDEX domains like EUR-11 and EUR-22 [T4].
+- **Datasets:** ESGF holds 58 CORDEX datasets for near-surface wind speed (`sfcWind`) [T5] and 94 datasets for eastward near-surface wind (`uas`) under RCP8.5 [T6].
+
+### Observation Side
+- **Entities:** Hamburg is recognized as a City entity in the knowledge graph [T0], and wind variables like `sfcWind` (near-surface wind speed) and `uas` (eastward near-surface wind) are cataloged [T1].
+- **Limitations:** Direct city-level COVERS_REGION links are absent for wind variables in ClimatePub4KG, requiring broader regional aggregation over Germany [T2] [T3].
+
+### Connection & Limitations
+- **Join Keys:** Regional queries use country/domain boundaries (Germany / EUR-11) to link climate projections to target locations.
+- **Limitations:** GES-DISC datasets are typically global rather than city-specific, and knowledge graph links operate at the model or regional level rather than providing direct run-level or pre-computed statistical outputs.

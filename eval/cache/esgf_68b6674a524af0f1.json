@@ -1,0 +1,1 @@
+{"counts": {"REMO2015": 3, "RegCM4-7": 6}, "url": "https://esgf.nci.org.au/esg-search/search?type=Dataset&latest=true&format=application%2Fsolr%2Bjson&limit=0&facets=rcm_name&project=CORDEX&variable=tasmax&experiment=historical&domain=SAM-22", "index_node": "https://esgf.nci.org.au/esg-search/search", "retrieved_at": "2026-12-03"}

@@ -1,0 +1,181 @@
+{
+ "_note": "Hand-written wording for each slot fill in output/template_fills.json (same order). Joined and checked by build_template_dataset.py. T01, T02 and T09 avoid the word 'evaluate' (annotator: ambiguous). 2026-12-03: questions say 'NASA', not 'NASA GES-DISC': the NASA KG (published by GES DISC) covers datasets of all 12 NASA DAACs, and so does the gold.",
+ "T01": [
+  "I want to compare modelled rainfall rate (prra) against observations. Which NASA datasets collected from the B-200 platform could serve as the observational reference?",
+  "List the NASA datasets from the GMS-5 satellite that a modeller could compare with simulated snow depth on sea ice (siitdsnthick).",
+  "Which GMS-2 datasets archived at NASA are suitable as an observational benchmark for the downwelling longwave radiation (rlds) that climate models simulate?",
+  "For checking climate-model air temperature at cloud top (ttop) against observations, what NASA data from the SA Mooney platform is available?",
+  "Are there NASA datasets from GOES-9 that could act as observations for the mass fraction of water (h2o) in climate models? Which ones?"
+ ],
+ "T02": [
+  "Which NASA datasets could I compare against climate-model stratiform rainfall flux (prlsprof)?",
+  "I need observations to compare with modelled heat flux into sea water due to iceberg thermodynamics (hfibthermds). What does NASA have?",
+  "List NASA datasets that could serve as an observational reference for the air temperature tendency due to clear-sky longwave heating (tntrlcs) in climate models.",
+  "What NASA datasets would be useful for benchmarking the simulated snow heat content on sea ice (sisnhc)?",
+  "Find NASA data that a climate modeller could use as an observational check on ocean heat transport in the y-direction (hfy).",
+  "Which NASA products could be compared with the liquid water content of soil layers (mrsll) from climate models?",
+  "Is there anything at NASA that could serve as an observational reference for the eastward acceleration due to non-orographic gravity wave drag (utendnogw) in models? Name the datasets.",
+  "Name NASA datasets against which modelled vegetation canopy temperature (tcs) could be compared.",
+  "For the wilting point (wilt) simulated by climate models, which NASA datasets provide observations to compare with?",
+  "Which datasets held by NASA could a modeller use to compare simulated freshwater flux from sea ice (fsitherm) with observations?"
+ ],
+ "T03": [
+  "Which regional climate models have historical CORDEX runs of daily maximum temperature (tasmax) covering Grenada on ESGF?",
+  "List the RCMs whose CORDEX RCP2.6 (rcp26) simulations of near-surface wind speed (sfcWind) over Tunisia can be downloaded from ESGF.",
+  "For the Solomon Islands, which regional models have CORDEX evaluation runs of daily minimum temperature (tasmin) published on ESGF?",
+  "I need CORDEX RCP4.5 (rcp45) eastward near-surface wind (uas) data over the Netherlands Antilles. Which regional climate models have it on ESGF?",
+  "What regional climate models provide CORDEX simulations of near-surface specific humidity (huss) under RCP2.6 (rcp26) for Peru through ESGF?"
+ ],
+ "T04": [
+  "Which climate models or reanalyses do papers using NASA data from the ALOS satellite discuss?",
+  "Papers that drew on NASA data from the GMS platform: what climate models or reanalyses appear in them?",
+  "List the models and reanalyses mentioned in climate papers that relied on NASA datasets from NOAA-14.",
+  "If papers used NASA data collected by GEOEYE-1, which climate models or reanalysis products do they talk about?",
+  "Name the climate models and reanalyses that come up in studies using WORLDVIEW-3 data from NASA."
+ ],
+ "T05": [
+  "Which NASA datasets have been used in climate papers that discuss GISS-E2-2-G?",
+  "Papers discussing EC-Earth3P-HR: which NASA datasets did they use?",
+  "List the NASA data products that studies mentioning CMCC-CM2-VHR4 relied on.",
+  "What NASA data shows up in climate research that discusses the INM-CM4-8 model?",
+  "Find the NASA datasets used by papers in which TaiESM1 is discussed."
+ ],
+ "T06": [
+  "For the paper \"Sensitivity of Antarctic sea ice to the Southern Annular Mode in coupled climate models\", list the NASA datasets it used and the climate models or reanalyses it discusses.",
+  "What NASA data was used in \"Nowhere to hide: Ensemble of Small Models exposes climate vulnerability and conservation gaps for an extremely rare troglobitic beetle genus\", and which climate models or reanalyses does that paper mention?",
+  "Which NASA datasets does \"The CAMS reanalysis of atmospheric composition\" draw on, and which models or reanalyses does it discuss?",
+  "Which climate models or reanalyses are discussed in \"The Flexible Global Ocean‐Atmosphere‐Land System Model Grid‐Point Version 3 (FGOALS‐g3): Description and Evaluation\", and which NASA datasets did it use?",
+  "I'm reading \"Assessment of the SMAP Level-4 Surface and Root-Zone Soil Moisture Product Using In Situ Measurements\". Which NASA datasets did the authors use, and what climate models or reanalyses do they discuss?"
+ ],
+ "T07": [
+  "Of the climate models discussed in \"CAS FGOALS-f3-L Model Datasets for CMIP6 Historical Atmospheric Model Intercomparison Project Simulation\", which have tasmin output for the amip experiment on ESGF? Give a download link for one dataset.",
+  "\"The Earth’s Energy Budget, Climate Feedbacks and Climate Sensitivity\" discusses several climate models. Which of them have published cloud droplet number concentration (cdnc) for piControl on ESGF? Include a download link for one of those datasets.",
+  "I want historical global-mean sea surface temperature (tosga) for the models discussed in \"Temperature and precipitation extremes under current, 1.5 °C and 2.0 °C global warming above pre-industrial levels over Botswana, and implications for climate change vulnerability\". Which of those models have it on ESGF, and where can I download one of the datasets?",
+  "Check ESGF for historical et output from the climate models discussed in \"A century long ensemble streamflow dataset in the Pacific Northwest to support water security assessments\". Which of them have it? Please give one download link.",
+  "Which climate models in \"Understanding uncertainties in Arctic aerosol representation in climate models\" have historical conccn output on ESGF? Share a download link for one dataset.",
+  "Among the models discussed in \"Defining Single Extreme Weather Events in a Climate Perspective\", which have river discharge (rivo) from the historical experiment available on ESGF? Provide a link to download one of the datasets.",
+  "Convective precipitation (prc) from the historical experiment: is it on ESGF for any of the models that \"The role of the QBO for tropical high-cloud variability in CMIP6 models and observations\" discusses? Name the models that have it and link to one dataset.",
+  "\"Trends in global tropospheric hydroxyl radical and methane lifetime since 1850 from AerChemMIP\" mentions several climate models. Do any of them have total column ozone (toz) output for histSST-piNTCF on ESGF? List them and give a download link for one.",
+  "Which of the climate models discussed in \"Heat Stress Indicators in CMIP6: Estimating Future Trends and Exceedances of Impact‐Relevant Thresholds\" have daily maximum near-surface temperature (tasmax) from the historical experiment on ESGF? A download link for one dataset would help.",
+  "List the models discussed in \"Dramatic Weakening of the Tropical Easterly Jet Projected by CMIP6 Models\" that have geopotential height (zg) for the historical experiment on ESGF, plus a download link for one such dataset."
+ ],
+ "T08": [
+  "Can I find MIROC water vapour path (prw) for ssp370 on ESGF?",
+  "Does ESGF have evspsbl output for ssp126 from CESM2?",
+  "Has IPSL-CM6A published tasmin for the ssp585 scenario on ESGF?",
+  "I'm looking for NorESM2 evaporation (evspsbl) under ssp126. Is it on ESGF?",
+  "Is E3SM sea-ice concentration (siconc) from the piControl run available on ESGF?"
+ ],
+ "T09": [
+  "Which climate models have silt fraction (siltfrac) for abrupt-4xCO2 on ESGF, and which NASA datasets could those values be compared against?",
+  "For chlorophyll concentration in sea water (chl) in the historical experiment, which models provide it on ESGF and which NASA datasets could act as the observational reference?",
+  "List the climate models with ssp126 output of the air temperature tendency due to longwave heating (tntrl) on ESGF, together with NASA datasets suitable for comparing them with observations.",
+  "Which models publish vertical velocity omega (wap) from abrupt-4xCO2 runs on ESGF? Also, which NASA datasets could serve as observations to compare them with?",
+  "I want to compare modelled water vapour path (prw) under ssp585 with observations. Which models offer it on ESGF, and which NASA datasets should I compare them against?",
+  "Which climate models on ESGF provide tossq for ssp370, and what NASA data could be used as an observational reference for it?",
+  "Which models have the y-component of sea-ice velocity (siv) for ssp245 on ESGF, and which NASA datasets could I check them against?",
+  "Give me the climate models with ssp585 tntr output on ESGF and the NASA datasets that could serve as an observational benchmark for that variable.",
+  "Which climate models have snowfall flux (prsn) from the 1pctCO2 experiment on ESGF, and which NASA datasets could provide observations to compare with?",
+  "Bare soil evaporation (es) in the historical experiment: which models have it on ESGF, and which NASA datasets offer comparable observations?"
+ ],
+ "T10": [
+  "List the NASA datasets produced from OLS measurements, and the climate papers that mention OLS.",
+  "What NASA datasets are derived from AMSU-A, and which climate papers refer to AMSU-A?",
+  "Find the NASA datasets that come from the ATMOS instrument, then list climate papers that mention ATMOS.",
+  "Which climate papers mention the SBUV/2 instrument, and which NASA datasets are based on it?",
+  "For the SSU instrument, give me both the NASA datasets built from it and the climate papers that mention it."
+ ],
+ "T11": [
+  "Which papers discuss both MPI-ESM1-2-LR and the SAGE III instrument?",
+  "Find climate papers that mention CESM2-WACCM-FV2 together with the CALIOP instrument.",
+  "Are there papers in which E3SM-1-0 and the SSMIS instrument are both discussed? List them.",
+  "List climate studies that bring up the NorESM2-LM model as well as the SBUV instrument.",
+  "MIROC6 and the MLS instrument: which climate papers discuss both?"
+ ],
+ "T12": [
+  "Which climate models appear in papers about Timor Leste?",
+  "List the climate models that papers about Sri Lanka discuss.",
+  "In the climate literature on Luxembourg, which climate models come up?",
+  "Papers that study Somalia: which climate models do they discuss?",
+  "Name the climate models mentioned in climate papers focused on Slovenia."
+ ],
+ "T13": [
+  "Which regional climate models have domains covering South Korea, and which papers discuss those models?",
+  "List the RCMs whose domain includes Zimbabwe, along with the papers that discuss them.",
+  "Eritrea falls inside which regional climate models' coverage, and what papers discuss those RCMs?",
+  "Find papers discussing regional climate models that cover Ecuador, and name those models.",
+  "Mexico: which regional climate models cover it, and in which papers are those models discussed?"
+ ],
+ "T14": [
+  "In which CMIP6 experiments has EC-Earth3-Veg published surface upward sensible heat flux (hfss) to ESGF?",
+  "List the CMIP6 experiments for which ESGF holds FGOALS-f3-L rlntds output.",
+  "Which CMIP6 experiments from AWI-ESM-1-1-LR have land-use change carbon flux (fLuc) data on ESGF?",
+  "I need cVegTree from UKESM1-0-LL. For which CMIP6 experiments is it available on ESGF?",
+  "On ESGF, what CMIP6 experiments of HadGEM3-GC31-HM come with surface downwelling clear-sky shortwave radiation (rsdscs)?"
+ ],
+ "T15": [
+  "What observational datasets do climate papers use together with NorESM2-LM, and which of those are NASA datasets?",
+  "List observational datasets that appear alongside EC-Earth3-LR in published studies, flagging the ones distributed by NASA.",
+  "When papers work with NorESM2-MM, which observational datasets do they pair it with? Which of those are from NASA?",
+  "Which observations have been used with MIROC-ES2L in the literature, and which of those datasets are hosted by NASA?",
+  "For CanESM5, which observational datasets show up in the same climate papers, and which of them are NASA products?",
+  "I'm working with HadGEM3-GC31-MM. Which observational datasets have climate papers used alongside it, and which ones are available from NASA?",
+  "Which observational datasets do studies involving CIESM rely on, and which of these come from NASA?",
+  "Name the observational datasets that climate papers combine with E3SM-1-0, and say which are NASA datasets.",
+  "What observational data has been used alongside the CAMS-CSM1-0 model, and which of it is from NASA?",
+  "Papers using EC-Earth3: which observational datasets do they use with it, and which of those does NASA provide?"
+ ],
+ "T16": [
+  "Find climate papers that used NASA data from DMSP 5D-3/F18 and also discuss historical simulations.",
+  "Which papers discuss ssp585 simulations and used NASA data from COSMO-SKYMED?",
+  "List studies that combine NASA data from DMSP 5D-2/F11 with a discussion of piControl simulations.",
+  "Are there climate papers that used TSX data from NASA and talk about piControl simulations? Which ones?",
+  "Nimbus-7 data from NASA and ssp585 projections: name the climate papers that involve both."
+ ],
+ "T17": [
+  "Which institutes are behind the climate models discussed in papers that used QUICKBIRD-2 data from NASA?",
+  "For papers that used NASA data from Sentinel-1B, which institutes developed the climate models those papers discuss?",
+  "List the modelling institutes whose climate models appear in papers using LANDSAT-9 data from NASA.",
+  "Trace RADARSAT-1 data from NASA to the climate papers that used it, then to the models those papers discuss. Which institutes developed those models?",
+  "Climate papers that used GRACE data from NASA discuss certain climate models. Which institutes developed those models?"
+ ],
+ "T18": [
+  "How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?",
+  "How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?",
+  "What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?",
+  "Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?",
+  "Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5."
+ ],
+ "replacements": {
+  "T04-01": "Which climate models or reanalyses are discussed in papers that drew on NASA data from the ADEOS-II satellite?",
+  "T07-03": "Check whether sea-ice speed (sispeed) from the abrupt-4xCO2 experiment is on ESGF for the climate models that \"On the Effect of Historical SST Patterns on Radiative Feedback\" discusses. Which models have it, and where can I download one of the datasets?",
+  "T07-04": "I'd like potential evapotranspiration (evspsblpot) from the historical experiment for the climate models discussed in \"Non-monotonic changes in Asian Water Towers’ streamflow at increasing warming levels\". Which of those models have it on ESGF? Add a download link for one dataset.",
+  "T07-06": "\"Decomposing pre-industrial to present-day land use change forcing in the UK Earth System Model\" names some climate models. Is cloud droplet number concentration (cdnc) for piClim-control on ESGF for any of them? List those models and share a link to download one dataset.",
+  "T10-01": "Name the NASA datasets that come from VTPR, and the climate papers that mention that instrument.",
+  "T10-02": "Which NASA datasets were produced with the AHI instrument, and which climate papers bring up AHI?",
+  "T10-04": "Which climate papers refer to ACRIM II, and what NASA datasets come from that instrument?",
+  "T11-04": "List climate studies that bring up the MPI-ESM1-2-HR model as well as the PALSAR instrument.",
+  "T12-01": "Which climate models appear in papers about North Korea?",
+  "T12-02": "List the climate models that papers about Chad discuss.",
+  "T12-03": "In the climate literature on Moldova, which climate models come up?",
+  "T12-04": "Papers that study French Polynesia: which climate models do they discuss?",
+  "T12-05": "Name the climate models mentioned in climate papers focused on Vanuatu.",
+  "T13-01": "Which regional climate models have domains covering Tuvalu, and which papers discuss those models?",
+  "T13-02": "List the RCMs whose domain includes Kazakhstan, along with the papers that discuss them.",
+  "T13-03": "Norfolk Island falls inside which regional climate models' coverage, and what papers discuss those RCMs?",
+  "T13-04": "Find papers discussing regional climate models that cover New Caledonia, and name those models.",
+  "T13-05": "South Africa: which regional climate models cover it, and in which papers are those models discussed?",
+  "T14-04": "I need ice water path (clivi) from NICAM16-8S. For which CMIP6 experiments is it available on ESGF?",
+  "T15-01": "What observational datasets do climate papers use together with ECMWF-IFS-HR, and which of those are NASA datasets?",
+  "T15-03": "When papers work with IPSL-CM6A-LR-INCA, which observational datasets do they pair it with? Which of those are from NASA?",
+  "T15-04": "Which observations have been used with CESM1-CAM5-SE-LR in the literature, and which of those datasets are hosted by NASA?",
+  "T15-05": "For MPI-ESM1-2-XR, which observational datasets show up in the same climate papers, and which of them are NASA products?",
+  "T15-06": "I'm working with E3SM-1-1-ECA. Which observational datasets have climate papers used alongside it, and which ones are available from NASA?",
+  "T15-07": "Which observational datasets do studies involving GISS-E2-1-G-CC rely on, and which of these come from NASA?",
+  "T15-08": "Name the observational datasets that climate papers combine with HadGEM3-GC31-LM, and say which are NASA datasets.",
+  "T15-09": "What observational data has been used alongside the AWI-CM-1-1-HR model, and which of it is from NASA?",
+  "T15-10": "Papers using CESM1-WACCM-SC: which observational datasets do they use with it, and which of those does NASA provide?",
+  "T17-01": "Which institutes are behind the climate models discussed in papers that used TDX data from NASA?",
+  "T17-03": "List the modelling institutes whose climate models appear in papers using EP-TOMS data from NASA."
+ }
+}

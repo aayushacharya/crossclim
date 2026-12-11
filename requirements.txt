@@ -1,0 +1,19 @@
+# Chatbot server and system runs (uvicorn server:app, eval/run_system.py, eval/score.py).
+# Pinned versions, verified to install together in a clean venv.
+fastapi==0.124.4
+uvicorn==0.34.0
+python-dotenv==1.1.0
+google-genai==1.25.0
+pydantic==2.12.4
+httpx==0.28.1
+
+# Evaluation spreadsheets (paper_numbers.py, annotation sheets)
+openpyxl
+
+# Only to rebuild the crosswalk (crosswalk/build_cf_gcmd_crosswalk.py)
+rapidfuzz==3.14.3
+tqdm==4.67.1
+rdflib
+
+# Only to redraw template slot fills from a local ClimatePub4KG Neo4j (eval/build_template_fills.py)
+# neo4j

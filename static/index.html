@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClimatePub4KG × NASA Earth Observations</title>
+  <link rel="icon" type="image/svg+xml" href="/static/assets/okn-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <nav class="partners" aria-label="Partners">
+        <a class="partner" href="https://www.temple.edu" target="_blank" rel="noopener noreferrer">
+          <img class="logo-temple" src="/static/assets/temple-logo-white.svg" alt="Temple University">
+        </a>
+        <a class="partner partner-okn" href="https://okn.us" target="_blank" rel="noopener noreferrer">
+          <img class="logo-okn" src="/static/assets/okn-logo.svg" alt="">
+          <span>Proto-OKN</span>
+        </a>
+        <a class="partner" href="https://www.nsf.gov" target="_blank" rel="noopener noreferrer">
+          <img class="logo-nsf" src="/static/assets/nsf-logo.png" alt="U.S. National Science Foundation">
+        </a>
+      </nav>
+      <span class="brand-rule" aria-hidden="true"></span>
+      <div class="brand-text">
+        <h1>Cross-Graph Retrieval</h1>
+        <p>ClimatePub4KG · NASA Earth Observation KG · ESGF, via Proto-OKN MCP</p>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <span id="status" class="status">checking…</span>
+      <button id="new-chat" class="cta-button" type="button">New chat</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="chat">
+      <div id="messages" class="messages">
+        <div id="welcome" class="welcome">
+          <h2>Connect climate models with NASA Earth observations</h2>
+          <p>Ask about CMIP experiments, variables, instruments, platforms and papers. The planner routes sub-queries to
+            ClimatePub4KG, the NASA Earth observation graph and ESGF, then joins results on shared DOIs, GCMD names and the
+            CF→GCMD crosswalk.</p>
+          <div id="examples" class="examples"></div>
+        </div>
+      </div>
+      <form id="ask" class="ask">
+        <textarea id="question" rows="2" placeholder="Ask a question, or a follow-up about the results…"></textarea>
+        <button id="send" type="submit">Ask</button>
+      </form>
+    </section>
+
+    <section class="results">
+      <div class="results-head">
+        <div id="tabs" class="tabs" role="tablist"></div>
+        <button id="export-all" class="ghost" disabled>Export all CSV</button>
+      </div>
+      <div id="tables" class="tables">
+        <p class="empty">Retrieved tables appear here, grouped by source.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

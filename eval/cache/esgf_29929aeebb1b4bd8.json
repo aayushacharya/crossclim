@@ -1,0 +1,1 @@
+{"counts": {"RCA4": 9, "RegCM4-3": 4, "WRF351": 1}, "url": "https://esgf.nci.org.au/esg-search/search?type=Dataset&latest=true&format=application%2Fsolr%2Bjson&limit=0&facets=rcm_name&project=CORDEX&variable=tasmax&experiment=rcp85&domain=MNA-44", "index_node": "https://esgf.nci.org.au/esg-search/search", "retrieved_at": "2026-11-30"}

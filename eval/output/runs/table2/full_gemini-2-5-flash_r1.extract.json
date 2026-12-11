@@ -1,0 +1,721 @@
+{
+ "T01-02": [],
+ "T01-04": [
+  "LMOS_AircraftInSitu_ScientificAviation_Data"
+ ],
+ "T01-03": [],
+ "T03-01": [
+  "CRCM5",
+  "REMO2015"
+ ],
+ "T03-02": [
+  "CCLM4-8-17",
+  "HIRHAM5",
+  "RACMO22E",
+  "RACMO22T",
+  "RCA4",
+  "REMO2009",
+  "REMO2015",
+  "WRF341E"
+ ],
+ "T01-01": [
+  "AE_Rain",
+  "GPCPDAY",
+  "GPM_2ADPR",
+  "CAMP2Ex-Cloud-Precip-Retrieval"
+ ],
+ "T03-03": [
+  "HIRHAM5"
+ ],
+ "T04-01": [
+  "CanESM5"
+ ],
+ "T03-04": [
+  "RCA4",
+  "WRF341I"
+ ],
+ "T03-05": [],
+ "T04-02": [
+  "ACCESS-CM2",
+  "ACCESS-ESM1-5",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CMCC-CM2-SR5",
+  "EC-Earth3",
+  "EC-Earth3-Veg",
+  "ERA5",
+  "FGOALS-g3",
+  "GFDL-ESM4",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MRI-ESM2-0",
+  "NorESM2-LM",
+  "NorESM2-MM"
+ ],
+ "T04-03": [
+  "ERA5",
+  "MERRA2",
+  "CFSR",
+  "JRA-55",
+  "ERA-interim",
+  "CESM2"
+ ],
+ "T04-05": [],
+ "T05-01": [
+  "ECCO_L4_MIXED_LAYER_DEPTH_LLC0090GRID_MONTHLY_V4R4",
+  "M2TMNXAER"
+ ],
+ "T01-05": [],
+ "T05-02": [
+  "CIESIN_SEDAC_PD_SSPBSYR_1_8th"
+ ],
+ "T05-04": [
+  "M2T1NXSLV",
+  "M2T1NXFLX",
+  "M2T1NXAER",
+  "M2I3NVASM",
+  "M2SDNXSLV",
+  "M2SMNXSLV",
+  "GPM_3IMERGDF",
+  "GPCPDAY",
+  "TELLUS_GRAC_L3_CSR_RL06_LND_v04",
+  "ECCO_L4_MIXED_LAYER_DEPTH_LLC0090GRID_MONTHLY_V4R4",
+  "MCD12C1",
+  "CIESIN_SEDAC_GPWv4_APDENS_WPP_2015_R11",
+  "NSIDC-0770",
+  "NSIDC-0709",
+  "NSIDC-0046"
+ ],
+ "T05-05": [
+  "NSIDC-0720",
+  "NSIDC-0756",
+  "TELLUS_GRAC_L3_CSR_RL06_LND_v04",
+  "MOD44B",
+  "SRTMGL1",
+  "CIESIN_SEDAC_GPWv4_APDENS_WPP_2015_R11",
+  "NSIDC-0770",
+  "GPM_3IMERGDF",
+  "M2T1NXAER",
+  "M2T1NXFLX",
+  "M2T1NXSLV",
+  "NSIDC-0051",
+  "NSIDC-0079"
+ ],
+ "T05-03": [
+  "CIESIN_SEDAC_PD_SSPBSYR_1_8th",
+  "AIRS_CPR_IND",
+  "AIRS_CPR_MAT",
+  "CER_CCCM_Aqua-FM3-MODIS-CAL-CS",
+  "GPM_3CMB_TRMM",
+  "GPM_3PR",
+  "GPM_1BTMI"
+ ],
+ "T06-01": [
+  "EC-EARTH",
+  "GFDL-ESM2M",
+  "NSIDC-0079"
+ ],
+ "T06-02": [
+  "BCC-CSM2-MR",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "AER_DBDT_D10KM_L3_MODIS_TERRA",
+  "AER_DBDT_M10KM_L3_MODIS_TERRA",
+  "ACTIVATE-MODIS-MERRA2"
+ ],
+ "T06-03": [
+  "CFSR",
+  "ERA5",
+  "JRA-25",
+  "JRA-55",
+  "MERRA",
+  "MERRA2",
+  "AERONET"
+ ],
+ "T06-05": [
+  "MERRA2",
+  "SPL1CTB",
+  "SPL4SMAU",
+  "SPL4SMGP",
+  "SPL4SMLM"
+ ],
+ "T06-04": [
+  "FGOALS-g3",
+  "FGOALS-f3-H",
+  "FGOALS-f3-L",
+  "NSIDC-0079"
+ ],
+ "T07-01": [
+  "FGOALS-f3-L"
+ ],
+ "T07-02": [
+  "BCC-ESM1",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "HadGEM3-GC31-LL",
+  "IPSL-CM6A-LR",
+  "NorESM2-LM",
+  "NorESM2-MM",
+  "UKESM1-0-LL"
+ ],
+ "T07-03": [
+  "CanESM5",
+  "CESM2",
+  "CNRM-CM6-1",
+  "GFDL-CM4",
+  "HadGEM3-GC31-LL",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MPI-ESM1-2-LR",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL",
+  "CNRM-ESM2-1",
+  "GFDL-ESM4",
+  "NorESM2-LM",
+  "ACCESS-ESM1-5",
+  "HadGEM3-GC31-MM",
+  "CESM2-WACCM",
+  "EC-Earth3",
+  "ACCESS-CM2",
+  "MPI-ESM-1-2-HAM",
+  "MPI-ESM1-2-HR",
+  "AWI-CM-1-1-MR",
+  "CNRM-CM6-1-HR",
+  "CMCC-CM2-SR5",
+  "GISS-E2-1-H",
+  "EC-Earth3-Veg",
+  "KACE-1-0-G",
+  "CIESM",
+  "NorESM2-MM",
+  "EC-Earth3-CC",
+  "CESM2-FV2",
+  "GISS-E2-2-G",
+  "CESM2-WACCM-FV2",
+  "SAM0-UNICON",
+  "GISS-E2-1-G"
+ ],
+ "T07-04": [
+  "UKESM1-0-LL"
+ ],
+ "T07-05": [
+  "CESM2",
+  "UKESM1-0-LL",
+  "MIROC-ES2L",
+  "CESM2-WACCM"
+ ],
+ "T07-06": [
+  "UKESM1-0-LL",
+  "NorESM2-LM"
+ ],
+ "T07-07": [
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "HadGEM3-GC31-LL",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL"
+ ],
+ "T04-04": [
+  "ERA5"
+ ],
+ "T07-08": [
+  "UKESM1-0-LL",
+  "GFDL-ESM4"
+ ],
+ "T07-09": [
+  "HadGEM3-GC31-LL",
+  "HadGEM3-GC31-MM",
+  "KACE-1-0-G",
+  "UKESM1-0-LL"
+ ],
+ "T08-01": [
+  "MIROC6",
+  "MIROC-ES2L"
+ ],
+ "T07-10": [
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-Earth3-Veg",
+  "FGOALS-g3",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "IPSL-CM6A-LR",
+  "MIROC-ES2L",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "NESM3",
+  "UKESM1-0-LL"
+ ],
+ "T08-02": [
+  "CESM2"
+ ],
+ "T08-03": [
+  "IPSL-CM6A-LR"
+ ],
+ "T08-04": [
+  "NorESM2-LM",
+  "NorESM2-MM"
+ ],
+ "T08-05": [
+  "E3SM-1-0",
+  "E3SM-1-1",
+  "E3SM-1-1-ECA"
+ ],
+ "T10-02": [
+  "AERDB_D3_AHI_H08",
+  "AERDB_L2_AHI_H08",
+  "AERDB_M3_AHI_H08",
+  "AHI_H08-STAR-L2P-v2.70",
+  "AHI_H08-STAR-L3C-v2.70",
+  "XAERDT_L2_AHI_H08",
+  "XAERDT_L2_AHI_H09",
+  "10.1029/2024jc021380",
+  "10.3390/rs16111876",
+  "10.1109/icccnt56998.2023.10307981",
+  "10.1038/s43247-022-00652-x",
+  "10.5194/essd-12-2209-2020",
+  "10.3389/fmars.2019.00420",
+  "10.3389/fmars.2019.00485"
+ ],
+ "T10-03": [
+  "ATMOSL1",
+  "ATMOSL2AF",
+  "ATMOSL2AT",
+  "ATMOSL2PF",
+  "ATMOSL2PT",
+  "ATMOSL2TF",
+  "ATMOSL2TT",
+  "10.5194/acp-17-2255-2017",
+  "10.5194/acp-8-677-2008"
+ ],
+ "T10-04": [
+  "ACRIMII_TSI_UARS_NAT",
+  "10.1175/amsmonographs-d-19-0003.1",
+  "10.1051/swsc/2016025",
+  "10.1146/annurev-astro-082812-141007",
+  "10.5194/acp-13-3945-2013",
+  "10.1051/0004-6361/201118702",
+  "10.1051/0004-6361/201016173",
+  "10.12942/lrsp-2007-2",
+  "10.1029/95gl03093",
+  "ACR3L2DM",
+  "ACR3L2SC",
+  "ERBE_TSI_ERBS_NAT",
+  "FIRE_AX_CMS_SOLAR_DY",
+  "FIRE_AX_CMS_SOLAR_HR",
+  "FIRE_AX_CMS_SOLAR_MN",
+  "FIRE_AX_CMS_SOLAR_WK",
+  "OML1BIRR",
+  "SOR3SIMD_TAV",
+  "SOR3TSI6",
+  "SOR3TSID",
+  "TCTE3TSI6",
+  "TCTE3TSID",
+  "TEMPO_IRR_L1",
+  "TEMPO_IRRR_L1",
+  "TSIS_SSI_L3_12HR",
+  "TSIS_SSI_L3_24HR",
+  "TSIS_TSI_L3_06HR",
+  "TSIS_TSI_L3_24HR"
+ ],
+ "T10-05": [
+  "10.1073/pnas.2300758120",
+  "10.1038/s41467-021-24089-6",
+  "10.1029/2019ms002025",
+  "10.5194/acp-19-6659-2019",
+  "10.1029/2018gl078035",
+  "AVHRR_L4m_ELOEV",
+  "DSCOVR_EPIC_L2_COMPOSITE",
+  "GPCPDAY",
+  "GPCPMON",
+  "gpmtfmifld",
+  "gpmtmpaifld",
+  "NSIDC-0271"
+ ],
+ "T11-02": [
+  "https://doi.org/10.5194/esd-11-1233-2020"
+ ],
+ "T11-01": [
+  "10.1038/s41467-023-39559-2"
+ ],
+ "T11-03": [
+  "10.1175/jcli-d-20-0294.1",
+  "10.1175/jcli-d-21-0542.1"
+ ],
+ "T12-01": [
+  "ACCESS-CM2",
+  "ACCESS-ESM1-5",
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CMCC-CM2-SR5",
+  "CMCC-CM2-VHR4",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-Earth3",
+  "EC-Earth3-Veg",
+  "EC-Earth3-Veg-LR",
+  "EC-Earth3P-HR",
+  "FGOALS-g3",
+  "GFDL-ESM4",
+  "HadGEM3-GC31-HM",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "IPSL-CM6A-LR",
+  "KACE-1-0-G",
+  "MIROC-ES2L",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MPI-ESM1-2-LR",
+  "MRI-ESM2-0",
+  "NorESM2-MM",
+  "TaiESM1",
+  "UKESM1-0-LL",
+  "ERA5",
+  "JRA-55",
+  "CERES-EBAF"
+ ],
+ "T11-04": [],
+ "T11-05": [
+  "10.1017/9781009157896.008",
+  "10.5194/esd-11-1233-2020",
+  "10.1038/s41467-021-24089-6"
+ ],
+ "T12-02": [
+  "CNRM-CERFACS-CNRM-CM5",
+  "ICHEC-EC-EARTH",
+  "IPSL-IPSL-CM5A-MR",
+  "MOHC-HadGEM2-ES",
+  "MPI-M-MPI-ESM-LR",
+  "NCC-NorESM1-M",
+  "NOAA-GFDL-GFDL-ESM2M",
+  "ECHAM5",
+  "GFDL-ESM2M",
+  "GFDL-ESM4",
+  "IPSL-CM6A-LR",
+  "MPI-ESM1-2-HR",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL",
+  "EC-EARTH",
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "MIROC-ES2L",
+  "MIROC6",
+  "CAM_4",
+  "CESM2",
+  "ACCESS-ESM1-5",
+  "NorESM2-LM"
+ ],
+ "T12-04": [
+  "GFDL-ESM2M",
+  "MERRA"
+ ],
+ "T12-03": [
+  "ALADIN52",
+  "ALARO-0",
+  "CCLM4-8-17",
+  "CCLM5-0-6",
+  "CCLM5-0-9-NEMOMED12-3-6",
+  "COSMO-crCLIM-v1-1",
+  "EPISODES2018",
+  "HIRHAM5",
+  "RACMO22E",
+  "RCA4",
+  "REMO2009",
+  "REMO2015",
+  "RegCM4-2",
+  "STARS3",
+  "WETTREG2013",
+  "WRF331F",
+  "WRF341E",
+  "WRF361H",
+  "CNRM-CERFACS-CNRM-CM5",
+  "EC-EARTH",
+  "HadGEM2-ES",
+  "MPI-ESM-LR",
+  "ECMWF-ERAINT",
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-Earth3-Veg",
+  "GFDL-CM4",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL",
+  "AWI-CM-1-1-MR",
+  "CNRM-CM6-1-HR",
+  "GFDL-ESM4",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "MIROC-ES2L",
+  "ECMWF-ERA40",
+  "MOHC-HadGEM2-ES",
+  "MPI-M-MPI-ESM-LR",
+  "NCC-NorESM1-M",
+  "HadGEM3-GC31-LL",
+  "ERA5",
+  "MERRA2"
+ ],
+ "T12-05": [
+  "GFDL-ESM2M",
+  "EC-EARTH",
+  "MERRA2",
+  "CFSR",
+  "ERA5"
+ ],
+ "T13-01": [
+  "CCLM4-8-17-CLM3-5",
+  "REMO2015",
+  "10.1175/bams-d-22-0111.1",
+  "10.5194/egusphere-2026-1090"
+ ],
+ "T13-02": [
+  "REMO2015",
+  "10.5194/egusphere-2026-1090",
+  "10.36253/ijam-3827",
+  "10.1007/s13157-026-02046-7",
+  "10.1007/s41748-026-01164-w",
+  "10.1038/s41597-024-03319-8",
+  "10.1038/s43247-024-01332-8",
+  "10.1175/jcli-d-23-0317.1",
+  "10.1017/9781009157896.016",
+  "10.1038/s41467-022-28770-2",
+  "10.1175/bams-d-22-0111.1",
+  "10.5194/wcd-2-181-2021",
+  "10.1007/s00382-020-05600-z",
+  "10.1088/1748-9326/ab6666",
+  "10.1007/s00382-020-05494-x",
+  "10.1007/s00382-020-05229-y"
+ ],
+ "T13-03": [
+  "CCLM4-8-17-CLM3-5",
+  "REMO2015",
+  "Surface mass balance projections until 2100 for Folgefonna, a Norwegian ice cap",
+  "Direct and indirect effects of heat stress on cattle in East Africa",
+  "The Worldwide C3S CORDEX Grand Ensemble: A Major Contribution to Assess Regional Climate Change in the IPCC AR6 Atlas"
+ ],
+ "T13-04": [
+  "CCLM4-8-17-CLM3-5",
+  "REMO2015",
+  "10.1175/bams-d-22-0111.1",
+  "10.1007/s00382-020-05494-x"
+ ],
+ "T14-01": [
+  "historical",
+  "ssp119",
+  "ssp126",
+  "ssp245",
+  "ssp370",
+  "ssp585"
+ ],
+ "T14-02": [
+  "omip1",
+  "abrupt-4xCO2"
+ ],
+ "T13-05": [
+  "CCLM4-8-17-CLM3-5",
+  "CCLM4-8-17",
+  "CCLM5-0-15",
+  "CCLM5-0-9",
+  "ECMWF-ERAINT",
+  "ICHEC-EC-EARTH",
+  "MPI-M-MPI-ESM-LR",
+  "10.1007/s00382-020-05525-7",
+  "10.1007/s00382-018-4239-7",
+  "10.1007/s00704-018-2643-x"
+ ],
+ "T14-04": [
+  "highresSST-present"
+ ],
+ "T14-03": [
+  "1pctCO2",
+  "historical",
+  "midHolocene",
+  "lig127k",
+  "lgm",
+  "piControl"
+ ],
+ "T14-05": [
+  "control-1950",
+  "hist-1950",
+  "highres-future",
+  "highresSST-future",
+  "highresSST-present"
+ ],
+ "T10-01": [
+  "NSIDC-0423",
+  "10.1016/j.asr.2019.07.021",
+  "10.1175/jcli-d-21-0093.1",
+  "10.1360/n972018-00962",
+  "10.3390/atmos12020176",
+  "10.5194/tc-13-627-2019",
+  "10.5194/tc-18-4687-2024",
+  "10.5194/tc-2018-207"
+ ],
+ "T15-03": [
+  "MERRA2",
+  "ERA-5",
+  "ERA-INT",
+  "CERES-EBAF-4-1",
+  "GPCP-2-3",
+  "CRU",
+  "ISCCP HGG observational climatology"
+ ],
+ "T15-02": [
+  "HadCRUT4",
+  "CRU",
+  "Berkeley Earth",
+  "CMIP6",
+  "mid-Pliocene proxy hydroclimate indicators"
+ ],
+ "T15-01": [
+  "Argo",
+  "CloudSat",
+  "EN4",
+  "ERA5",
+  "HURDAT2 and JTWC",
+  "WHOI"
+ ],
+ "T15-04": [
+  "CESM1-CAM5-SE-LR",
+  "Current status of ocean observation, ensemble reanalysis and CMIP6 models in describing Antarctic Bottom Water",
+  "AAOT",
+  "ABI_G16-STAR-L2P-v2.70",
+  "ABI_G16-STAR-L3C-v2.70",
+  "ABI_G17-STAR-L2P-v2.71",
+  "ABI_G17-STAR-L3C-v2.71",
+  "AE_DyOcn",
+  "AE_MoOcn",
+  "AE_Ocean",
+  "AE_WkOcn",
+  "AEROSE",
+  "AHI_H08-STAR-L2P-v2.70",
+  "AHI_H08-STAR-L3C-v2.70",
+  "AMLR",
+  "AMSR2-REMSS-L2P_RT-v8.2",
+  "AMSR2-REMSS-L2P-v8.2"
+ ],
+ "T15-06": [
+  "E3SM-1-1-ECA",
+  "GPCP",
+  "CERES",
+  "ERA5",
+  "ERA-INT",
+  "GPCP-2-3",
+  "ERA-5",
+  "CERES-EBAF-4-1",
+  "CRU",
+  "GPCPDAY",
+  "GPCPMON",
+  "IMERG"
+ ],
+ "T15-05": [
+  "MPI-ESM1-2-XR",
+  "Argo",
+  "CloudSat",
+  "EN4",
+  "ERA5",
+  "GPCP",
+  "HOAPS",
+  "CER_CCCM_Aqua-FM3-MODIS-CAL-CS",
+  "CER-NEWS_CCCM_Aqua-FM3-MODIS-CAL-CS",
+  "AIRS_CPR_IND",
+  "AIRS_CPR_MAT",
+  "AIRSM_CPR_MAT",
+  "GPCPDAY",
+  "GPCPMON",
+  "SPURS2_PALS"
+ ],
+ "T15-07": [
+  "ERA5",
+  "ERA-I",
+  "CRU",
+  "HadISST",
+  "NOAA ERSSTv5",
+  "HadCRUT4.6",
+  "HadSLP2",
+  "RAPID",
+  "CERES-EBAF"
+ ],
+ "T15-09": [
+  "ObservationalDataset_fd2deef5-8f0c-453d-97c5-e037fd06b0de"
+ ],
+ "T15-08": [
+  "Atlantic meridional mode (AMM) index",
+  "Atlantic multidecadal oscillation (AMO) index",
+  "CloudSat",
+  "NCEP/EMC merged ground-based and radar-derived hourly precipitation dataset",
+  "Ni\u00f1o-3.4 index",
+  "Observed TC data (North Atlantic)"
+ ],
+ "T16-02": [],
+ "T16-03": [],
+ "T16-01": [],
+ "T16-05": [],
+ "T16-04": [],
+ "T17-01": [
+  "AWI",
+  "BCC",
+  "NCAR",
+  "THU",
+  "CMCC",
+  "EC-Earth-Consortium",
+  "NOAA-GFDL",
+  "DKRZ",
+  "DWD",
+  "MPI-M",
+  "MRI",
+  "NCC",
+  "AS-RCEC"
+ ],
+ "T15-10": [],
+ "T17-02": [
+  "CSIRO",
+  "BCC",
+  "CCCma",
+  "CNRM-CERFACS",
+  "NOAA-GFDL",
+  "IPSL",
+  "MIROC",
+  "MRI",
+  "NCC"
+ ],
+ "T17-05": [],
+ "T17-04": [
+  "CSIRO-ARCCSS",
+  "CSIRO",
+  "CCCma",
+  "NCAR",
+  "CNRM-CERFACS",
+  "AWI",
+  "EC-Earth-Consortium",
+  "MIROC",
+  "MPI-M",
+  "MRI",
+  "NCC",
+  "MOHC",
+  "NERC",
+  "NIMS-KMA",
+  "NIWA"
+ ],
+ "T17-03": []
+}

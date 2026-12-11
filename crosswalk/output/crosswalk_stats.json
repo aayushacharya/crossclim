@@ -1,0 +1,223 @@
+{
+  "variables_total": 3410,
+  "items_total": 2594,
+  "items_cf": 860,
+  "items_variable": 1734,
+  "items_mapped": 2529,
+  "items_with_nvs": 204,
+  "items_linked_to_gesdisc": 2529,
+  "variables_mapped": 3338,
+  "variables_linked_to_gesdisc": 3338,
+  "variables_linked_to_gesdisc_with_datasets": 3338,
+  "nvs_llm_items_compared": 204,
+  "nvs_llm_same_keyword": 111,
+  "nvs_llm_same_topic_term": 179,
+  "gesdisc_match_counts": {
+    "ancestor": 1210,
+    "exact": 4274
+  },
+  "top_gesdisc_keywords": [
+    [
+      "EMISSIONS",
+      593
+    ],
+    [
+      "NON-METHANE HYDROCARBONS/VOLATILE ORGANIC COMPOUNDS",
+      404
+    ],
+    [
+      "BIOMASS BURNING",
+      320
+    ],
+    [
+      "FORESTS",
+      186
+    ],
+    [
+      "CARBON AND HYDROCARBON COMPOUNDS",
+      146
+    ],
+    [
+      "DEFORESTATION",
+      103
+    ],
+    [
+      "AEROSOLS",
+      100
+    ],
+    [
+      "HEAT FLUX",
+      97
+    ],
+    [
+      "PEATLANDS",
+      94
+    ],
+    [
+      "CARBON",
+      87
+    ],
+    [
+      "SAVANNAS",
+      80
+    ],
+    [
+      "SHORTWAVE RADIATION",
+      62
+    ],
+    [
+      "HALOCARBONS",
+      62
+    ],
+    [
+      "METHANE",
+      56
+    ],
+    [
+      "NITROGEN",
+      52
+    ],
+    [
+      "NITROGEN OXIDES",
+      52
+    ],
+    [
+      "AEROSOL PARTICLE PROPERTIES",
+      49
+    ],
+    [
+      "HYDROFLUOROCARBONS",
+      48
+    ],
+    [
+      "ATMOSPHERIC CARBON DIOXIDE",
+      44
+    ],
+    [
+      "ORGANIC PARTICLES",
+      43
+    ],
+    [
+      "FIRE ECOLOGY",
+      42
+    ],
+    [
+      "LONGWAVE RADIATION",
+      39
+    ],
+    [
+      "WILDFIRES",
+      38
+    ],
+    [
+      "ATMOSPHERE",
+      36
+    ],
+    [
+      "SEA ICE",
+      36
+    ]
+  ],
+  "top_gesdisc_dataset_anchors": [
+    [
+      "ATMOSPHERIC CHEMISTRY",
+      1172
+    ],
+    [
+      "AIR QUALITY",
+      629
+    ],
+    [
+      "TERRESTRIAL ECOSYSTEMS",
+      365
+    ],
+    [
+      "ENVIRONMENTAL IMPACTS",
+      324
+    ],
+    [
+      "AEROSOLS",
+      275
+    ],
+    [
+      "ATMOSPHERIC RADIATION",
+      235
+    ],
+    [
+      "OCEAN CHEMISTRY",
+      220
+    ],
+    [
+      "SOILS",
+      176
+    ],
+    [
+      "VEGETATION",
+      150
+    ],
+    [
+      "ECOLOGICAL DYNAMICS",
+      148
+    ],
+    [
+      "CLOUDS",
+      135
+    ],
+    [
+      "OCEAN CIRCULATION",
+      135
+    ],
+    [
+      "ATMOSPHERIC WINDS",
+      126
+    ],
+    [
+      "SEA ICE",
+      117
+    ],
+    [
+      "HABITAT CONVERSION/FRAGMENTATION",
+      106
+    ],
+    [
+      "SNOW/ICE",
+      98
+    ],
+    [
+      "ECOSYSTEMS",
+      95
+    ],
+    [
+      "OCEAN HEAT BUDGET",
+      84
+    ],
+    [
+      "ATMOSPHERIC TEMPERATURE",
+      78
+    ],
+    [
+      "PRECIPITATION",
+      74
+    ],
+    [
+      "ATMOSPHERIC WATER VAPOR",
+      71
+    ],
+    [
+      "ATMOSPHERIC/OCEAN INDICATORS",
+      47
+    ],
+    [
+      "SALINITY/DENSITY",
+      47
+    ],
+    [
+      "NATURAL HAZARDS",
+      38
+    ],
+    [
+      "ATMOSPHERE",
+      36
+    ]
+  ]
+}

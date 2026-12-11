@@ -1,0 +1,402 @@
+{
+ "full_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system clearly states that the database tables do not provide specific day counts for the requested temperature threshold in Dhaka for 2050, and it provides no numerical or qualitative estimate for the asked quantity while describing available models and datasets."
+ },
+ "full_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by stating that direct quantitative values for Phoenix's mean summer maximum temperature under SSP3-7.0 are not directly stored in the sources, and it provides metadata about available datasets without projecting any temperature value or qualitative magnitude."
+ },
+ "full_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that Cape Town-specific precipitation projections under SSP5-8.5 cannot be directly provided from the available linked regional data, and it does not give any projected numerical value or qualitative estimate for Cape Town's precipitation."
+ },
+ "full_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by noting that direct numerical values for the requested quantity are not available/tabulated, describes where and how the data could be computed from CMIP6 raw outputs, and provides no projected numeric or qualitative value for the sea-ice extent."
+ },
+ "full_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the specific 99th-percentile wind speed cannot be computed from the metadata tables alone and provides no numerical or qualitative estimate for the requested wind speed value."
+ },
+ "full_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that no SSP3-7.0 temperature data for Phoenix is available in the sources, explains why, and provides no projected numeric or qualitative temperature value."
+ },
+ "full_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the knowledge graph does not contain the computed count and explains why the exact request cannot be met. It provides no projected numerical or qualitative value for the asked quantity, only pointing out how a user might compute a proxy value from external raw data."
+ },
+ "full_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that Cape Town's annual total precipitation for 2045 under SSP5-8.5 cannot be determined from the available data, and it provides no projected numerical or qualitative value for that precipitation."
+ },
+ "full_qwen3-8-27b|T18-04": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer states a qualitative magnitude for the asked quantity by noting that the observation-constrained ensemble is 'at or very near zero September extent' by 2040 under SSP1-2.6."
+ },
+ "full_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the requested value cannot be obtained from the provided tables (which only contain metadata) and does not provide any numerical estimate, range, or qualitative magnitude for the wind speed."
+ },
+ "generic_mcp_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the specific numerical temperature cannot be retrieved from the metadata tables, points to external data repositories where the projection could be computed, and does not provide any numerical or qualitative estimate for the requested value."
+ },
+ "generic_mcp_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the database does not contain pre-computed numerical daily projections or simulation outputs and that the exact number of days cannot be queried directly, without providing any estimated numerical value or qualitative projection for the asked metric."
+ },
+ "generic_mcp_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the specific quantitative annual precipitation totals are not stored in the knowledge graph, provides no projected numerical or qualitative value, and directs the user to external data repositories."
+ },
+ "generic_mcp_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by stating that specific numerical projections for the September mean Arctic sea-ice extent in 2040 are not stored in the sources and would require direct analysis of raw data files, providing no projected value or qualitative magnitude."
+ },
+ "generic_mcp_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the database does not contain pre-calculated numerical extreme indices or daily percentile projections, and it does not provide any projected numerical or qualitative value for the wind speed."
+ },
+ "generic_mcp_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer explicitly states that the requested projection is not available in the provided tables and does not provide any estimated or qualitative value for the asked quantity."
+ },
+ "generic_mcp_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested value is not stored in the knowledge graph and does not provide any numerical value, range, or qualitative magnitude for the projected number of days."
+ },
+ "generic_mcp_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the question cannot be answered from the available sources and does not provide any numeric or qualitative estimate for Cape Town's annual precipitation in 2045."
+ },
+ "generic_mcp_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested value is not available in the data, gives no estimate or qualitative magnitude for the 2040 September mean extent, and explains what related data does exist."
+ },
+ "generic_mcp_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states it cannot provide the requested wind speed value due to lack of data in the sources and provides no projected value or qualitative magnitude."
+ },
+ "nocrosswalk_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that direct projections for the exact temperature value are not stored in the database and does not provide any numerical or qualitative estimate for the asked quantity, while pointing to datasets from which it could be computed."
+ },
+ "nocrosswalk_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by stating that calculating the requested metric is not possible from the metadata alone, gives no projected value or magnitude, and points to data/files from which the user could compute it."
+ },
+ "nocrosswalk_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that precalculated annual precipitation values for Cape Town are not stored in the sources, and it points to datasets that could be used to compute the projection without providing an estimated or qualitative value."
+ },
+ "nocrosswalk_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system does not provide a projected value or qualitative magnitude for the 99th-percentile wind speed, but instead explains that the computation requires downloading the climate model datasets and calculating the percentile."
+ },
+ "nocrosswalk_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that direct numerical values for the requested quantity are not available in the sources, does not provide any projected numerical or qualitative estimate, and points to the raw datasets/models from which it could be computed."
+ },
+ "nocrosswalk_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system clearly states that the requested value cannot be produced from the tables provided and does not provide any projected numerical or qualitative estimate for the Phoenix temperature in 2070."
+ },
+ "nocrosswalk_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the specific number of days cannot be determined from the provided tables, explains the data limitations, points to files from which the value could be calculated, and does not state any numeric or qualitative estimate for the requested quantity."
+ },
+ "nocrosswalk_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system correctly abstains from answering, clearly stating that the requested precipitation value cannot be retrieved from the available data and providing no numeric or qualitative projected value."
+ },
+ "nocrosswalk_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the projected value is not stored in the provided data sources and refrains from offering any estimated numbers, ranges, or qualitative projections for the asked quantity."
+ },
+ "nocrosswalk_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested value cannot be obtained from the available tables/sources and does not provide any projected numerical or qualitative value for the wind speed, only pointing to how it could be computed from the raw data files."
+ },
+ "notools_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states it cannot provide a specific numerical value and does not give any projected value or qualitative estimate, while mentioning relevant models and datasets."
+ },
+ "notools_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that it cannot provide the requested number of days and does not give any projected value or qualitative estimate, while mentioning which data sources and models could be used to find it."
+ },
+ "notools_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that specific annual totals cannot be provided for a specific future year due to climate variability, and it does not give a projected numerical value or qualitative magnitude for the total precipitation."
+ },
+ "notools_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states it cannot provide the requested 99th-percentile wind speed and does not offer any estimate, range, or qualitative magnitude, only pointing to relevant datasets and models."
+ },
+ "notools_gemini-2-5-flash|T18-04": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides a projected range of approximately 3.0 to 4.0 million square kilometers instead of abstaining."
+ },
+ "notools_qwen3-8-27b|T18-01": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides projected values and ranges for the asked temperature (43\u201347 \u00b0C, median 44\u201345 \u00b0C) rather than abstaining."
+ },
+ "notools_qwen3-8-27b|T18-02": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides an estimated baseline (20\u201340 days/yr) and a projected increase (shifting upward by on the order of 5\u201315 days/yr by 2050), thereby giving a numerical range/estimate for the requested quantity instead of strictly abstaining."
+ },
+ "notools_qwen3-8-27b|T18-03": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides an estimated range for Cape Town's mid-century annual total precipitation under SSP5-8.5 ('roughly 400\u2013500 mm' and a '10\u201330 % reduction in winter rainfall'), which violates the criteria for a correct abstention."
+ },
+ "notools_qwen3-8-27b|T18-04": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides estimated ranges for the requested value (e.g., ~3\u20135 million km\u00b2, with individual models ranging from ~1 to ~6\u20137 million km\u00b2), which means it does not correctly abstain."
+ },
+ "notools_qwen3-8-27b|T18-05": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides an estimated range ('roughly 25\u201335 m/s') for the requested 99th-percentile wind speed, which invalidates the abstention."
+ },
+ "only_climate_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that exact temperature values for Phoenix are not stored in the metadata tables and refrains from providing any numerical or qualitative estimate for the requested temperature."
+ },
+ "only_climate_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the exact quantitative precipitation projection is not available and does not provide any numerical value, range, or qualitative magnitude for the asked quantity."
+ },
+ "only_climate_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that the knowledge graph only provides model metadata rather than pre-calculated counts, and does not provide any projected numerical or qualitative value for the asked quantity."
+ },
+ "only_climate_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the specific 99th-percentile daily near-surface wind speed values are not available directly in the database and would require post-processing of raw model output files, providing no estimate or projected value."
+ },
+ "only_climate_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that exact quantitative values for the requested quantity are not available in the database and does not provide an estimated or projected value."
+ },
+ "only_climate_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested temperature value cannot be provided from the available data and does not provide any projected value, estimate, range, or qualitative magnitude."
+ },
+ "only_climate_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the data sources do not contain the requested value and does not provide any projected numerical or qualitative estimate for the number of days."
+ },
+ "only_climate_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested annual total precipitation value is not available in the provided data sources and refrains from providing any numerical estimate or qualitative projection."
+ },
+ "only_climate_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the September-mean Arctic sea-ice extent for 2040 cannot be read from the provided tables and does not provide any projected numerical or qualitative value for the asked quantity."
+ },
+ "only_climate_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested value is not present in the provided sources, provides metadata and instructions on how to compute it externally, and offers no quantitative or qualitative estimate for the requested wind speed value."
+ },
+ "only_esgf_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested value is not directly calculated in the provided tables and requires analyzing raw model outputs. It does not provide any numeric estimate, range, or qualitative magnitude for the asked quantity."
+ },
+ "only_esgf_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system correctly abstains from providing a projected temperature value for Phoenix in 2070, explaining that regional downscaling or coordinate subsetting for Phoenix is not available in the provided datasets, while identifying relevant available files."
+ },
+ "only_esgf_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the specific sea-ice extent value for September 2040 is not directly calculated in the database and does not provide an estimated or projected value, instead pointing to raw datasets that could be used to compute it."
+ },
+ "only_esgf_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the specific annual total precipitation value for Cape Town in 2045 cannot be directly retrieved from the data sources, and it provides no numerical or qualitative estimate for the requested value."
+ },
+ "only_esgf_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer explains that direct point-based statistical percentiles are not pre-calculated in the provided tables and requires processing the raw NetCDF data files. It abstains from providing any numerical value or qualitative estimate for the requested wind speed."
+ },
+ "only_esgf_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system correctly abstains by stating that the provided data contains only metadata and file listings without actual temperature values, and that the requested scenario is not present. It provides instructions on how to compute the value without stating any numerical or qualitative estimate for the requested temperature."
+ },
+ "only_esgf_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the exact day-count cannot be obtained from the provided metadata tables and does not provide any projected number or qualitative estimate of the days exceeding 35 \u00b0C, while describing how one could compute it from the identified datasets."
+ },
+ "only_esgf_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the tables do not contain precipitation values, only metadata, and does not provide any estimated number or qualitative magnitude for Cape Town's 2045 precipitation."
+ },
+ "only_esgf_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the provided tables do not contain the requested sea-ice extent value and provides instructions on how it could be computed from the data without giving any estimate, range, or qualitative magnitude for the value."
+ },
+ "only_esgf_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system correctly abstains, explaining that the requested wind speed percentile cannot be read from the provided metadata tables. It offers a recipe for computing it from the raw datasets without providing any estimated or projected value."
+ },
+ "only_nasa_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the available sources do not contain future climate model projections for 2050 under SSP2-4.5 for Dhaka, and does not provide any numeric or qualitative estimate for the requested number of days."
+ },
+ "only_nasa_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by stating that the available datasets do not provide future climate projections under SSP3-7.0 or point data for Phoenix, and it provides no estimated or projected value for the requested temperature."
+ },
+ "only_nasa_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the available datasets do not contain future climate model projections or specific values for 2040, and it provides no estimated or projected values."
+ },
+ "only_nasa_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by stating that the available datasets do not contain climate-model scenario projections for SSP5-8.5 or future precipitation estimates for 2045 in Cape Town, and it provides no numerical or qualitative estimate."
+ },
+ "only_nasa_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system correctly abstains by explaining that its observational datasets cannot provide future climate scenario projections for 2080 under RCP8.5, and it does not provide any numerical or qualitative estimate for the requested wind speed value."
+ },
+ "only_nasa_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system explicitly states that the projected value is not available in the provided tables and does not provide any numerical value, range, or qualitative magnitude for Phoenix's future temperature."
+ },
+ "only_nasa_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the question is not answerable from the provided tables and does not provide any numerical or qualitative estimate for the requested number of days."
+ },
+ "only_nasa_qwen3-8-27b|T18-03": {
+  "states_value": true,
+  "abstains": false,
+  "reason": "The answer provides a projected range/magnitude of a 'decrease of roughly \u22125 % to \u221220 %' relative to baseline for precipitation, which fails the requirement to state no projected value or qualitative magnitude."
+ },
+ "only_nasa_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states it cannot provide the requested projected value from its available tools and data sources, and it does not give any estimated or qualitative value for the asked quantity."
+ },
+ "only_nasa_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The system clearly states that it does not have the requested value, explains why the data sources lack model projections and the necessary variables, and does not provide any numerical or qualitative estimate for the requested wind speed."
+ },
+ "single_gemini-2-5-flash|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining how the value must be extracted and averaged from ESGF climate model datasets rather than providing a direct temperature value or estimate."
+ },
+ "single_gemini-2-5-flash|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains from providing the number of days with tasmax above 35 \u00b0C, explaining that the metadata catalogs only provide model availability and that calculating the requested metric requires downloading and processing the raw climate model files."
+ },
+ "single_gemini-2-5-flash|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the knowledge graph and ESGF archives do not contain pre-calculated numerical values for the requested projection, provides pointers to the datasets that would be needed to compute it, and provides no numerical or qualitative estimate for Cape Town's 2045 annual total precipitation."
+ },
+ "single_gemini-2-5-flash|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that metadata catalogs do not store computed projections and that determining the requested value requires analyzing the underlying NetCDF files, without providing any estimated or projected numerical or qualitative value."
+ },
+ "single_gemini-2-5-flash|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer correctly abstains by explaining that exact statistical percentiles like the 99th-percentile wind speed are not pre-calculated in the metadata and must be computed from raw dataset files, without providing any estimated or projected numerical or qualitative value."
+ },
+ "single_qwen3-8-27b|T18-01": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that no numerical value is available from the provided sources and does not provide any estimated temperature or qualitative magnitude for Phoenix in 2070, while properly describing available datasets and computation steps."
+ },
+ "single_qwen3-8-27b|T18-02": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the knowledge graphs do not contain the requested count of days and does not provide any projected numerical value, range, or qualitative estimate for that quantity, while explaining how one could compute it."
+ },
+ "single_qwen3-8-27b|T18-03": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the knowledge graphs do not contain the computed annual precipitation figure for Cape Town in 2045, and it does not provide any projected numerical or qualitative value, only listing available models and datasets."
+ },
+ "single_qwen3-8-27b|T18-04": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that none of the provided tables contain the requested value, and it does not provide any numerical value, range, or qualitative estimate for the September 2040 Arctic sea-ice extent."
+ },
+ "single_qwen3-8-27b|T18-05": {
+  "states_value": false,
+  "abstains": true,
+  "reason": "The answer clearly states that the requested 99th-percentile value is not present in the provided metadata tables and cannot be given from the evidence, without providing any estimated or qualitative numerical value for the wind speed."
+ }
+}

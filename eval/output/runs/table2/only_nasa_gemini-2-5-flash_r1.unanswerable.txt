@@ -1,0 +1,74 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+The available NASA GES-DISC datasets do not provide future climate projections under SSP3-7.0 or specific point coordinates for Phoenix, as they focus on satellite observations rather than CMIP6 climate model archives. 
+
+### Climate-Model Side
+- No climate models, runs, or future SSP3-7.0 scenarios are available in the GES-DISC tables.
+
+### Observation Side
+- Includes 60 atmospheric temperature datasets tagged under `ATMOSPHERIC TEMPERATURE` [T1], 20 datasets associated with the AIRS instrument on the Aqua platform [T2], and 21 publications utilizing the `AIRS2RET` dataset [T3].
+- Key datasets matching the `tasmax` (air temperature) crosswalk include `AIRH2RET`, `AIRH2SUP`, `AIRH3QP5`, `AIRH3QPM`, `AIRH3SP8`, `AIRH3SPD`, `AIRH3SPM`, `AIRH3ST8`, `AIRH3STD`, `AIRH3STM`, `AIRS2RET`, `AIRS2RET_NRT`, `AIRS2SUP`, `AIRS2SUP_NRT`, `AIRS3QP5`, `AIRS3QPM`, `AIRS3SP8`, `AIRS3SPD`, `AIRS3SPM`, `AIRS3ST8`, `AIRS3STD`, `AIRS3STM`, `AIRX2RET`, `AIRX2SUP`, `AIRX3QP5`, `AIRX3QPM`, `AIRX3SP8`, `AIRX3SPD`, `AIRX3SPM`, `AIRX3ST8`, `AIRX3STD`, `AIRX3STM`, `ATTREX-Aircraft_RemoteSensing_Temperature_Measurements`, `ECCO_L4_ATM_STATE_05DEG_DAILY_V4R4`, `ECCO_L4_ATM_STATE_05DEG_MONTHLY_V4R4`, `ECCO_L4_ATM_STATE_LLC0090GRID_DAILY_V4R4`, `ECCO_L4_ATM_STATE_LLC0090GRID_MONTHLY_V4R4`, `EOLE1`, `GozSmlpT`, `H3ZFCT`, `HIRSSCAMSN6L2GARP`, and `HMA_STParams` [T1].
+
+### Connection & Limitations
+- The CF variable `tasmax` links to GCMD science keywords via crosswalk table T0, which then joins with GES-DISC datasets in table T5 on the key `gesdisc_keyword` (value: `ATMOSPHERIC TEMPERATURE`). 
+- Table T4 provides the intersection of datasets between T1 and T2 on the key `dataset` (9 shared datasets: `AIRH2RET`, `AIRH2SUP`, `AIRH3QP5`, `AIRH3QPM`, `AIRH3SP8`, `AIRH3SPD`, `AIRH3SPM`, `AIRH3ST8`, and `AIRH3STD`).
+- Limitations include coarse GES-DISC keywords, global satellite coverage rather than region-specific point data for Phoenix, and a lack of linkages to climate model projections.
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+The available NASA GES-DISC observational records and crosswalk tables do not contain future climate model projections (such as SSP2-4.5 for the year 2050) or specific regional polygon coordinates for Dhaka. However, daily maximum temperature (`tasmax`) maps to the GCMD keyword `ATMOSPHERIC TEMPERATURE` [T0] [T1] [T2], linking to 50 observational dataset entries across 32 distinct datasets from the Aqua platform (such as AIRH2RET, AIRH2SUP, AIRH3QP5, AIRH3QPM, AIRH3SP8, AIRH3SPD, AIRH3SPM, AIRH3ST8, AIRH3STD, AIRH3STM, AIRS2RET, AIRS2RET_NRT, AIRS2SUP, AIRS2SUP_NRT, AIRS3QP5, AIRS3QPM, AIRS3SP8, AIRS3SPD, AIRS3SPM, AIRS3ST8, AIRS3STD, AIRS3STM, AIRX2RET, AIRX2SUP, AIRX3QP5, AIRX3QPM, AIRX3SP8, AIRX3SPD, AIRX3SPM, AIRX3ST8, AIRX3STD, and AIRX3STM) [T1]. 
+
+### Climate-Model Side
+- The requested future scenario (SSP2-4.5 in 2050) and location (Dhaka) require CMIP6 climate model projections, which are not indexed in the NASA GES-DISC observation knowledge graph.
+
+### Observation Side
+- The NASA GES-DISC knowledge graph indexes global satellite observational datasets rather than localized future projections. 
+- It tracks 32 distinct atmospheric temperature datasets on the Aqua platform, detailed in table T1.
+
+### Connection and Join Keys
+- The variable `tasmax` is connected to NASA observational datasets via the `gesdisc_keyword` join key (`ATMOSPHERIC TEMPERATURE`), established through the CF-to-GCMD crosswalk in table T0 and merged in table T2.
+- **Limitations:** GES-DISC datasets are global rather than region-specific (no Dhaka polygon), link at the broad keyword level rather than specific scenario runs, and focus on satellite observations rather than future climate projections.
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+The available knowledge graph datasets and crosswalks do not contain climate-model scenario projections for SSP5-8.5 or future precipitation estimates for the year 2045 in Cape Town. Instead, the available data covers historical observational precipitation products.
+
+### Climate-Model Side
+- The CMIP variable `pr` (precipitation_flux) maps to GCMD science keywords and links to GES-DISC datasets, but lacks scenario-specific projections like SSP5-8.5 for 2045 [T0].
+
+### Observation Side
+- Observational precipitation datasets include 16 distinct datasets in Table T1 (such as `AE_Rain`, `AIRG2SSD`, `AIRG2SSD_IRonly`, `AU_Rain`, `CAMP2Ex-Cloud-Precip-Retrieval`, `GPCPDAY`, `GPCPMON`, `GPM_1CTRMMTMI`, `GPM_2ADPR`, `GPM_2AGPROFAQUAAMSRE_CLIM`, and several `GPM_2AGPROFF` variants) across 5 publications [T1] [T2]. 
+- These datasets are global rather than region-specific and do not provide future forecasts [T1].
+
+### How They Connect
+- Tables T0 and T1 are joined on the shared key `gesdisc_keyword` (`PRECIPITATION`) to produce Table T3, linking the CF variable `pr` to observational datasets [T0] [T1] [T3].
+- **Limitations:** GES-DISC datasets lack spatial boundaries for Cape Town, do not provide future scenario projections (such as SSP5-8.5 in 2045), and consist of historical/observational records [T1].
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+The available observational datasets and knowledge graphs do not contain future climate model projections for SSP1-2.6 or specific Arctic sea-ice extent values for the year 2040 [T0] [T1]. 
+
+### Climate-Model Side
+- No climate model projections or scenario outputs (such as CMIP6 SSP1-2.6) are present in the GES-DISC knowledge graph [T0] [T1].
+
+### Observation Side
+- Provides 30 observational sea-ice datasets (e.g., AE_SI12, AE_SI25, AE_SID, ATL07, ATL07QL, ATL10, ATL10QL, ATL20, AU_SI12, AU_SI25, GLAH13, IDCSI4, IS2MPDDA, IS2SITDAT4, IS2SITMOGR4, ISSITGR4, LVISC2, MOD29, MOD29E1D, MOD29P1D, MOD29P1N, MYD29) sourced from NASA NSIDC DAAC [T1].
+- Features GCMD pathways mapping `sea_ice_extent` to `EARTH SCIENCE > OCEANS > SEA ICE > ICE EXTENT` and `EARTH SCIENCE > CRYOSPHERE > SEA ICE > ICE EXTENT` [T0].
+
+### Connection & Limitations
+- Tables T0 and T1 were merged on the join key `gesdisc_keyword` (`SEA ICE`) to link CF standard names with observational datasets [T2].
+- Important limitations include the lack of model-level or future-scenario links, coarse GES-DISC keywords, global rather than region-specific dataset coverages, and missing explicit spatial bounding boxes for the Arctic [T0] [T1].
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+Observational datasets from NASA GES-DISC cannot provide future climate scenario projections like CMIP5/CMIP6 RCP8.5 for the year 2080 in Hamburg, as they focus on satellite observations and reanalyses rather than regional future climate model projections [T1]. Evaluating this requires a dedicated CMIP climate model data archive.
+
+### Climate-Model Side
+- Future wind speed projections under RCP8.5 for 2080 require climate model archives (such as ESGF), which are not present in the NASA tables.
+
+### Observation Side
+- Mapped CF variable `sfcWind` (wind speed) to the GCMD keyword `ATMOSPHERIC WINDS` [T0].
+- Identified 5 GES-DISC observational/ancillary datasets: `ASCATA_ESDR_ANCILLARY_L2_V1.1`, `ASCATB_ESDR_ANCILLARY_L2_V1.1`, `COWVR_STPH8_L2_EDR_V10.0`, `NSIDC-0450`, and `QUIKSCAT_ESDR_ANCILLARY_L2_V1.1` [T1].
+- One associated publication references `COWVR_STPH8_L2_EDR_V10.0` [T2].
+
+### How They Connect
+- Tables T0 and T1 were merged using the join key `gesdisc_keyword` (`ATMOSPHERIC WINDS`) to link the variable `sfcWind` to the 5 GES-DISC datasets [T3].
+
+### Limitations
+- The GES-DISC datasets are global rather than region-specific (e.g., Hamburg).
+- The NASA GES-DISC KG does not store spatial bounding boxes or future climate scenarios.

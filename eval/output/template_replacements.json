@@ -1,0 +1,705 @@
+{
+ "T04-01": {
+  "reason": "gold size 42 > 30",
+  "original_fill": {
+   "platform": "ALOS",
+   "n_papers": 8
+  },
+  "reserve_index": 0,
+  "fill": {
+   "platform": "ADEOS-II",
+   "n_papers": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ },
+ "T07-03": {
+  "reason": "empty",
+  "original_fill": {
+   "doi": "https://doi.org/10.1088/1748-9326/aac2f8",
+   "title": "Temperature and precipitation extremes under current, 1.5 °C and 2.0 °C global warming above pre-industrial levels over Botswana, and implications for climate change vulnerability",
+   "paper_sources": [
+    "GFDL-ESM2M"
+   ],
+   "variable": "tosga",
+   "experiment": "historical"
+  },
+  "reserve_index": 2,
+  "fill": {
+   "doi": "https://doi.org/10.1029/2022jd036675",
+   "title": "On the Effect of Historical SST Patterns on Radiative Feedback",
+   "paper_sources": [
+    "CESM2",
+    "CNRM-CM6-1",
+    "CanESM5",
+    "GFDL-AM4",
+    "GFDL-CM4",
+    "HadGEM3-GC31-LL",
+    "IPSL-CM6A-LR",
+    "MIROC6",
+    "MPI-ESM1-2-LR",
+    "MRI-ESM2-0"
+   ],
+   "variable": "sispeed",
+   "experiment": "abrupt-4xCO2"
+  },
+  "gold_size": 7,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 0"
+   }
+  ]
+ },
+ "T07-04": {
+  "reason": "empty",
+  "original_fill": {
+   "doi": "https://doi.org/10.1038/s41597-026-06865-5",
+   "title": "A century long ensemble streamflow dataset in the Pacific Northwest to support water security assessments",
+   "paper_sources": [
+    "CMCC-CM2-SR5",
+    "CanESM5",
+    "MIROC-ES2L",
+    "MPI-ESM1-2-LR",
+    "NorESM2-MM"
+   ],
+   "variable": "et",
+   "experiment": "historical"
+  },
+  "reserve_index": 5,
+  "fill": {
+   "doi": "https://doi.org/10.1038/s41467-023-36804-6",
+   "title": "Non-monotonic changes in Asian Water Towers’ streamflow at increasing warming levels",
+   "paper_sources": [
+    "EC-Earth3-Veg",
+    "UKESM1-0-LL"
+   ],
+   "variable": "evspsblpot",
+   "experiment": "historical"
+  },
+  "gold_size": 1,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 3,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 4,
+    "skipped": "gold size 0"
+   }
+  ]
+ },
+ "T07-06": {
+  "reason": "empty",
+  "original_fill": {
+   "doi": "https://doi.org/10.1175/bams-d-17-0281.1",
+   "title": "Defining Single Extreme Weather Events in a Climate Perspective",
+   "paper_sources": [
+    "GFDL-ESM2M"
+   ],
+   "variable": "rivo",
+   "experiment": "historical"
+  },
+  "reserve_index": 6,
+  "fill": {
+   "doi": "https://doi.org/10.5194/acp-26-8553-2026",
+   "title": "Decomposing pre-industrial to present-day land use change forcing in the UK Earth System Model",
+   "paper_sources": [
+    "NorESM2-LM"
+   ],
+   "variable": "cdnc",
+   "experiment": "piClim-control"
+  },
+  "gold_size": 1,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 3,
+    "skipped": "gold size 0"
+   },
+   {
+    "reserve": 4,
+    "skipped": "gold size 0"
+   }
+  ]
+ },
+ "T10-01": {
+  "reason": "gold size 106 > 30",
+  "original_fill": {
+   "instrument": "OLS",
+   "ges_label": "OLS",
+   "n_papers": 2
+  },
+  "reserve_index": 8,
+  "fill": {
+   "instrument": "VTPR",
+   "ges_label": "VTPR",
+   "n_papers": 4
+  },
+  "gold_size": 5,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 114"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 51"
+   },
+   {
+    "reserve": 2,
+    "skipped": "gold size 43"
+   },
+   {
+    "reserve": 3,
+    "skipped": "gold size 53"
+   },
+   {
+    "reserve": 4,
+    "skipped": "gold size 56"
+   },
+   {
+    "reserve": 5,
+    "skipped": "gold size 55"
+   },
+   {
+    "reserve": 6,
+    "skipped": "gold size 33"
+   },
+   {
+    "reserve": 7,
+    "skipped": "gold size 537"
+   }
+  ]
+ },
+ "T10-02": {
+  "reason": "gold size 682 > 30",
+  "original_fill": {
+   "instrument": "AMSU-A",
+   "ges_label": "AMSU-A",
+   "n_papers": 16
+  },
+  "reserve_index": 17,
+  "fill": {
+   "instrument": "AHI",
+   "ges_label": "AHI",
+   "n_papers": 4
+  },
+  "gold_size": 22,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 114"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 51"
+   },
+   {
+    "reserve": 2,
+    "skipped": "gold size 43"
+   },
+   {
+    "reserve": 3,
+    "skipped": "gold size 53"
+   },
+   {
+    "reserve": 4,
+    "skipped": "gold size 56"
+   },
+   {
+    "reserve": 5,
+    "skipped": "gold size 55"
+   },
+   {
+    "reserve": 6,
+    "skipped": "gold size 33"
+   },
+   {
+    "reserve": 7,
+    "skipped": "gold size 537"
+   },
+   {
+    "reserve": 9,
+    "skipped": "gold size 72"
+   },
+   {
+    "reserve": 10,
+    "skipped": "gold size 60"
+   },
+   {
+    "reserve": 11,
+    "skipped": "gold size 43"
+   },
+   {
+    "reserve": 12,
+    "skipped": "gold size 195"
+   },
+   {
+    "reserve": 13,
+    "skipped": "gold size 166"
+   },
+   {
+    "reserve": 14,
+    "skipped": "gold size 59"
+   },
+   {
+    "reserve": 15,
+    "skipped": "gold size 469"
+   },
+   {
+    "reserve": 16,
+    "skipped": "gold size 84"
+   }
+  ]
+ },
+ "T10-04": {
+  "reason": "gold size 207 > 30",
+  "original_fill": {
+   "instrument": "SBUV/2",
+   "ges_label": "SBUV/2",
+   "n_papers": 14
+  },
+  "reserve_index": 18,
+  "fill": {
+   "instrument": "ACRIM II",
+   "ges_label": "ACRIM II",
+   "n_papers": 8
+  },
+  "gold_size": 19,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 114"
+   },
+   {
+    "reserve": 1,
+    "skipped": "gold size 51"
+   },
+   {
+    "reserve": 2,
+    "skipped": "gold size 43"
+   },
+   {
+    "reserve": 3,
+    "skipped": "gold size 53"
+   },
+   {
+    "reserve": 4,
+    "skipped": "gold size 56"
+   },
+   {
+    "reserve": 5,
+    "skipped": "gold size 55"
+   },
+   {
+    "reserve": 6,
+    "skipped": "gold size 33"
+   },
+   {
+    "reserve": 7,
+    "skipped": "gold size 537"
+   },
+   {
+    "reserve": 9,
+    "skipped": "gold size 72"
+   },
+   {
+    "reserve": 10,
+    "skipped": "gold size 60"
+   },
+   {
+    "reserve": 11,
+    "skipped": "gold size 43"
+   },
+   {
+    "reserve": 12,
+    "skipped": "gold size 195"
+   },
+   {
+    "reserve": 13,
+    "skipped": "gold size 166"
+   },
+   {
+    "reserve": 14,
+    "skipped": "gold size 59"
+   },
+   {
+    "reserve": 15,
+    "skipped": "gold size 469"
+   },
+   {
+    "reserve": 16,
+    "skipped": "gold size 84"
+   }
+  ]
+ },
+ "T11-04": {
+  "reason": "empty",
+  "original_fill": {
+   "model": "NorESM2-LM",
+   "instrument": "SBUV",
+   "n_papers": 1
+  },
+  "reserve_index": 0,
+  "fill": {
+   "model": "MPI-ESM1-2-HR",
+   "instrument": "PALSAR",
+   "n_papers": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ },
+ "T12-01": {
+  "reason": "gold size 38 > 30",
+  "original_fill": {
+   "place": "Timor Leste",
+   "n_papers": 5
+  },
+  "reserve_index": 0,
+  "fill": {
+   "place": "North Korea",
+   "n": 7,
+   "est_gold": 29
+  },
+  "gold_size": 29,
+  "tried": []
+ },
+ "T12-02": {
+  "reason": "gold size 40 > 30",
+  "original_fill": {
+   "place": "Sri Lanka",
+   "n_papers": 36
+  },
+  "reserve_index": 1,
+  "fill": {
+   "place": "Chad",
+   "n": 24,
+   "est_gold": 25
+  },
+  "gold_size": 25,
+  "tried": []
+ },
+ "T12-03": {
+  "reason": "gold size 34 > 30",
+  "original_fill": {
+   "place": "Luxembourg",
+   "n_papers": 29
+  },
+  "reserve_index": 2,
+  "fill": {
+   "place": "Moldova",
+   "n": 12,
+   "est_gold": 26
+  },
+  "gold_size": 26,
+  "tried": []
+ },
+ "T12-04": {
+  "reason": "gold size 47 > 30",
+  "original_fill": {
+   "place": "Somalia",
+   "n_papers": 37
+  },
+  "reserve_index": 3,
+  "fill": {
+   "place": "French Polynesia",
+   "n": 2,
+   "est_gold": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ },
+ "T12-05": {
+  "reason": "gold size 40 > 30",
+  "original_fill": {
+   "place": "Slovenia",
+   "n_papers": 38
+  },
+  "reserve_index": 4,
+  "fill": {
+   "place": "Vanuatu",
+   "n": 10,
+   "est_gold": 2
+  },
+  "gold_size": 2,
+  "tried": []
+ },
+ "T13-01": {
+  "reason": "gold size 83 > 30",
+  "original_fill": {
+   "place": "South Korea",
+   "n_rcms_mentioned": 2
+  },
+  "reserve_index": 0,
+  "fill": {
+   "place": "Tuvalu",
+   "n_rcms": 2,
+   "n_papers": 17,
+   "est_gold": 19
+  },
+  "gold_size": 19,
+  "tried": []
+ },
+ "T13-02": {
+  "reason": "gold size 135 > 30",
+  "original_fill": {
+   "place": "Zimbabwe",
+   "n_rcms_mentioned": 6
+  },
+  "reserve_index": 1,
+  "fill": {
+   "place": "Kazakhstan",
+   "n_rcms": 1,
+   "n_papers": 17,
+   "est_gold": 18
+  },
+  "gold_size": 18,
+  "tried": []
+ },
+ "T13-03": {
+  "reason": "gold size 139 > 30",
+  "original_fill": {
+   "place": "Eritrea",
+   "n_rcms_mentioned": 8
+  },
+  "reserve_index": 2,
+  "fill": {
+   "place": "Norfolk Island",
+   "n_rcms": 2,
+   "n_papers": 17,
+   "est_gold": 19
+  },
+  "gold_size": 19,
+  "tried": []
+ },
+ "T13-04": {
+  "reason": "gold size 77 > 30",
+  "original_fill": {
+   "place": "Ecuador",
+   "n_rcms_mentioned": 3
+  },
+  "reserve_index": 3,
+  "fill": {
+   "place": "New Caledonia",
+   "n_rcms": 2,
+   "n_papers": 17,
+   "est_gold": 19
+  },
+  "gold_size": 19,
+  "tried": []
+ },
+ "T13-05": {
+  "reason": "gold size 116 > 30",
+  "original_fill": {
+   "place": "Mexico",
+   "n_rcms_mentioned": 3
+  },
+  "reserve_index": 5,
+  "fill": {
+   "place": "South Africa",
+   "n_rcms": 1,
+   "n_papers": 0,
+   "est_gold": 1
+  },
+  "gold_size": 1,
+  "tried": [
+   {
+    "reserve": 4,
+    "skipped": "value already used in the dataset"
+   }
+  ]
+ },
+ "T14-04": {
+  "reason": "gold size 35 > 30",
+  "original_fill": {
+   "model": "UKESM1-0-LL",
+   "variable": "cVegTree"
+  },
+  "reserve_index": 1,
+  "fill": {
+   "model": "NICAM16-8S",
+   "variable": "clivi"
+  },
+  "gold_size": 1,
+  "tried": [
+   {
+    "reserve": 0,
+    "skipped": "gold size 0"
+   }
+  ]
+ },
+ "T15-01": {
+  "reason": "gold size 382 > 30",
+  "original_fill": {
+   "model": "NorESM2-LM",
+   "n_overlap_papers": 14
+  },
+  "reserve_index": 0,
+  "fill": {
+   "model": "ECMWF-IFS-HR",
+   "est_gold": 10
+  },
+  "gold_size": 10,
+  "tried": []
+ },
+ "T15-03": {
+  "reason": "gold size 301 > 30",
+  "original_fill": {
+   "model": "NorESM2-MM",
+   "n_overlap_papers": 15
+  },
+  "reserve_index": 1,
+  "fill": {
+   "model": "IPSL-CM6A-LR-INCA",
+   "est_gold": 10
+  },
+  "gold_size": 12,
+  "tried": []
+ },
+ "T15-04": {
+  "reason": "gold size 384 > 30",
+  "original_fill": {
+   "model": "MIROC-ES2L",
+   "n_overlap_papers": 14
+  },
+  "reserve_index": 2,
+  "fill": {
+   "model": "CESM1-CAM5-SE-LR",
+   "est_gold": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ },
+ "T15-05": {
+  "reason": "gold size 595 > 30",
+  "original_fill": {
+   "model": "CanESM5",
+   "n_overlap_papers": 19
+  },
+  "reserve_index": 3,
+  "fill": {
+   "model": "MPI-ESM1-2-XR",
+   "est_gold": 28
+  },
+  "gold_size": 28,
+  "tried": []
+ },
+ "T15-06": {
+  "reason": "gold size 116 > 30",
+  "original_fill": {
+   "model": "HadGEM3-GC31-MM",
+   "n_overlap_papers": 6
+  },
+  "reserve_index": 4,
+  "fill": {
+   "model": "E3SM-1-1-ECA",
+   "est_gold": 10
+  },
+  "gold_size": 11,
+  "tried": []
+ },
+ "T15-07": {
+  "reason": "gold size 82 > 30",
+  "original_fill": {
+   "model": "CIESM",
+   "n_overlap_papers": 1
+  },
+  "reserve_index": 5,
+  "fill": {
+   "model": "GISS-E2-1-G-CC",
+   "est_gold": 27
+  },
+  "gold_size": 27,
+  "tried": []
+ },
+ "T15-08": {
+  "reason": "gold size 61 > 30",
+  "original_fill": {
+   "model": "E3SM-1-0",
+   "n_overlap_papers": 4
+  },
+  "reserve_index": 6,
+  "fill": {
+   "model": "HadGEM3-GC31-LM",
+   "est_gold": 6
+  },
+  "gold_size": 6,
+  "tried": []
+ },
+ "T15-09": {
+  "reason": "gold size 204 > 30",
+  "original_fill": {
+   "model": "CAMS-CSM1-0",
+   "n_overlap_papers": 4
+  },
+  "reserve_index": 7,
+  "fill": {
+   "model": "AWI-CM-1-1-HR",
+   "est_gold": 17
+  },
+  "gold_size": 17,
+  "tried": []
+ },
+ "T15-10": {
+  "reason": "gold size 308 > 30",
+  "original_fill": {
+   "model": "EC-Earth3",
+   "n_overlap_papers": 19
+  },
+  "reserve_index": 8,
+  "fill": {
+   "model": "CESM1-WACCM-SC",
+   "est_gold": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ },
+ "T17-01": {
+  "reason": "empty",
+  "original_fill": {
+   "platform": "QUICKBIRD-2",
+   "n_papers": 1
+  },
+  "reserve_index": 0,
+  "fill": {
+   "platform": "TDX",
+   "n_papers": 3
+  },
+  "gold_size": 13,
+  "tried": []
+ },
+ "T17-03": {
+  "reason": "empty",
+  "original_fill": {
+   "platform": "LANDSAT-9",
+   "n_papers": 1
+  },
+  "reserve_index": 1,
+  "fill": {
+   "platform": "EP-TOMS",
+   "n_papers": 1
+  },
+  "gold_size": 1,
+  "tried": []
+ }
+}

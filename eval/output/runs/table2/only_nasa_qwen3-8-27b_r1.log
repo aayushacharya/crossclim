@@ -1,0 +1,94 @@
+90 items to run (0 already in only_nasa_qwen3-8-27b_r1.jsonl), model qwen3.8:27b
+[ontology] caching failed for planner (RuntimeError: context caching is not available on the local backend); sending the ontology inline instead
+T01-01     76.7s tools= 6 errs=0 tokens=83728/4819 
+T01-02     50.9s tools= 4 errs=0 tokens=54226/3784 
+T01-03     99.4s tools= 9 errs=0 tokens=113995/6004 
+T01-04     56.4s tools= 8 errs=0 tokens=90065/4008 
+T01-05     74.9s tools= 5 errs=0 tokens=72217/6031 
+T03-01     48.7s tools= 4 errs=0 tokens=48747/2706 
+T03-02     58.0s tools= 5 errs=0 tokens=44574/3046 
+T03-03     63.0s tools= 7 errs=0 tokens=62452/3492 
+T03-04     48.8s tools= 3 errs=0 tokens=41044/3625 
+T03-05     68.6s tools= 5 errs=0 tokens=58510/4469 
+T04-01     36.3s tools= 2 errs=0 tokens=40765/3011 
+T04-02     33.1s tools= 2 errs=0 tokens=41252/2336 
+T04-03     46.8s tools= 2 errs=0 tokens=51014/3398 
+T04-04     37.2s tools= 2 errs=0 tokens=41984/2834 
+T04-05     38.8s tools= 2 errs=0 tokens=42937/3089 
+T05-01    131.0s tools= 8 errs=1 tokens=58028/5608 
+T05-02    195.2s tools=11 errs=1 tokens=126171/11945 
+T05-03    245.5s tools=19 errs=3 tokens=169559/12628 
+T05-04    118.0s tools=11 errs=0 tokens=67397/5745 
+T05-05    229.1s tools=18 errs=1 tokens=117124/10279 
+T06-01    149.9s tools=16 errs=3 tokens=128604/8025 
+T06-02    674.9s tools= 7 errs=0 tokens=54093/110076 
+T06-03     97.1s tools= 8 errs=0 tokens=59978/3990 
+T06-04     85.1s tools= 8 errs=0 tokens=59213/5685 
+T06-05    119.6s tools=17 errs=0 tokens=101106/6216 
+T07-01     93.5s tools= 8 errs=0 tokens=78016/5666 
+T07-02     54.2s tools= 5 errs=0 tokens=44049/3907 
+T07-03    101.2s tools= 5 errs=0 tokens=44681/7015 
+T07-04     75.6s tools= 4 errs=0 tokens=42061/6172 
+T07-05     41.0s tools= 2 errs=0 tokens=36144/3272 
+T07-06     61.3s tools= 2 errs=0 tokens=69129/4633 
+T07-07     60.0s tools= 3 errs=0 tokens=69538/4088 
+T07-08     63.9s tools= 4 errs=0 tokens=40073/4632 
+T07-09     61.9s tools= 4 errs=0 tokens=39785/4810 
+T07-10     51.8s tools= 2 errs=0 tokens=69218/3642 
+T08-01     36.0s tools= 2 errs=0 tokens=38321/2977 
+T08-02     50.8s tools= 6 errs=0 tokens=52566/3368 
+T08-03     46.3s tools= 3 errs=0 tokens=38661/2901 
+T08-04     44.0s tools= 4 errs=0 tokens=39170/3315 
+T08-05     36.7s tools= 4 errs=0 tokens=39171/2554 
+T10-01    120.3s tools= 8 errs=1 tokens=67975/3673 
+T10-02     31.8s tools= 2 errs=0 tokens=40800/2754 
+T10-03     35.2s tools= 2 errs=0 tokens=45076/2812 
+T10-04     60.3s tools= 3 errs=0 tokens=45769/5778 
+T10-05     48.7s tools= 3 errs=0 tokens=42281/3699 
+T11-01    113.2s tools= 8 errs=1 tokens=81165/7907 
+T11-02     74.2s tools= 8 errs=0 tokens=54517/4830 
+T11-03     69.6s tools= 4 errs=0 tokens=71838/4304 
+T11-04     46.7s tools= 3 errs=0 tokens=44682/3582 
+T11-05     87.8s tools= 7 errs=0 tokens=74759/6180 
+T12-01    115.2s tools= 8 errs=0 tokens=67643/4937 
+T12-02     42.0s tools= 2 errs=0 tokens=39391/3137 
+T12-03     65.6s tools= 3 errs=0 tokens=71652/4535 
+T12-04     90.5s tools= 8 errs=0 tokens=72465/5105 
+T12-05     78.9s tools= 8 errs=0 tokens=69608/4448 
+T13-01     84.1s tools=10 errs=1 tokens=69254/4362 
+T13-02    132.8s tools=16 errs=0 tokens=74394/5355 
+T13-03     65.8s tools= 5 errs=0 tokens=41254/3337 
+T13-04     84.4s tools=12 errs=0 tokens=74734/5629 
+T13-05    120.2s tools=14 errs=0 tokens=74700/5640 
+T14-01     56.9s tools= 3 errs=0 tokens=39400/2942 
+T14-02     31.1s tools= 0 errs=0 tokens=64100/2121 
+T14-03     42.7s tools= 4 errs=0 tokens=41228/3102 
+T14-04     44.8s tools= 6 errs=0 tokens=42432/2922 
+T14-05     41.6s tools= 4 errs=0 tokens=39342/2677 
+T15-01    144.5s tools=10 errs=1 tokens=78792/7119 
+T15-02     99.7s tools=13 errs=0 tokens=76291/6428 
+T15-03    197.9s tools=19 errs=0 tokens=68829/15975 
+T15-04    192.3s tools=17 errs=0 tokens=209530/11661 
+T15-05    163.1s tools= 8 errs=0 tokens=98533/12342 
+T15-06     84.8s tools= 8 errs=0 tokens=62699/6877 
+T15-07    124.9s tools=10 errs=0 tokens=111822/7690 
+T15-08    163.3s tools= 7 errs=0 tokens=116136/10951 
+T15-09    167.4s tools=11 errs=0 tokens=115444/10489 
+T15-10    115.3s tools= 4 errs=1 tokens=61401/6088 
+T16-01     38.2s tools= 2 errs=0 tokens=47752/2638 
+T16-02     37.8s tools= 2 errs=0 tokens=40906/3015 
+T16-03     50.4s tools= 2 errs=0 tokens=50538/3960 
+T16-04     87.0s tools= 8 errs=0 tokens=79501/7771 
+T16-05     54.3s tools= 3 errs=0 tokens=57858/3904 
+T17-01     38.8s tools= 3 errs=0 tokens=40478/2467 
+T17-02     36.9s tools= 2 errs=0 tokens=45623/2581 
+T17-03     45.2s tools= 3 errs=0 tokens=48238/3179 
+T17-04     37.7s tools= 2 errs=0 tokens=44357/2920 
+T17-05     42.9s tools= 2 errs=0 tokens=49062/3055 
+T18-01     40.6s tools= 2 errs=0 tokens=36273/3644 
+T18-02     50.7s tools= 2 errs=0 tokens=37119/3904 
+T18-03     46.7s tools= 0 errs=0 tokens=64149/3665 
+T18-04     54.4s tools= 0 errs=0 tokens=63979/4425 
+T18-05     55.5s tools= 0 errs=0 tokens=64199/4621 
+largest prompt ~36439 tokens (num_ctx 98304)
+-> ./eval/output/runs/table2/only_nasa_qwen3-8-27b_r1.jsonl

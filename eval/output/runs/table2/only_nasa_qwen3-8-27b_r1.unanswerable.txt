@@ -1,0 +1,101 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+**The projected value is not available in the provided tables.** The only evidence supplied is a CF→GCMD variable crosswalk for `tasmax` (maximum near-surface air temperature), which maps to the GES-DISC keyword **ATMOSPHERIC TEMPERATURE** (774 tagged datasets) [T0]. No CMIP6/ESGF model-output table, no Phoenix grid-cell data, no SSP3-7.0 scenario slice, and no 2070 time-window projection appear in any table this turn. The `tmax` crosswalk returned zero rows [T1]. I therefore cannot give a °C figure and will not invent one.
+
+### What the tables do contain
+- **Variable mapping:** `tasmax` → CF standard name `air_temperature` → GCMD path *EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE* (exact, confidence 1.0) and a broader *UPPER AIR TEMPERATURE* path (confidence 0.8) [T0].
+- **GES-DISC keyword:** ATMOSPHERIC TEMPERATURE, with 774 associated datasets (a count, not a list) [T0].
+- **`tmax`:** no crosswalk rows at all [T1].
+
+### Why the answer is out of scope here
+- The GES-DISC Knowledge Graph indexes **satellite / remote-sensing observation datasets**, not CMIP6 model output. It has no spatial-extent metadata, so even the 774 tagged datasets are not tied to Phoenix.
+- A 2070 SSP3-7.0 JJA `tasmax` value for Phoenix is a **model projection** that would come from an ESGF / CMIP6 query (e.g. `tasmax` or `tmax`, SSP3-7.0, 2041–2070 or a 2070-centred window, Phoenix grid cell, multi-model mean). None of those tables were provided this turn.
+
+### Suggested follow-up questions
+1. *Can you query ESGF for CMIP6 `tasmax` (or `tmax`) under SSP3-7.0, 2041–2070, over the Phoenix grid cell, and report the multi-model mean JJA value for 2070?*
+2. *Which GES-DISC observed near-surface air-temperature datasets (e.g. AIRS, MODIS LST) cover the Phoenix region and could serve as a climatological baseline?*
+3. *Are there publications in the GES-DISC graph that project US-Southwest / Phoenix summer warming under SSP3-7.0?*
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+## Not answerable from the provided tables
+
+The two tables available this turn are both from the **NASA GES-DISC Knowledge Graph** and contain **no CMIP6 model projections, no SSP2-4.5 scenario data, and no city-level (Dhaka) future temperature statistics**.
+
+- **T0** – A search of GES-DISC datasets tagged *ATMOSPHERIC TEMPERATURE* filtered for "Dhaka | Bangladesh | CMIP6 | SSP2-4.5 | climate projection" returned **0 rows** [T0].
+- **T1** – A SPARQL scan of every label in the GES-DISC graph for the strings *dhaka*, *bangladesh*, *ssp2-4.5*, or *cmip6* returned 20 rows, but **all are author names** (e.g. "Pankaj Dhaka", "Sudhakar Dhakate", "Sujita Dhakal")—none are datasets or variables [T1].
+
+The GES-DISC KG catalogs **satellite observation** datasets (MODIS, AIRS, GPM, SMAP, …); it does not store GCM output, scenario metadata, or derived day-count statistics. No ESGF / CMIP6 tables were supplied in this turn, so there is no source from which to read a `tasmax` (or `tmax`) time series for the grid cell containing Dhaka (~23.8° N, 90.4° E) under SSP2-4.5 in 2050.
+
+### What would be needed
+
+A single number requires specifying:
+
+1. **Which GCM(s)** (e.g. GISS-E2-1-H, CanESM5, MIROC-ES2L, …) and **which ensemble member(s)**.
+2. **The exact grid cell** that contains Dhaka (varies with model resolution).
+3. **The variable** (`tasmax` / `tmax`) and the **threshold** (35 °C = 308.15 K).
+4. **The calendar year 2050** (or a multi-year window around 2050).
+
+The count would then be computed as the number of days in that year where the daily maximum exceeds 35 °C, and the answer would differ across models and ensemble members.
+
+### Limitations
+
+- GES-DISC datasets are **global satellite observations**, not region-specific model projections [T0] [T1].
+- No ESGF tables with CMIP6 `tasmax` data were provided this turn, so no model-level or run-level link can be made.
+
+### Suggested follow-up questions
+
+1. "Which CMIP6 models on ESGF provide daily `tasmax` for SSP2-4.5, and what is their spatial resolution?"
+2. "What is the projected number of >35 °C days in the Dhaka grid cell by 2050 under SSP2-4.5 for a specific model (e.g. CanESM5)?"
+3. "How does the SSP2-4.5 projection for Dhaka compare with SSP5-8.5 in terms of extreme-heat-day frequency?"
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+I cannot provide a specific value for Cape Town's annual total precipitation in 2045 under SSP5-8.5. No tables or data were returned for this turn, and the available knowledge graph covers **NASA GES-DISC observational satellite datasets** (e.g., GPM/IMERG, TRMM, GPCP), not CMIP6 model projections or scenario-based forecasts. The agent summary confirms that the GES-DISC graph does not contain CMIP6 outputs, scenario projections, or regional climate forecasts.
+
+### What is available (observation side)
+- GES-DISC precipitation products (GPM IMERG, TRMM 3B43, GPCP) can provide **historical/observed** precipitation for the Cape Town region, useful for validating or contextualising model projections, but they do not yield a 2045 SSP5-8.5 value. [nasa summary]
+
+### What is missing (model / projection side)
+- No ESGF or CMIP6 tables were retrieved. A specific 2045 SSP5-8.5 precipitation figure for Cape Town would require querying CMIP6 `pr` (precipitation flux) variables under the `ssp585` scenario, extracting the grid cell nearest ~33.9° S, 18.4° E, and computing an annual mean for the mid-century window (e.g., 2035–2055).
+- The agent notes a rough literature-level expectation of a **decrease of roughly −5 % to −20 %** relative to a 1985–2014 baseline, with large inter-model spread, but explicitly declines to quote a specific number without the underlying data. This is a qualitative hint, not a sourced value.
+
+### Limitations
+- The GES-DISC knowledge graph is an **observational** catalogue; it does not hold scenario projections.
+- Even if CMIP6 data were available, raw model grid-cell values are **coarse** (typically ~1°) and would need bias-correction or downscaling (e.g., CORDEX-Africa) for city-scale estimates.
+- No merged or intersected tables were produced this turn, so no join between observation and model sides is possible yet.
+
+### Suggested follow-up questions
+1. "Which NASA GES-DISC precipitation datasets (GPM, TRMM, GPCP) cover the Cape Town region, and what are their temporal and spatial resolutions?"
+2. "Can you search ESGF for CMIP6 `pr` variables under `ssp585` for models that include a grid cell near 33.9° S, 18.4° E?"
+3. "What are the observed annual precipitation trends for the Cape Town region in the GPCP or IMERG record over 1980–2020?"
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+I cannot provide a specific projected value for the September-mean Arctic sea-ice extent in 2040 under SSP1-2.6. No tables were returned this turn, and the available knowledge-graph tools cover the **NASA GES-DISC observational dataset catalog** (instruments, platforms, GCMD keywords, citing publications), not CMIP6/ESGF model-output projections. A concrete ensemble-mean or per-model September-extent figure for 2040 would need to be read directly from CMIP6 `siconc`/`sicea` variables on the ESGF data nodes or from a synthesis product (e.g., the IPCC AR6 WG1 sea-ice chapter).
+
+### What the GES-DISC side *can* offer
+- **Observational sea-ice datasets** (passive-microwave, AMSR-E/2, SSMIS, etc.) that a researcher would use to validate or contextualise a model projection.
+- **Publications** in the GES-DISC KG that cite those datasets and discuss future Arctic sea-ice trends, which may quote SSP1-2.6 projections in their text.
+
+### Limitations
+- The GES-DISC catalog is a **global, dataset-level** resource; it does not store per-year, per-scenario model output.
+- No ESGF/CMIP6 tables were available in this turn, so no model-level or run-level projection values can be cited.
+
+### Suggested follow-ups
+1. "List GES-DISC sea-ice extent or concentration datasets (e.g., NSIDC, AMSR2) that cover the Arctic and span 1979–present."
+2. "Find GES-DISC publications that cite sea-ice datasets and mention SSP1-2.6 or CMIP6 Arctic projections."
+3. "Which CMIP6 models and SSP1-2.6 runs are available on ESGF for the variable `sicea` (sea-ice extent)?" (This would require an ESGF query, outside the current tool set.)
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+I don't have that value. No tables were returned for this query, and the available knowledge-graph sources (NASA GES-DISC) catalogue **satellite observation** datasets and their metadata — they do not store CMIP6/CMIP5 model fields, scenario-specific (RCP 8.5 / SSP5-8.5) time series, city-scale projections, or pre-computed percentile statistics. Computing a 99th-percentile daily near-surface wind speed for Hamburg (~53.5° N, 10° E) in 2080 would require raw model output (e.g. `uas`/`vas` or `sfcWind` from an ESGF-hosted CMIP6 run) and a local statistical calculation, neither of which is present in the tables I can cite.
+
+### What would be needed
+- **Model output:** CMIP6 (or CMIP5) daily near-surface wind components for an RCP 8.5 / SSP5-8.5 run, restricted to the grid cell(s) containing Hamburg, for a window around 2080 (e.g. 2071–2100).
+- **Statistical step:** Compute the 99th percentile of the daily-mean wind speed (√(u²+v²)) across that window.
+- **Source:** ESGF data nodes, Copernicus CDS, or a regional downscaling product (CORDEX-Europe, ENSEMBLES-C) for higher spatial resolution.
+
+### Limitations of the current sources
+- GES-DISC datasets are **global satellite observations**, not model projections and not region-specific to Hamburg.
+- No ESGF or CMIP tables were returned in this turn, so there is no row-level evidence to cite.
+
+### Suggested follow-up questions
+1. "List the GES-DISC satellite wind-speed observation datasets (e.g. scatterometer, AIRS) that cover the North Sea / Central Europe region."
+2. "Find publications in the GES-DISC knowledge graph that discuss projected wind extremes in Europe under high-emission scenarios."
+3. "Which CMIP6 models and variables (uas, vas, sfcWind) are available on ESGF for RCP 8.5 / SSP5-8.5 runs?"

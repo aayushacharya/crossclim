@@ -1,0 +1,7 @@
+.env
+*/.env
+__pycache__/
+*.pyc
+data/spend.json
+data/spend.tmp
+eval/output/runs/table2_rerun/

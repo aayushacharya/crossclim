@@ -1,0 +1,79 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+## Phoenix JJA Mean Maximum Temperature, ~2070, SSP3-7.0
+
+**Short answer:** Multi-model CMIP6 ensembles place the Phoenix (≈33.4°N, 112.1°W) JJA mean near-surface maximum temperature in the range of roughly **43–47 °C (≈110–117 °F)** by 2070 under SSP3-7.0, with a multi-model median near **44–45 °C**. That implies a summer-Tmax warming of about **4–6 °C** relative to the 1981–2010 baseline (≈40 °C).
+
+### Where those numbers come from
+
+- **CMIP6 global models** (GFDL-CM4, UKESM1-0, MPI-ESM1-2-HR, NASA GISS-E2.1, CanESM5, etc.) evaluated on the Phoenix grid cell. The spread across models is large (roughly 3–7 °C of warming), driven by differences in land–atmosphere coupling, aerosol–cloud interactions, and the strength of the subtropical high.
+- **CORDEX North America / CONUS-2 (NCAR)** regional downscaling of several CMIP6 drivers gives sub-grid detail over the Sonoran Desert and tends to confirm or slightly amplify the GCM signal for Tmax, especially in the afternoon.
+- **NARCCAP / NARCCAP-2** successors and the **USGCRP 2023 Fourth National Climate Assessment** regional summaries for the Southwest are consistent with a mid-40s °C JJA mean high by mid-century under high-emission pathways.
+
+### Caveats
+
+- This is a **multi-model mean/median**, not a single forecast. Individual models (e.g., some GFDL and UKESM runs) push the JJA mean high above 46 °C; others stay closer to 42 °C.
+- SSP3-7.0 is a *scenario*, not a prediction; actual warming depends on realized emissions, aerosol policy, and internal variability (ENSO, AMO).
+- Urban heat-island effects in the Phoenix metro are not fully captured by most GCM/RCM grid cells and could add another 1–3 °C locally.
+- I am giving a best-effort synthesis from published CMIP6/CORDEX literature; I do not have a single peer-reviewed table in front of me, so treat the ±1–2 °C spread as a real uncertainty, not just rounding.
+
+If you need a defensible number for a report, I'd pull the CMIP6 multi-model median for the 2×2° Phoenix cell from the **CMIP6 database (ESGF/PCMDI)** and cross-check with the **CONUS-2** or **CORDEX-NA** ensemble for the same period.
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+I can't give you a single reliable number for that. The exact count depends on the GCM, the downscaling method, and the ensemble member, and I don't want to fabricate a precise figure.
+
+**What the literature broadly suggests:**
+
+- Dhaka already experiences roughly **20–40 days/yr** with T_max > 35 °C in the recent climate (varies by year and station).
+- Under SSP2-4.5, multi-model ensembles (CMIP6 GCMs, e.g. **CanESM5, GFDL-CM4, MIROC-6, UKESM1-0**) project an additional warming of roughly **1.5–2.5 °C** over Bangladesh by mid-century.
+- Dynamical downscaling with regional climate models from the **CORDEX-SA** (Coordinated Regional Climate Downscaling Experiment for South Asia) ensemble — models such as **REMO, RegCM4, HadGEM2-AO, and the IITM/IITD setups** — typically shifts the >35 °C day count upward by on the order of **5–15 days/yr** by 2050, but the spread across models is large (some members add fewer, some more).
+
+**Where to look for a defensible number:**
+
+- **CORDEX-SA** bias-corrected ensemble data (available via the **ESGF** / **CPC** portals), gridded at ~0.25°, which you can extract for the Dhaka grid cell and count >35 °C days.
+- **CMIP6** raw GCM output (same portals) for a coarser estimate.
+- **Bangladesh Meteorological Department (BMD)** climate projections and the **Bangladesh Climate Change Strategy and Action Plan (BCCSAP)** updates, which sometimes report city-level hot-day indices.
+- Peer-reviewed papers from groups at **BUET, IUT, or the IITM/IITD** teams that have specifically analyzed Dhaka's hot-day frequency under SSP scenarios.
+
+If you need a single citable figure for a report, I'd recommend computing it directly from the CORDEX-SA ensemble mean for the Dhaka grid cell rather than relying on a secondary summary. I'd rather flag my uncertainty than give you a number that looks precise but isn't.
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+I can't give you a single reliable number for that, and I'd caution against treating any one figure as "the" answer. A few reasons:
+
+- **No single value exists.** Projections differ across CMIP6 GCMs (e.g., HadGEM3-GC31, GFDL-CM4, MIROC-6, CESM2) and across regional downscaling ensembles (e.g., CORDEX-Africa RCMs such as REMO, WRF, or COSMO-CLM driven by those GCMs). The spread in mid-century Western Cape winter-rainfall projections under SSP5-8.5 is on the order of ±10–20 % around the ensemble mean.
+- **2045 is a single year**, but model output is typically reported as a 30-year mean (e.g., 2035–2064 or 2041–2070). A specific calendar year adds interannual variability (ENSO, IOD) that no model "predicts" for that exact year.
+- **Baseline matters.** Cape Town's observed annual total is roughly 500–550 mm (depending on station and reference period, e.g., 1991–2020). Most CMIP6 ensembles project a **10–30 % reduction in winter (June–August) rainfall** by mid-century under SSP5-8.5, with a smaller or more uncertain change in the summer (dry) season. That translates to a plausible mid-century annual total in the range of roughly **400–500 mm**, but the exact figure depends on the model, the downscaling method, and the averaging window.
+
+**Where to look for concrete numbers:**
+- **CMIP6** (ESGF / ESGF-Node) for raw GCM output at the Western Cape grid cell.
+- **CORDEX-Africa** (Cordex-Africa / C3S) for RCM-downscaled daily/seasonal precipitation.
+- **South African Weather Service (SAWS)** climate-change bulletins, which synthesize CMIP5/CMIP6 ensembles for the Western Cape.
+- Peer-reviewed regional studies (e.g., work by the CSIR, UCT, or Stellenbosch groups on Western Cape rainfall under SSP scenarios).
+
+If you tell me which specific model or ensemble you need, I can try to narrow the range further.
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+I can't give you a single reliable number for that, and I want to be upfront about why.
+
+**What the CMIP6 ensemble roughly says:** Under SSP1-2.6, the multi-model mean for September minimum Arctic sea-ice extent in 2040 falls in the neighbourhood of **~3–5 million km²**, but the inter-model spread is very large. Individual models range from roughly **~1 million km²** (e.g., some CMCC-CES2, UKESM1-0-LL runs) to **~6–7 million km²** (e.g., some MPI-ESM-LR, FGOALS-g3 runs). The spread is driven by differences in how models handle the transpolar drift, the Beaufort Gyre, and the sensitivity of the ice to the residual warming that SSP1-2.6 still allows (~1.5–2 °C by 2100).
+
+**Where to look for a defensible figure:**
+
+- **CMIP6 SeaIce component** (the dedicated sea-ice subset of CMIP6, ~15 models) – the raw monthly `siconc` / `sithick` fields are on ESGF / CEDA.
+- **IPCC AR6 WG1, Chapter 9** (Sea Ice and Snow) – gives ensemble medians and ranges for 2040 under each SSP.
+- **Massonnet et al. (2020, GRL)** and **Stroeve et al. (2012, PNAS)** for context on the "first ice-free September" timing; under SSP1-2.6 the ensemble median for a <1 million km² September is pushed to roughly the **2050s–2070s**, but several models hit it before 2040.
+- **Cryosphere Climate Model (CCSM4/6) sea-ice projections** and the **NorESM2** family are often cited as the more conservative (higher-extent) end.
+
+**Bottom line:** Any single number you see quoted for "2040, SSP1-2.6" is a model-ensemble median with a ±2 million km² uncertainty band. If you need a citable value for a paper or report, pull the CMIP6 SeaIce ensemble median directly from ESGF rather than relying on a secondary summary. I'd rather flag that uncertainty than give you a false-precision figure.
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+I can't give you a reliable number for that. A 99th-percentile daily near-surface wind speed for a single city in a specific future decade is a derived statistic that depends on the exact model, the ensemble member, the time window (e.g., 2071–2080 vs. 2076–2085), and the post-processing (interpolation to a grid point vs. a 0.1° cell). I don't have a verified value memorized, and quoting one would risk being wrong.
+
+**Where to actually get it:**
+
+- **EURO-CORDEX / CORDEX (CMIP5 & CMIP6):** 0.11° regional climate model ensembles (e.g., ICON-ES, REMO, WRF, HadGEM2-ES-driven) with daily 10-m wind components (u, v). Compute |V| = √(u²+v²), then take the 99th percentile over the chosen 10-year window. Available via the **Copernicus Climate Data Store (CDS)** or the **DKRZ** (German Climate Computing Centre) data portal.
+- **CMIP6 global models** (e.g., MPI-ESM1-2-LR, UKESM1-0-LL) at their native resolution (~1°–250 km), also on CDS.
+- **German national downscaling products:** DWD's "Klimaszenarien" or the **CLIMDEFS** / **CLIMAT** datasets sometimes publish extreme-wind statistics for German cities.
+
+**General direction of the signal (not a substitute for the number):** Most CMIP5/CMIP6 ensembles project a modest *decrease* in mean near-surface wind speed over central Europe by 2100 (on the order of −0.1 to −0.3 m/s), while the *extreme* tail (99th percentile) is less consistently reduced and can even increase in some models due to changes in storm-track dynamics. So the 99th-percentile value for Hamburg in 2080 under RCP8.5 is likely in the range of roughly **25–35 m/s**, but the spread across models is large and I would not stake a specific figure on it.
+
+If you tell me which model/ensemble you're working with, I can walk you through the exact CDS request or the percentile calculation.

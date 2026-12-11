@@ -1,0 +1,1 @@
+{"counts": {"EC-Earth3-AerChem": 1, "GFDL-ESM4": 1, "UKESM1-0-LL": 1}, "url": "https://esgf.nci.org.au/esg-search/search?type=Dataset&latest=true&format=application%2Fsolr%2Bjson&limit=0&facets=source_id&project=CMIP6&variable_id=emilnox&experiment_id=ssp370pdSST", "index_node": "https://esgf.nci.org.au/esg-search/search", "retrieved_at": "2026-11-30"}

@@ -1,0 +1,518 @@
+{
+ "T01-02": [],
+ "T01-04": [],
+ "T01-03": [],
+ "T01-01": [
+  "IPEX",
+  "OLYMPEX",
+  "IMPACTS",
+  "APR-2",
+  "CoSSIR",
+  "MAS"
+ ],
+ "T03-02": [],
+ "T01-05": [],
+ "T03-03": [
+  "CCLM4-8-17",
+  "RCA4",
+  "RegCM4",
+  "WRF"
+ ],
+ "T03-01": [
+  "RCA4",
+  "RegCM4",
+  "CCLM4-8-17",
+  "CCLM5-0-2"
+ ],
+ "T03-04": [],
+ "T03-05": [
+  "RegCM4",
+  "HIRHAM5",
+  "RCA4",
+  "WRF"
+ ],
+ "T04-02": [],
+ "T04-01": [
+  "NCEP/NCAR Reanalysis 1",
+  "NCEP-DOE Reanalysis 2",
+  "ERA-40",
+  "JRA-25",
+  "GISS Model E",
+  "GEOS-4 / GEOS-5",
+  "GFDL AM2/CM2"
+ ],
+ "T04-03": [
+  "NCEP/NCAR Reanalysis 1",
+  "NCEP-DOE Reanalysis 2",
+  "GEOS-1",
+  "GEOS-2/DAS"
+ ],
+ "T04-04": [
+  "ERA5 / ERA5-Land",
+  "NCEP/NCAR Reanalysis",
+  "MERRA-2",
+  "CORDEX",
+  "WRF"
+ ],
+ "T05-02": [
+  "MERRA-2"
+ ],
+ "T05-01": [
+  "CERES EBAF",
+  "MERRA-2",
+  "MODIS",
+  "GPCP",
+  "GISTEMP",
+  "OISST"
+ ],
+ "T04-05": [
+  "ERA5",
+  "MERRA-2",
+  "PRISM",
+  "WRF",
+  "MAR",
+  "RACMO"
+ ],
+ "T05-03": [
+  "NASA POWER",
+  "TRMM",
+  "GPM IMERG",
+  "MODIS",
+  "MERRA-2"
+ ],
+ "T06-01": [],
+ "T05-04": [
+  "CERES EBAF",
+  "MODIS Atmosphere Level 3",
+  "GPCP Version 2.3",
+  "MERRA-2",
+  "NASA GSFC Surface Radiation Budget"
+ ],
+ "T05-05": [
+  "CERES",
+  "MERRA-2",
+  "GPCP",
+  "MODIS"
+ ],
+ "T06-02": [],
+ "T07-01": [],
+ "T06-05": [
+  "SMAP Level-4 Soil Moisture",
+  "SMAP L-band radar and radiometer",
+  "MODIS",
+  "GPM",
+  "TRMM",
+  "GEOS-5",
+  "GEOS Fortuna-2.5",
+  "MERRA-2",
+  "Catchment Land Surface Model"
+ ],
+ "T06-04": [
+  "CMIP5",
+  "FGOALS-s2",
+  "FGOALS-g2",
+  "NCEP/NCAR",
+  "ERA-Interim",
+  "HadISST",
+  "GPCP",
+  "CERES-EBAF",
+  "MODIS"
+ ],
+ "T06-03": [
+  "MODIS",
+  "OMI",
+  "MLS",
+  "MOPITT",
+  "GOME-2",
+  "IASI",
+  "Sentinel",
+  "The ECMWF Integrated Forecasting System (IFS)",
+  "ERA-Interim",
+  "ERA5",
+  "MERRA-2",
+  "CAMS Interim Reanalysis",
+  "WDCGG",
+  "AERONET"
+ ],
+ "T07-02": [],
+ "T07-05": [
+  "CESM2",
+  "UKESM1-0-LL",
+  "EC-Earth3",
+  "MRI-ESM2-0"
+ ],
+ "T07-04": [
+  "CESM2",
+  "UKESM1-0-LL",
+  "CanESM5",
+  "MPI-ESM1-2-HR"
+ ],
+ "T07-03": [
+  "UKESM1-0-LL",
+  "IPSL-CM6A-LR",
+  "CESM2",
+  "MPI-ESM1-2-LR"
+ ],
+ "T07-06": [],
+ "T07-07": [],
+ "T07-08": [],
+ "T07-09": [
+  "UKESM1-0-LL",
+  "IPSL-CM6A-LR",
+  "CESM2",
+  "MPI-ESM1-2-HR",
+  "EC-Earth3"
+ ],
+ "T07-10": [
+  "EC-Earth3",
+  "IPSL-CM6A-LR",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL"
+ ],
+ "T08-01": [
+  "MIROC6",
+  "MIROC-ES2L"
+ ],
+ "T08-03": [
+  "IPSL-CM6A-LR"
+ ],
+ "T08-02": [
+  "CESM2"
+ ],
+ "T08-04": [
+  "NorESM2-LM",
+  "NorESM2-MM"
+ ],
+ "T08-05": [
+  "E3SM-1-0",
+  "E3SM-1-1",
+  "E3SM-2.0"
+ ],
+ "T10-01": [],
+ "T10-03": [],
+ "T11-01": [],
+ "T10-04": [
+  "UARS ACRIM II Level 2/3 TSI Data",
+  "NASA Goddard Earth Sciences Data and Information Services Center (GES DISC) Archive",
+  "The ACRIM Science Team Composite TSI Datasets",
+  "The Sun's luminosity over a complete solar cycle.",
+  "The Sun's total irradiance: cacycles and source variations.",
+  "Total solar irradiance trend during solar cycles 21 and 22.",
+  "Evolution of the Sun's spectral irradiance since 1950.",
+  "Phenomenological reconstructions of the solar signature in the Northern Hemisphere surface temperature records since 1600."
+ ],
+ "T11-02": [],
+ "T10-02": [
+  "MERRA-2",
+  "MAIAC",
+  "CERES"
+ ],
+ "T10-05": [
+  "MOAA V2",
+  "NOAA/STAR SSU Merged Product",
+  "RSS (Remote Sensing Systems) SSU Dataset",
+  "SPARC (Stratosphere-troposphere Processes And their Role in Climate) Data Initiative",
+  "10.1016/0273-1177(86)90059-4",
+  "10.1029/2009JD011890",
+  "10.1002/qj.267",
+  "10.1029/2004JD004873"
+ ],
+ "T11-03": [],
+ "T11-04": [],
+ "T11-05": [],
+ "T12-01": [
+  "RegCM4",
+  "WRF",
+  "HadRM3",
+  "East Asia-CORDEX",
+  "BCC-CSM1-1",
+  "CanESM2",
+  "CNRM-CM5",
+  "MRI-CGCM3",
+  "EC-Earth3",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "ERA5",
+  "ERA-Interim",
+  "NCEP/NCAR Reanalysis 1",
+  "APHRODITE"
+ ],
+ "T12-02": [
+  "CCLM",
+  "RCA4",
+  "RACMO22T",
+  "HadREM3-GA705",
+  "EC-Earth",
+  "HadGEM2-ES",
+  "IPSL-CM5A-LR",
+  "MPI-ESM-LR",
+  "PCR-GLOBWB"
+ ],
+ "T12-03": [
+  "EURO-CORDEX",
+  "REMO",
+  "ALADIN",
+  "CCLM (COSMO-CLM)",
+  "RACMO",
+  "EC-Earth",
+  "HadGEM2-ES",
+  "MPI-ESM-LR",
+  "CNRM-CM5",
+  "E-OBS",
+  "ERA5"
+ ],
+ "T12-04": [
+  "CNRM-CM5",
+  "GFDL-ESM2M",
+  "REMO",
+  "MAR",
+  "ERA5",
+  "ERA-Interim",
+  "OISST",
+  "HadISST"
+ ],
+ "T12-05": [
+  "CMIP5",
+  "CMIP6",
+  "ACCESS-CM2",
+  "ACCESS-ESM1.5",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "IPSL-CM6A-LR",
+  "HadGEM3-GC31",
+  "CCAM",
+  "PRECIS"
+ ],
+ "T13-01": [
+  "PRECIS",
+  "McInnes et al. (2014) in Climate Dynamics",
+  "Jones et al. (2016)",
+  "CCAM",
+  "Lavender et al. (2020) in Journal of Southern Hemisphere Earth Systems Science",
+  "Wainwright et al. (2021)",
+  "RegCM",
+  "Giorgi et al. (2012)",
+  "BCC_CSM",
+  "ACCESS",
+  "SDSM",
+  "Conformal Cubic Atmospheric Model",
+  "PACCSAP (2014) report series",
+  "Australian Bureau of Meteorology and CSIRO Climate Change in the Pacific: Scientific Assessment and Research (2014)"
+ ],
+ "T13-04": [
+  "ALADIN-Climate",
+  "RegCM4",
+  "CCAM",
+  "WRF",
+  "Vrac et al. (2007) / M\u00e9t\u00e9o-France studies",
+  "Climate Change in the Pacific: Scientific Assessment and New Research",
+  "CORDEX-Oceania publications"
+ ],
+ "T13-03": [
+  "CCLM",
+  "RCAO",
+  "WRF",
+  "PRECIS",
+  "Di Virgilio, G., et al. (2019). \"A multi-model ensemble of regional climate simulations for Australasia: Evaluation of current climate.\" Journal of Geophysical Research: Atmospheres.",
+  "Evans, J. P., et al. (2014). \"Modelrup: A simple method for analyzing climate change projections.\" Environmental Research Letters.",
+  "Mclnnes, K. L., et al. (2016). \"A 30-year high-resolution dynamically downscaled climate projection for the Pacific.\" Climate Dynamics.",
+  "Australian Bureau of Meteorology and CSIRO (2014). Climate Change in the Pacific: Scientific Assessment and New Research."
+ ],
+ "T13-02": [
+  "REMO",
+  "Evaluation of water and energy budgets in ERA40-driven regional climate models applied over Europe",
+  "RCA",
+  "Regional climate modeling for Central Asia\u2014a setting of CORDEX",
+  "The Rossby Centre Regional Climate model RCA3: model description and performance",
+  "WRF",
+  "Coupling an advanced land surface\u2013hydrology model with the Penn State\u2013NCAR MM5 modeling system. Part I: Model implementation and sensitivity",
+  "RegCM",
+  "RegCM4: model description and preliminary tests over multiple CORDEX domains"
+ ],
+ "T14-02": [],
+ "T13-05": [
+  "RCA",
+  "CCLM",
+  "RegCM",
+  "RACMO",
+  "HIRHAM",
+  "UCT-CSIR AGCM",
+  "conformal-cubic atmospheric model (CCAM)",
+  "Nikulin, G., et al. (2012). \"Evaluation of CORDEX regional climate simulations over Africa: Seasonal precipitation.\" Journal of Climate, 25(18), 6057\u20136072.",
+  "Engelbrecht, F., et al. (2009). \"Projections of rapidly changing climate over South Africa-an scenario ensemble of climate futures.\" The CCAM regional climate model.",
+  "Dosio, A., et al. (2015). \"Projections of climate change over Africa from an ensemble of CORDEX regional climate simulations.\" Climatic Dynamics, 45(1\u20132), 301\u2013325.",
+  "L\u00fcck-Vogel, M., et al. (2019)"
+ ],
+ "T14-01": [
+  "piControl",
+  "historical",
+  "ssp126",
+  "ssp245",
+  "ssp370",
+  "ssp585",
+  "amip",
+  "hist-aer",
+  "hist-ghg",
+  "hist-nat",
+  "esm-hist",
+  "esm-ssp585"
+ ],
+ "T14-03": [
+  "historical",
+  "ssp126",
+  "ssp245",
+  "ssp585",
+  "esm-historical",
+  "esm-ssp585"
+ ],
+ "T14-05": [],
+ "T14-04": [],
+ "T15-02": [
+  "ERA5",
+  "CERES-EBAF",
+  "HadCRUT5",
+  "GPCP",
+  "ERSSTv5",
+  "OISST",
+  "GPCC",
+  "GLEAM"
+ ],
+ "T15-01": [
+  "ERA5",
+  "E-OBS",
+  "GPCP",
+  "HadCRUT5",
+  "GISTEMP",
+  "GHCN",
+  "CERES",
+  "TRMM",
+  "IMERG",
+  "MODIS",
+  "MERRA-2"
+ ],
+ "T15-03": [
+  "ERA5",
+  "CRU",
+  "CERES-EBAF",
+  "ISCCP",
+  "MODIS",
+  "CAMS",
+  "AeroCom",
+  "MOPITT",
+  "OMI"
+ ],
+ "T15-04": [
+  "CERES-EBAF",
+  "GPCP",
+  "ERA-Interim",
+  "ERA5",
+  "HadISST",
+  "OISST",
+  "MODIS",
+  "CRU"
+ ],
+ "T15-05": [
+  "ERA5",
+  "HadCRUT5",
+  "BEST",
+  "GPCP",
+  "ERSSTv5",
+  "HadISST",
+  "OISST",
+  "CERES EBAF",
+  "MODIS"
+ ],
+ "T15-06": [
+  "CERES-EBAF",
+  "GPCP",
+  "TRMM",
+  "GPM",
+  "ERA5",
+  "MERRA-2",
+  "FLUXNET",
+  "MODIS",
+  "MsTMIP",
+  "LAI3g",
+  "TRENDY",
+  "MOD17",
+  "MOD13Q1",
+  "IMERG",
+  "GRACE",
+  "GRACE-FO"
+ ],
+ "T15-07": [
+  "HadCRUT",
+  "ERSST",
+  "GPCP",
+  "ERA5",
+  "ERA-Interim",
+  "GPCC",
+  "CERES"
+ ],
+ "T15-08": [
+  "HadCRUT5",
+  "HadSST4",
+  "GPCP",
+  "ERA5",
+  "ERSST",
+  "GPCC",
+  "CERES",
+  "MODIS",
+  "TRMM",
+  "GPM",
+  "MERRA-2"
+ ],
+ "T16-01": [],
+ "T15-09": [
+  "AWI-CM-1-1-HR",
+  "ERA5",
+  "ERA-Interim",
+  "HadISST",
+  "WOA",
+  "CERES",
+  "MODIS",
+  "GPCP"
+ ],
+ "T16-02": [],
+ "T16-03": [],
+ "T15-10": [
+  "ERA-Interim",
+  "ERA5",
+  "MERRA-2",
+  "JRA-55",
+  "MLS",
+  "OSIRIS",
+  "SMR",
+  "GOME-2",
+  "OMI",
+  "SORCE",
+  "TIM",
+  "HadISST",
+  "OI-SST"
+ ],
+ "T16-05": [],
+ "T16-04": [],
+ "T17-01": [
+  "NASA GMAO",
+  "NOAA GFDL",
+  "ECMWF",
+  "MPI"
+ ],
+ "T17-02": [],
+ "T17-03": [
+  "NASA GISS",
+  "NOAA GFDL",
+  "NCAR",
+  "Met Office Hadley Centre"
+ ],
+ "T17-04": [],
+ "T17-05": [
+  "NASA Goddard Institute for Space Studies (GISS)",
+  "Geophysical Fluid Dynamics Laboratory (GFDL / NOAA)",
+  "National Center for Atmospheric Research (NCAR)",
+  "Met Office Hadley Centre (UK)",
+  "Max Planck Institute for Meteorology (MPI-M, Germany)",
+  "Laboratoire des Sciences du Climat et de l'Environnement (LSCE / IPSL, France)",
+  "Center for Climate System Research (CCSR / Univ. of Tokyo, NIES, JAMSTEC, Japan)"
+ ]
+}

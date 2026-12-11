@@ -1,0 +1,1982 @@
+@prefix : <https://climatepub4kg.github.io/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://climatepub4kg.github.io/ontology#> .
+
+<https://climatepub4kg.github.io/ontology> rdf:type owl:Ontology ;
+                                            owl:versionIRI <https://climatepub4kg.github.io/ontology/2026-07-26> ;
+                                            <http://purl.org/dc/terms/abstract> "ClimatePub4KG is a knowledge graph that links Earth System Grid Federation (ESGF) climate-model metadata to the peer-reviewed literature that uses it. This ontology defines the classes, object properties and datatype properties used by the graph: CMIP models, experiments, variables and the rest of the ESGF controlled vocabularies; publications and the fields, methods, tasks, problems, results and evaluation metrics extracted from them; and the geographic, instrument and phenomenon vocabularies that ground both sides in shared reference terms."@en ;
+                                            <http://purl.org/dc/terms/contributor> "Aayush Acharya"@en ,
+                                                                                   "Adamu Mustapha"@en ,
+                                                                                   "Eduard Dragut"@en ,
+                                                                                   "Huitong Pan"@en ,
+                                                                                   "Longin Jan Latecki"@en ;
+                                            <http://purl.org/dc/terms/creator> "ClimatePub4KG project"@en ;
+                                            <http://purl.org/dc/terms/description> """ClimatePub4KG connects two bodies of climate-science knowledge that are normally kept apart: the structured metadata that describes climate-model simulations, and the scientific literature that analyses them.
+
+The ontology is organised around four groups of terms.
+
+ESGF and CMIP model metadata. Classes such as Source (a climate model), SourceComponent, Experiment, SubExperiment, ExperimentFamily, Activity, Project, MIPEra, Institute, Variable, Realm, Frequency, Resolution, GridLabel, Member, Ensemble, Forcing and Domain follow the CMIP6 controlled vocabularies and the facets used by ESGF search. Model-description classes (SourceType, SimulationType, PhysicalScheme, PhysicalFeature, Metric) capture how a model is built and how it behaves.
+
+Scientific publications. A Paper is an OpenAlex-identified work, connected to its Author, Venue and Keyword records, and to the research content extracted from its full text: Field, Problem, Task, Method, Innovation, Result, EvaluationMetric and ObservationalDataset. The same content classes attach to models and methods as well as papers, so a finding can be traced from the claim to the model that produced it.
+
+Geography. Continent, Country, Country_Subdivision, City and No_Country_Region are grounded in the GeoNames gazetteer and keep their GeoNames identifiers, bounding boxes and administrative codes. ClimateZone gives a coarse Koppen-Geiger style classification.
+
+Observations and phenomena. Instrument and Platform align with the NASA GCMD keyword vocabularies; Teleconnection, Ocean_Circulation, Weather_Event, Natural_Hazard and NaturalHazardType name the large-scale patterns and events discussed in the corpus.
+
+Instance IRIs live in a separate namespace, https://climatepub4kg.github.io/id/, and follow the pattern {id-namespace}{ClassName}/{identifier}. For ESGF classes the identifier is the URL-encoded entity name, so a model IRI reads .../id/Source/CESM2; a short disambiguating suffix is appended in the rare case where one name is used by more than one entity of the same class. Everything else is minted from the node's internal uuid.
+
+Provenance is carried on the terms themselves: paper_id and added_from_paper_id record which publication an extracted entity or relationship came from, supporting_paragraphs keeps the sentences that justified it, and dataset_count records how many ESGF datasets support a metadata relationship. PAPER_MENTIONS is the general-purpose bridge from a publication to any entity mentioned in its text.
+
+The graph is built by an LLM extraction pipeline over open-access climate papers followed by entity linking against the ESGF, GeoNames and GCMD vocabularies, so instance data should be treated as machine-generated and evidence-linked rather than hand-curated."""@en ;
+                                            <http://purl.org/dc/terms/issued> "2026-07-26" ;
+                                            <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+                                            <http://purl.org/dc/terms/modified> "2026-07-26" ;
+                                            <http://purl.org/dc/terms/publisher> "ClimatePub4KG project"@en ;
+                                            <http://purl.org/dc/terms/source> <https://esgf.llnl.gov/> ,
+                                                                              <https://gcmd.earthdata.nasa.gov/KeywordViewer/> ,
+                                                                              <https://github.com/WCRP-CMIP/CMIP6_CVs> ,
+                                                                              <https://openalex.org/> ,
+                                                                              <https://www.geonames.org/> ;
+                                            <http://purl.org/dc/terms/title> "ClimatePub4KG Ontology"@en ;
+                                            <http://purl.org/ontology/bibo/status> <http://purl.org/ontology/bibo/status/published> ;
+                                            <http://purl.org/vocab/vann/preferredNamespacePrefix> "clm" ;
+                                            <http://purl.org/vocab/vann/preferredNamespaceUri> "https://climatepub4kg.github.io/ontology#" ;
+                                            rdfs:comment "ClimatePub4KG is a knowledge graph that links Earth System Grid Federation (ESGF) climate-model metadata to the peer-reviewed literature that uses it. This ontology defines the classes, object properties and datatype properties used by the graph: CMIP models, experiments, variables and the rest of the ESGF controlled vocabularies; publications and the fields, methods, tasks, problems, results and evaluation metrics extracted from them; and the geographic, instrument and phenomenon vocabularies that ground both sides in shared reference terms."@en ;
+                                            rdfs:label "ClimatePub4KG Ontology"@en ;
+                                            owl:versionInfo "2026-07-26" ;
+                                            <http://xmlns.com/foaf/0.1/homepage> <https://climatepub4kg.github.io/ontology/> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+<http://purl.org/dc/terms/issued> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+<http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/ontology/bibo/status
+<http://purl.org/ontology/bibo/status> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+<http://www.w3.org/2004/02/skos/core#definition> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://climatepub4kg.github.io/ontology#AFFECTED_REGION
+:AFFECTED_REGION rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Natural_Hazard ;
+                 rdfs:range :City ,
+                            :Continent ,
+                            :Country ,
+                            :Country_Subdivision ,
+                            :No_Country_Region ;
+                 rdfs:comment "Relates a natural hazard to a geographic region it affected."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "AFFECTED_REGION" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "Relates a natural hazard to a geographic region it affected."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#APPLIES_TO_REALM
+:APPLIES_TO_REALM rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Experiment ,
+                              :Source ,
+                              :SourceComponent ;
+                  rdfs:range :Realm ;
+                  rdfs:comment "Relates a climate model, model component or experiment to an Earth system realm it addresses."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "APPLIES_TO_REALM" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model, model component or experiment to an Earth system realm it addresses."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#ASSOCIATED_WITH_MEMBER
+:ASSOCIATED_WITH_MEMBER rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Source ;
+                        rdfs:range :Member ;
+                        rdfs:comment "Relates a climate model to a variant label (member) under which its output was produced."@en ;
+                        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                        rdfs:label "ASSOCIATED_WITH_MEMBER" ;
+                        <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a variant label (member) under which its output was produced."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#BELONGS_TO_MIP_ERA
+:BELONGS_TO_MIP_ERA rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Source ;
+                    rdfs:range :MIPEra ;
+                    rdfs:comment "Relates a climate model or experiment family to the MIP generation it belongs to."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "BELONGS_TO_MIP_ERA" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model or experiment family to the MIP generation it belongs to."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#CITED_BY
+:CITED_BY rdf:type owl:ObjectProperty ;
+          rdfs:domain :Paper ;
+          rdfs:range :Paper ;
+          rdfs:comment "Relates a publication to another publication that cites it, as recorded in the bibliographic reference data."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "CITED_BY" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to another publication that cites it, as recorded in the bibliographic reference data."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#COVERS_DOMAIN
+:COVERS_DOMAIN rdf:type owl:ObjectProperty ;
+               rdfs:domain :Project ,
+                           :RCM ;
+               rdfs:range :Domain ;
+               rdfs:comment "Relates a project or regional climate model to the spatial domain it is run over."@en ;
+               rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+               rdfs:label "COVERS_DOMAIN" ;
+               <http://www.w3.org/2004/02/skos/core#definition> "Relates a project or regional climate model to the spatial domain it is run over."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#COVERS_REGION
+:COVERS_REGION rdf:type owl:ObjectProperty ;
+               rdfs:domain :RCM ;
+               rdfs:range :City ,
+                          :Continent ,
+                          :Country ,
+                          :Country_Subdivision ,
+                          :No_Country_Region ;
+               rdfs:comment "Relates a regional climate model to a geographic region that falls within its domain."@en ;
+               rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+               rdfs:label "COVERS_REGION" ;
+               <http://www.w3.org/2004/02/skos/core#definition> "Relates a regional climate model to a geographic region that falls within its domain."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#DRIVEN_BY_SOURCE
+:DRIVEN_BY_SOURCE rdf:type owl:ObjectProperty ;
+                  rdfs:domain :RCM ;
+                  rdfs:range :Source ;
+                  rdfs:comment "Relates a regional climate model to the global model that supplies its lateral boundary conditions."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "DRIVEN_BY_SOURCE" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a regional climate model to the global model that supplies its lateral boundary conditions."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#FOCUSES_ON_REALM
+:FOCUSES_ON_REALM rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Activity ;
+                  rdfs:range :Realm ;
+                  rdfs:comment "Relates a MIP activity to the Earth system realm its experiments focus on."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "FOCUSES_ON_REALM" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a MIP activity to the Earth system realm its experiments focus on."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#GENERATED_BY_ACTIVITY
+:GENERATED_BY_ACTIVITY rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Source ;
+                       rdfs:range :Activity ;
+                       rdfs:comment "Relates a climate model to the MIP activity whose experiments produced its output."@en ;
+                       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                       rdfs:label "GENERATED_BY_ACTIVITY" ;
+                       <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to the MIP activity whose experiments produced its output."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_CLIMATE_ZONE
+:HAS_CLIMATE_ZONE rdf:type owl:ObjectProperty ;
+                  rdfs:domain :No_Country_Region ;
+                  rdfs:range :ClimateZone ;
+                  rdfs:comment "Relates a geographic region to a climate zone it falls in."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "HAS_CLIMATE_ZONE" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a geographic region to a climate zone it falls in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_METRIC
+:HAS_METRIC rdf:type owl:ObjectProperty ;
+            rdfs:domain :Source ;
+            rdfs:range :Metric ;
+            rdfs:comment "Relates a climate model to a characteristic quantity reported for it, such as its climate sensitivity."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "HAS_METRIC" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a characteristic quantity reported for it, such as its climate sensitivity."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_PHYSICAL_FEATURE
+:HAS_PHYSICAL_FEATURE rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Source ;
+                      rdfs:range :PhysicalFeature ;
+                      rdfs:comment "Relates a climate model to a physical process or property it represents."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "HAS_PHYSICAL_FEATURE" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a physical process or property it represents."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_SIMULATION_TYPE
+:HAS_SIMULATION_TYPE rdf:type owl:ObjectProperty ;
+                     rdfs:domain :Source ;
+                     rdfs:range :SimulationType ;
+                     rdfs:comment "Relates a climate model to a style of simulation it is run in."@en ;
+                     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                     rdfs:label "HAS_SIMULATION_TYPE" ;
+                     <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a style of simulation it is run in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_SOURCE_COMPONENT
+:HAS_SOURCE_COMPONENT rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Source ,
+                                  :SourceComponent ;
+                      rdfs:range :SourceComponent ;
+                      rdfs:comment "Relates a climate model, or one of its components, to a constituent submodel."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "HAS_SOURCE_COMPONENT" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model, or one of its components, to a constituent submodel."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_SPATIAL_RESOLUTION
+:HAS_SPATIAL_RESOLUTION rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Experiment ,
+                                    :Source ,
+                                    :Variable ;
+                        rdfs:range :Resolution ;
+                        rdfs:comment "Relates a climate model, regional model, experiment or variable to its nominal spatial resolution."@en ;
+                        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                        rdfs:label "HAS_SPATIAL_RESOLUTION" ;
+                        <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model, regional model, experiment or variable to its nominal spatial resolution."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_SUBSEQUENT_VERSION
+:HAS_SUBSEQUENT_VERSION rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Source ,
+                                    :SourceComponent ;
+                        rdfs:range :Source ,
+                                   :SourceComponent ;
+                        rdfs:comment "Relates a climate model or model component to a later version of itself."@en ;
+                        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                        rdfs:label "HAS_SUBSEQUENT_VERSION" ;
+                        <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model or model component to a later version of itself."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#HAS_SUB_EXPERIMENT
+:HAS_SUB_EXPERIMENT rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Experiment ;
+                    rdfs:range :SubExperiment ;
+                    rdfs:comment "Relates an experiment to one of its sub-experiments."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "HAS_SUB_EXPERIMENT" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates an experiment to one of its sub-experiments."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#IMPACTED_REGION
+:IMPACTED_REGION rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Weather_Event ;
+                 rdfs:range :City ,
+                            :Continent ,
+                            :Country ,
+                            :Country_Subdivision ,
+                            :No_Country_Region ;
+                 rdfs:comment "Relates a weather or climate event to a geographic region it impacted."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "IMPACTED_REGION" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "Relates a weather or climate event to a geographic region it impacted."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#INCLUDES_ENSEMBLE_MEMBER
+:INCLUDES_ENSEMBLE_MEMBER rdf:type owl:ObjectProperty ;
+                          rdfs:domain :Experiment ;
+                          rdfs:range :Ensemble ;
+                          rdfs:comment "Relates an experiment to an ensemble of simulations carried out for it."@en ;
+                          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                          rdfs:label "INCLUDES_ENSEMBLE_MEMBER" ;
+                          <http://www.w3.org/2004/02/skos/core#definition> "Relates an experiment to an ensemble of simulations carried out for it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#INCLUDES_EXPERIMENT
+:INCLUDES_EXPERIMENT rdf:type owl:ObjectProperty ;
+                     rdfs:domain :ExperimentFamily ;
+                     rdfs:range :Experiment ;
+                     rdfs:comment "Relates an experiment family to one of its member experiments."@en ;
+                     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                     rdfs:label "INCLUDES_EXPERIMENT" ;
+                     <http://www.w3.org/2004/02/skos/core#definition> "Relates an experiment family to one of its member experiments."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#INFLUENCES_REGION
+:INFLUENCES_REGION rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Teleconnection ;
+                   rdfs:range :City ,
+                              :Continent ,
+                              :Country ,
+                              :Country_Subdivision ,
+                              :No_Country_Region ;
+                   rdfs:comment "Relates a teleconnection pattern to a geographic region whose climate it influences."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "INFLUENCES_REGION" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a teleconnection pattern to a geographic region whose climate it influences."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#INHERITED_FROM
+:INHERITED_FROM rdf:type owl:ObjectProperty ;
+                rdfs:domain :Source ;
+                rdfs:range :Source ;
+                rdfs:comment "Relates a climate model to an earlier model it was derived from."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "INHERITED_FROM" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to an earlier model it was derived from."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#IN_CONTINENT
+:IN_CONTINENT rdf:type owl:ObjectProperty ;
+              rdfs:domain :Country ;
+              rdfs:range :Continent ;
+              rdfs:comment "Relates a country to the continent it lies in."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "IN_CONTINENT" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "Relates a country to the continent it lies in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#IN_COUNTRY
+:IN_COUNTRY rdf:type owl:ObjectProperty ;
+            rdfs:domain :City ,
+                        :Country_Subdivision ;
+            rdfs:range :Country ;
+            rdfs:comment "Relates a city or administrative subdivision to the country that contains it."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "IN_COUNTRY" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "Relates a city or administrative subdivision to the country that contains it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#IS_OF_TYPE
+:IS_OF_TYPE rdf:type owl:ObjectProperty ;
+            rdfs:domain :Natural_Hazard ,
+                        :Source ;
+            rdfs:range :NaturalHazardType ,
+                       :SourceType ;
+            rdfs:comment "Relates an entity to its category: a climate model to its source type, or a natural hazard to its hazard type."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "IS_OF_TYPE" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "Relates an entity to its category: a climate model to its source type, or a natural hazard to its hazard type."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MEASURES_VARIABLE
+:MEASURES_VARIABLE rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Instrument ;
+                   rdfs:range :Variable ;
+                   rdfs:comment "Relates an observing instrument to a geophysical variable it measures."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "MEASURES_VARIABLE" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates an observing instrument to a geophysical variable it measures."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_EXPERIMENTS_ON_OBSERVATIONAL_DATASET
+:METHOD_EXPERIMENTS_ON_OBSERVATIONAL_DATASET rdf:type owl:ObjectProperty ;
+                                             rdfs:domain :Method ;
+                                             rdfs:range :ObservationalDataset ;
+                                             rdfs:comment "Relates a method to an observational or reanalysis dataset it is applied to."@en ;
+                                             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                                             rdfs:label "METHOD_EXPERIMENTS_ON_OBSERVATIONAL_DATASET" ;
+                                             <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to an observational or reanalysis dataset it is applied to."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_HAS_INNOVATION
+:METHOD_HAS_INNOVATION rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Method ;
+                       rdfs:range :Innovation ;
+                       rdfs:comment "Relates a method to a novel contribution it introduces."@en ;
+                       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                       rdfs:label "METHOD_HAS_INNOVATION" ;
+                       <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to a novel contribution it introduces."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_HAS_RESULT
+:METHOD_HAS_RESULT rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Method ;
+                   rdfs:range :Result ;
+                   rdfs:comment "Relates a method to a finding obtained with it."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "METHOD_HAS_RESULT" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to a finding obtained with it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_SOLVES_PROBLEM
+:METHOD_SOLVES_PROBLEM rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Method ;
+                       rdfs:range :Problem ;
+                       rdfs:comment "Relates a method to a research problem it addresses."@en ;
+                       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                       rdfs:label "METHOD_SOLVES_PROBLEM" ;
+                       <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to a research problem it addresses."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_USES_METRIC
+:METHOD_USES_METRIC rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Method ;
+                    rdfs:range :EvaluationMetric ;
+                    rdfs:comment "Relates a method to an evaluation metric used to assess it."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "METHOD_USES_METRIC" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to an evaluation metric used to assess it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#METHOD_WORKS_ON_TASK
+:METHOD_WORKS_ON_TASK rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Method ;
+                      rdfs:range :Task ;
+                      rdfs:comment "Relates a method to a research task it is used for."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "METHOD_WORKS_ON_TASK" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a method to a research task it is used for."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MODEL_EXPERIMENTS_ON_OBSERVATIONAL_DATASET
+:MODEL_EXPERIMENTS_ON_OBSERVATIONAL_DATASET rdf:type owl:ObjectProperty ;
+                                            rdfs:domain :Source ;
+                                            rdfs:range :ObservationalDataset ;
+                                            rdfs:comment "Relates a climate model to an observational or reanalysis dataset it is compared against."@en ;
+                                            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                                            rdfs:label "MODEL_EXPERIMENTS_ON_OBSERVATIONAL_DATASET" ;
+                                            <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to an observational or reanalysis dataset it is compared against."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MODEL_HAS_RESULT
+:MODEL_HAS_RESULT rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Source ;
+                  rdfs:range :Result ;
+                  rdfs:comment "Relates a climate model to a finding reported about it."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "MODEL_HAS_RESULT" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a finding reported about it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MODEL_USES_METRIC
+:MODEL_USES_METRIC rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Source ;
+                   rdfs:range :EvaluationMetric ;
+                   rdfs:comment "Relates a climate model to an evaluation metric used to assess it."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "MODEL_USES_METRIC" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to an evaluation metric used to assess it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MOUNTED_ON
+:MOUNTED_ON rdf:type owl:ObjectProperty ;
+            rdfs:domain :Instrument ;
+            rdfs:range :Platform ;
+            rdfs:comment "Relates an observing instrument to the platform that carries it."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "MOUNTED_ON" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "Relates an observing instrument to the platform that carries it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#OBSERVED_IN_REGION
+:OBSERVED_IN_REGION rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Ocean_Circulation ;
+                    rdfs:range :Continent ,
+                               :Country ,
+                               :Country_Subdivision ,
+                               :No_Country_Region ;
+                    rdfs:comment "Relates an ocean circulation feature to a geographic region it is observed in."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "OBSERVED_IN_REGION" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates an ocean circulation feature to a geographic region it is observed in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_APPLIES_METHOD
+:PAPER_APPLIES_METHOD rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Paper ;
+                      rdfs:range :Method ;
+                      rdfs:comment "Relates a publication to a method it applies."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "PAPER_APPLIES_METHOD" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a method it applies."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_AUTHORED_BY
+:PAPER_AUTHORED_BY rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Paper ;
+                   rdfs:range :Author ;
+                   rdfs:comment "Relates a publication to one of its authors."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "PAPER_AUTHORED_BY" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to one of its authors."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_BELONGS_TO_FIELD
+:PAPER_BELONGS_TO_FIELD rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Paper ;
+                        rdfs:range :Field ;
+                        rdfs:comment "Relates a publication to the research field it belongs to."@en ;
+                        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                        rdfs:label "PAPER_BELONGS_TO_FIELD" ;
+                        <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to the research field it belongs to."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_EXPERIMENTS_ON_OBSERVATIONAL_DATASET
+:PAPER_EXPERIMENTS_ON_OBSERVATIONAL_DATASET rdf:type owl:ObjectProperty ;
+                                            rdfs:domain :Paper ;
+                                            rdfs:range :ObservationalDataset ;
+                                            rdfs:comment "Relates a publication to an observational or reanalysis dataset it experiments on."@en ;
+                                            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                                            rdfs:label "PAPER_EXPERIMENTS_ON_OBSERVATIONAL_DATASET" ;
+                                            <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to an observational or reanalysis dataset it experiments on."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_HAS_INNOVATION
+:PAPER_HAS_INNOVATION rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Paper ;
+                      rdfs:range :Innovation ;
+                      rdfs:comment "Relates a publication to a novel contribution it claims."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "PAPER_HAS_INNOVATION" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a novel contribution it claims."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_HAS_KEYWORD
+:PAPER_HAS_KEYWORD rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Paper ;
+                   rdfs:range :Keyword ;
+                   rdfs:comment "Relates a publication to a subject keyword assigned to it."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "PAPER_HAS_KEYWORD" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a subject keyword assigned to it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_HAS_RESULT
+:PAPER_HAS_RESULT rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Paper ;
+                  rdfs:range :Result ;
+                  rdfs:comment "Relates a publication to a finding it reports."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "PAPER_HAS_RESULT" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a finding it reports."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_MENTIONS
+:PAPER_MENTIONS rdf:type owl:ObjectProperty ;
+                rdfs:domain :Paper ;
+                rdfs:range :Activity ,
+                           :City ,
+                           :ClimateZone ,
+                           :Continent ,
+                           :Country ,
+                           :Country_Subdivision ,
+                           :Domain ,
+                           :Experiment ,
+                           :ExperimentFamily ,
+                           :Frequency ,
+                           :Institute ,
+                           :Instrument ,
+                           :MIPEra ,
+                           :Member ,
+                           :Metric ,
+                           :NaturalHazardType ,
+                           :Natural_Hazard ,
+                           :No_Country_Region ,
+                           :Ocean_Circulation ,
+                           :PhysicalFeature ,
+                           :PhysicalScheme ,
+                           :Platform ,
+                           :Project ,
+                           :RCM ,
+                           :Realm ,
+                           :Resolution ,
+                           :SimulationType ,
+                           :Source ,
+                           :SourceComponent ,
+                           :SourceType ,
+                           :SubExperiment ,
+                           :Teleconnection ,
+                           :Variable ,
+                           :Weather_Event ;
+                rdfs:comment "Relates a publication to any entity mentioned in its text. This is the general-purpose provenance bridge between the literature and the rest of the graph, and is asserted whenever entity linking matched a mention to a node."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "PAPER_MENTIONS" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to any entity mentioned in its text. This is the general-purpose provenance bridge between the literature and the rest of the graph, and is asserted whenever entity linking matched a mention to a node."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_PUBLISHED_IN_VENUE
+:PAPER_PUBLISHED_IN_VENUE rdf:type owl:ObjectProperty ;
+                          rdfs:domain :Paper ;
+                          rdfs:range :Venue ;
+                          rdfs:comment "Relates a publication to the venue it appeared in."@en ;
+                          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                          rdfs:label "PAPER_PUBLISHED_IN_VENUE" ;
+                          <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to the venue it appeared in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_SOLVES_PROBLEM
+:PAPER_SOLVES_PROBLEM rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Paper ;
+                      rdfs:range :Problem ;
+                      rdfs:comment "Relates a publication to a research problem it addresses."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "PAPER_SOLVES_PROBLEM" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a research problem it addresses."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_USES_METRIC
+:PAPER_USES_METRIC rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Paper ;
+                   rdfs:range :EvaluationMetric ;
+                   rdfs:comment "Relates a publication to an evaluation metric it uses."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "PAPER_USES_METRIC" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to an evaluation metric it uses."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_USES_MODEL
+:PAPER_USES_MODEL rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Paper ;
+                  rdfs:range :Source ;
+                  rdfs:comment "Relates a publication to a climate model it uses or evaluates."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "PAPER_USES_MODEL" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a climate model it uses or evaluates."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PAPER_WORKS_ON_TASK
+:PAPER_WORKS_ON_TASK rdf:type owl:ObjectProperty ;
+                     rdfs:domain :Paper ;
+                     rdfs:range :Task ;
+                     rdfs:comment "Relates a publication to a research task it works on."@en ;
+                     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                     rdfs:label "PAPER_WORKS_ON_TASK" ;
+                     <http://www.w3.org/2004/02/skos/core#definition> "Relates a publication to a research task it works on."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PARTICIPATED_IN
+:PARTICIPATED_IN rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Institute ;
+                 rdfs:range :Project ;
+                 rdfs:comment "Relates an institution to a project it took part in."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "PARTICIPATED_IN" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "Relates an institution to a project it took part in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PART_OF_ENSEMBLE
+:PART_OF_ENSEMBLE rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Source ;
+                  rdfs:range :Ensemble ;
+                  rdfs:comment "Relates a climate model or sub-experiment to an ensemble it contributes to."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "PART_OF_ENSEMBLE" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model or sub-experiment to an ensemble it contributes to."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PART_OF_PROJECT
+:PART_OF_PROJECT rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Activity ,
+                             :Experiment ,
+                             :RCM ,
+                             :Source ;
+                 rdfs:range :Project ;
+                 rdfs:comment "Relates a climate model, regional model, experiment or activity to a project it belongs to."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "PART_OF_PROJECT" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model, regional model, experiment or activity to a project it belongs to."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PERFORMED_BY_INSTITUTE
+:PERFORMED_BY_INSTITUTE rdf:type owl:ObjectProperty ;
+                        rdfs:domain :Experiment ;
+                        rdfs:range :Institute ;
+                        rdfs:comment "Relates an experiment to the institution that performed it."@en ;
+                        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                        rdfs:label "PERFORMED_BY_INSTITUTE" ;
+                        <http://www.w3.org/2004/02/skos/core#definition> "Relates an experiment to the institution that performed it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PRODUCED_BY_INSTITUTE
+:PRODUCED_BY_INSTITUTE rdf:type owl:ObjectProperty ;
+                       rdfs:domain :Source ;
+                       rdfs:range :Institute ;
+                       rdfs:comment "Relates a climate model to the institution that developed it."@en ;
+                       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                       rdfs:label "PRODUCED_BY_INSTITUTE" ;
+                       <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to the institution that developed it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PRODUCES_VARIABLE
+:PRODUCES_VARIABLE rdf:type owl:ObjectProperty ;
+                   rdfs:domain :RCM ,
+                               :Source ,
+                               :SourceComponent ;
+                   rdfs:range :Variable ;
+                   rdfs:comment "Relates a climate model or model component to a geophysical variable it outputs."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "PRODUCES_VARIABLE" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model or model component to a geophysical variable it outputs."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#RESULT_HAS_METRIC
+:RESULT_HAS_METRIC rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Result ;
+                   rdfs:range :EvaluationMetric ;
+                   rdfs:comment "Relates a reported finding to the evaluation metric it is expressed in."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "RESULT_HAS_METRIC" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Relates a reported finding to the evaluation metric it is expressed in."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#SAMPLED_AT_FREQUENCY
+:SAMPLED_AT_FREQUENCY rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Source ;
+                      rdfs:range :Frequency ;
+                      rdfs:comment "Relates a climate model to a temporal frequency at which its output is reported."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "SAMPLED_AT_FREQUENCY" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a temporal frequency at which its output is reported."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#TASK_EXPERIMENTS_ON_OBSERVATIONAL_DATASET
+:TASK_EXPERIMENTS_ON_OBSERVATIONAL_DATASET rdf:type owl:ObjectProperty ;
+                                           rdfs:domain :Task ;
+                                           rdfs:range :ObservationalDataset ;
+                                           rdfs:comment "Relates a research task to an observational or reanalysis dataset it is carried out on."@en ;
+                                           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                                           rdfs:label "TASK_EXPERIMENTS_ON_OBSERVATIONAL_DATASET" ;
+                                           <http://www.w3.org/2004/02/skos/core#definition> "Relates a research task to an observational or reanalysis dataset it is carried out on."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#TASK_FACES_PROBLEM
+:TASK_FACES_PROBLEM rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Task ;
+                    rdfs:range :Problem ;
+                    rdfs:comment "Relates a research task to a problem that makes it difficult."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "TASK_FACES_PROBLEM" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates a research task to a problem that makes it difficult."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#TASK_USES_METRIC
+:TASK_USES_METRIC rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Task ;
+                  rdfs:range :EvaluationMetric ;
+                  rdfs:comment "Relates a research task to an evaluation metric used to score it."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "TASK_USES_METRIC" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Relates a research task to an evaluation metric used to score it."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#USED_IN_EXPERIMENT
+:USED_IN_EXPERIMENT rdf:type owl:ObjectProperty ;
+                    rdfs:domain :RCM ,
+                                :Source ;
+                    rdfs:range :Experiment ;
+                    rdfs:comment "Relates a climate model or regional climate model to an experiment it was run for."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "USED_IN_EXPERIMENT" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model or regional climate model to an experiment it was run for."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#USES_FORCING
+:USES_FORCING rdf:type owl:ObjectProperty ;
+              rdfs:domain :Experiment ;
+              rdfs:range :Forcing ;
+              rdfs:comment "Relates an experiment to an external forcing it prescribes."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "USES_FORCING" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "Relates an experiment to an external forcing it prescribes."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#USES_PHYSICAL_SCHEME
+:USES_PHYSICAL_SCHEME rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Source ;
+                      rdfs:range :PhysicalScheme ;
+                      rdfs:comment "Relates a climate model to a parameterisation or numerical scheme it implements."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "USES_PHYSICAL_SCHEME" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Relates a climate model to a parameterisation or numerical scheme it implements."@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://climatepub4kg.github.io/ontology#abstract
+:abstract rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Paper ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Abstract of a publication."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "abstract" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "Abstract of a publication."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#added_from_paper_id
+:added_from_paper_id rdf:type owl:DatatypeProperty ;
+                     rdfs:domain :Instrument ,
+                                 :Metric ,
+                                 :Natural_Hazard ,
+                                 :PhysicalFeature ,
+                                 :PhysicalScheme ,
+                                 :Platform ,
+                                 :SimulationType ,
+                                 :SourceComponent ,
+                                 :Weather_Event ;
+                     rdfs:range xsd:string ;
+                     rdfs:comment "OpenAlex identifiers of the publications from which this entity or relationship was extracted."@en ;
+                     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                     rdfs:label "added_from_paper_id" ;
+                     <http://www.w3.org/2004/02/skos/core#definition> "OpenAlex identifiers of the publications from which this entity or relationship was extracted."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#admin1_code
+:admin1_code rdf:type owl:DatatypeProperty ;
+             rdfs:domain :City ,
+                         :No_Country_Region ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Code of the first-level administrative division containing the place."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "admin1_code" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "Code of the first-level administrative division containing the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#admin2_code
+:admin2_code rdf:type owl:DatatypeProperty ;
+             rdfs:domain :City ,
+                         :No_Country_Region ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Code of the second-level administrative division containing the place."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "admin2_code" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "Code of the second-level administrative division containing the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#admin3_code
+:admin3_code rdf:type owl:DatatypeProperty ;
+             rdfs:domain :City ,
+                         :No_Country_Region ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Code of the third-level administrative division containing the place."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "admin3_code" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "Code of the third-level administrative division containing the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#admin4_code
+:admin4_code rdf:type owl:DatatypeProperty ;
+             rdfs:domain :City ,
+                         :No_Country_Region ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Code of the fourth-level administrative division containing the place."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "admin4_code" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "Code of the fourth-level administrative division containing the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#alternatenames
+:alternatenames rdf:type owl:DatatypeProperty ;
+                rdfs:domain :City ,
+                            :No_Country_Region ;
+                rdfs:range xsd:string ;
+                rdfs:comment "Alternative and localised names of a place, as recorded by GeoNames."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "alternatenames" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "Alternative and localised names of a place, as recorded by GeoNames."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#area_sqkm
+:area_sqkm rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Country ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Area of a country in square kilometres."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "area_sqkm" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "Area of a country in square kilometres."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#asciiname
+:asciiname rdf:type owl:DatatypeProperty ;
+           rdfs:domain :City ,
+                       :Country_Subdivision ,
+                       :No_Country_Region ;
+           rdfs:range xsd:string ;
+           rdfs:comment "ASCII transliteration of a geographic name, as recorded by GeoNames."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "asciiname" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "ASCII transliteration of a geographic name, as recorded by GeoNames."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#capital
+:capital rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Country ;
+         rdfs:range xsd:string ;
+         rdfs:comment "Capital city of a country."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "capital" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "Capital city of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#cc2
+:cc2 rdf:type owl:DatatypeProperty ;
+     rdfs:domain :City ,
+                 :No_Country_Region ;
+     rdfs:range xsd:string ;
+     rdfs:comment "Additional country codes for a place that spans more than one country."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "cc2" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "Additional country codes for a place that spans more than one country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#cf_standard_name
+:cf_standard_name rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Variable ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "CF standard name of a variable."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "cf_standard_name" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "CF standard name of a variable."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#code
+:code rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Country_Subdivision ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Administrative code of a country subdivision, in GeoNames country.admin1 form."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "code" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "Administrative code of a country subdivision, in GeoNames country.admin1 form."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#continent
+:continent rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Country ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Two-letter GeoNames continent code of a country."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "continent" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "Two-letter GeoNames continent code of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#country
+:country rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Country ;
+         rdfs:range xsd:string ;
+         rdfs:comment "Country name as recorded in the GeoNames country table."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "country" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "Country name as recorded in the GeoNames country table."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#country_code
+:country_code rdf:type owl:DatatypeProperty ;
+              rdfs:domain :City ,
+                          :No_Country_Region ;
+              rdfs:range xsd:string ;
+              rdfs:comment "ISO 3166-1 alpha-2 code of the country containing the place."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "country_code" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "ISO 3166-1 alpha-2 code of the country containing the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#currencycode
+:currencycode rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Country ;
+              rdfs:range xsd:string ;
+              rdfs:comment "ISO 4217 code of a country's currency."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "currencycode" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "ISO 4217 code of a country's currency."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#currencyname
+:currencyname rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Country ;
+              rdfs:range xsd:string ;
+              rdfs:comment "Name of a country's currency."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "currencyname" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "Name of a country's currency."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#dem
+:dem rdf:type owl:DatatypeProperty ;
+     rdfs:domain :City ,
+                 :No_Country_Region ;
+     rdfs:range xsd:string ;
+     rdfs:comment "Digital elevation model value in metres at the place's coordinates (SRTM3 or GTOPO30)."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "dem" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "Digital elevation model value in metres at the place's coordinates (SRTM3 or GTOPO30)."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#doi
+:doi rdf:type owl:DatatypeProperty ;
+     rdfs:domain :Paper ;
+     rdfs:range xsd:string ;
+     rdfs:comment "Digital Object Identifier of a publication."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "doi" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "Digital Object Identifier of a publication."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#east
+:east rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Country ,
+                  :Country_Subdivision ,
+                  :No_Country_Region ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Eastern edge of the entity's bounding box, in decimal degrees."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "east" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "Eastern edge of the entity's bounding box, in decimal degrees."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#elevation
+:elevation rdf:type owl:DatatypeProperty ;
+           rdfs:domain :City ,
+                       :No_Country_Region ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Elevation of the place in metres, where recorded."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "elevation" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "Elevation of the place in metres, where recorded."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#equivalent_fips_code
+:equivalent_fips_code rdf:type owl:DatatypeProperty ;
+                      rdfs:domain :Country ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "Equivalent FIPS code recorded for a country."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "equivalent_fips_code" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "Equivalent FIPS code recorded for a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#experiment_title
+:experiment_title rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Experiment ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Full descriptive title of a CMIP experiment."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "experiment_title" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Full descriptive title of a CMIP experiment."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#feature_class
+:feature_class rdf:type owl:DatatypeProperty ;
+               rdfs:domain :City ,
+                           :No_Country_Region ;
+               rdfs:range xsd:string ;
+               rdfs:comment "GeoNames feature class: a single letter giving the broad kind of place."@en ;
+               rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+               rdfs:label "feature_class" ;
+               <http://www.w3.org/2004/02/skos/core#definition> "GeoNames feature class: a single letter giving the broad kind of place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#feature_code
+:feature_code rdf:type owl:DatatypeProperty ;
+              rdfs:domain :City ,
+                          :No_Country_Region ;
+              rdfs:range xsd:string ;
+              rdfs:comment "GeoNames feature code: a fine-grained classification of the kind of place."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "feature_code" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "GeoNames feature code: a fine-grained classification of the kind of place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#fips
+:fips rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Country ;
+      rdfs:range xsd:string ;
+      rdfs:comment "FIPS 10-4 code of a country."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "fips" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "FIPS 10-4 code of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#gcmd_uri
+:gcmd_uri rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Instrument ,
+                      :Ocean_Circulation ,
+                      :Platform ,
+                      :Teleconnection ;
+          rdfs:range xsd:string ;
+          rdfs:comment "IRI of the matching concept in the NASA GCMD keyword vocabularies."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "gcmd_uri" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "IRI of the matching concept in the NASA GCMD keyword vocabularies."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#gcmd_uuid
+:gcmd_uuid rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Instrument ,
+                       :Ocean_Circulation ,
+                       :Platform ,
+                       :Teleconnection ;
+           rdfs:range xsd:string ;
+           rdfs:comment "UUID of the matching concept in the NASA GCMD keyword vocabularies."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "gcmd_uuid" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "UUID of the matching concept in the NASA GCMD keyword vocabularies."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#geonameid
+:geonameid rdf:type owl:DatatypeProperty ;
+           rdfs:domain :City ,
+                       :Continent ,
+                       :Country ,
+                       :Country_Subdivision ,
+                       :No_Country_Region ;
+           rdfs:range xsd:string ;
+           rdfs:comment "GeoNames identifier of a geographic entity."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "geonameid" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "GeoNames identifier of a geographic entity."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#id
+:id rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Paper ;
+    rdfs:range xsd:string ;
+    rdfs:comment "OpenAlex work identifier of a publication."@en ;
+    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+    rdfs:label "id" ;
+    <http://www.w3.org/2004/02/skos/core#definition> "OpenAlex work identifier of a publication."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#iso
+:iso rdf:type owl:DatatypeProperty ;
+     rdfs:domain :Continent ,
+                 :Country ;
+     rdfs:range xsd:string ;
+     rdfs:comment "ISO 3166-1 alpha-2 code of a country, or the two-letter GeoNames continent code."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "iso" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "ISO 3166-1 alpha-2 code of a country, or the two-letter GeoNames continent code."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#iso3
+:iso3 rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Country ;
+      rdfs:range xsd:string ;
+      rdfs:comment "ISO 3166-1 alpha-3 code of a country."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "iso3" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "ISO 3166-1 alpha-3 code of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#isonumeric
+:isonumeric rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Country ;
+            rdfs:range xsd:string ;
+            rdfs:comment "ISO 3166-1 numeric code of a country."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "isonumeric" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "ISO 3166-1 numeric code of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#languages
+:languages rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Country ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Languages spoken in a country, as language tags."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "languages" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "Languages spoken in a country, as language tags."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#latitude
+:latitude rdf:type owl:DatatypeProperty ;
+          rdfs:domain :City ,
+                      :No_Country_Region ;
+          rdfs:range xsd:string ;
+          rdfs:comment "Latitude of a place in decimal degrees (WGS 84)."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "latitude" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "Latitude of a place in decimal degrees (WGS 84)."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#longitude
+:longitude rdf:type owl:DatatypeProperty ;
+           rdfs:domain :City ,
+                       :No_Country_Region ;
+           rdfs:range xsd:string ;
+           rdfs:comment "Longitude of a place in decimal degrees (WGS 84)."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "longitude" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "Longitude of a place in decimal degrees (WGS 84)."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#modification_date
+:modification_date rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :City ,
+                               :No_Country_Region ;
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Date on which the GeoNames record was last modified."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "modification_date" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Date on which the GeoNames record was last modified."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#name
+:name rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Activity ,
+                  :Author ,
+                  :City ,
+                  :ClimateZone ,
+                  :Continent ,
+                  :Country ,
+                  :Country_Subdivision ,
+                  :Domain ,
+                  :Ensemble ,
+                  :EvaluationMetric ,
+                  :Experiment ,
+                  :ExperimentFamily ,
+                  :Field ,
+                  :Forcing ,
+                  :Frequency ,
+                  :GridLabel ,
+                  :Innovation ,
+                  :Institute ,
+                  :Instrument ,
+                  :Keyword ,
+                  :MIPEra ,
+                  :Member ,
+                  :Method ,
+                  :Metric ,
+                  :NaturalHazardType ,
+                  :Natural_Hazard ,
+                  :No_Country_Region ,
+                  :ObservationalDataset ,
+                  :Ocean_Circulation ,
+                  :Paper ,
+                  :PhysicalFeature ,
+                  :PhysicalScheme ,
+                  :Platform ,
+                  :Problem ,
+                  :Project ,
+                  :RCM ,
+                  :Realm ,
+                  :Resolution ,
+                  :Result ,
+                  :SimulationType ,
+                  :Source ,
+                  :SourceComponent ,
+                  :SourceType ,
+                  :SubExperiment ,
+                  :Task ,
+                  :Teleconnection ,
+                  :Variable ,
+                  :Venue ,
+                  :Weather_Event ;
+      rdfs:range xsd:string ;
+      rdfs:comment "The primary human-readable name of an entity. For ESGF classes the name is also the identifier used to mint the entity's IRI."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "name" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "The primary human-readable name of an entity. For ESGF classes the name is also the identifier used to mint the entity's IRI."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#neighbours
+:neighbours rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Country ;
+            rdfs:range xsd:string ;
+            rdfs:comment "ISO country codes of a country's land neighbours."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "neighbours" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "ISO country codes of a country's land neighbours."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#north
+:north rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Country ,
+                   :Country_Subdivision ,
+                   :No_Country_Region ;
+       rdfs:range xsd:string ;
+       rdfs:comment "Northern edge of the entity's bounding box, in decimal degrees."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "north" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "Northern edge of the entity's bounding box, in decimal degrees."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#paper_id
+:paper_id rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Field ,
+                      :Innovation ,
+                      :Method ,
+                      :Problem ,
+                      :Task ;
+          rdfs:range xsd:string ;
+          rdfs:comment "OpenAlex identifier of the publication this entity was extracted from (single-valued)."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "paper_id" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "OpenAlex identifier of the publication this entity was extracted from (single-valued)."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#phone
+:phone rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Country ;
+       rdfs:range xsd:string ;
+       rdfs:comment "International dialling prefix of a country."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "phone" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "International dialling prefix of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#population
+:population rdf:type owl:DatatypeProperty ;
+            rdfs:domain :City ,
+                        :Country ,
+                        :No_Country_Region ;
+            rdfs:range xsd:string ;
+            rdfs:comment "Population recorded for the place."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "population" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "Population recorded for the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#postal_code_format
+:postal_code_format rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Country ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Template describing the format of a country's postal codes."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "postal_code_format" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Template describing the format of a country's postal codes."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#postal_code_regex
+:postal_code_regex rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :Country ;
+                   rdfs:range xsd:string ;
+                   rdfs:comment "Regular expression validating a country's postal codes."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "postal_code_regex" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "Regular expression validating a country's postal codes."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#publication_year
+:publication_year rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Paper ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "Year in which a publication appeared."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "publication_year" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "Year in which a publication appeared."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#rcm_version
+:rcm_version rdf:type owl:DatatypeProperty ;
+             rdfs:domain :RCM ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Version label of a regional climate model."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "rcm_version" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "Version label of a regional climate model."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#source_uri
+:source_uri rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Author ,
+                        :Keyword ,
+                        :Paper ,
+                        :Venue ;
+            rdfs:range xsd:string ;
+            rdfs:label "source_uri" .
+
+
+###  https://climatepub4kg.github.io/ontology#south
+:south rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Country ,
+                   :Country_Subdivision ,
+                   :No_Country_Region ;
+       rdfs:range xsd:string ;
+       rdfs:comment "Southern edge of the entity's bounding box, in decimal degrees."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "south" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "Southern edge of the entity's bounding box, in decimal degrees."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#timezone
+:timezone rdf:type owl:DatatypeProperty ;
+          rdfs:domain :City ,
+                      :No_Country_Region ;
+          rdfs:range xsd:string ;
+          rdfs:comment "IANA time zone identifier of the place."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "timezone" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "IANA time zone identifier of the place."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#title
+:title rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Paper ;
+       rdfs:range xsd:string ;
+       rdfs:comment "Title of a publication."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "title" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "Title of a publication."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#tld
+:tld rdf:type owl:DatatypeProperty ;
+     rdfs:domain :Country ;
+     rdfs:range xsd:string ;
+     rdfs:comment "Country-code top-level Internet domain of a country."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "tld" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "Country-code top-level Internet domain of a country."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#type
+:type rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Venue ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Kind of publication venue, such as journal, conference, book series or repository."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "type" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "Kind of publication venue, such as journal, conference, book series or repository."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#uuid
+:uuid rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Activity ,
+                  :Author ,
+                  :City ,
+                  :ClimateZone ,
+                  :Continent ,
+                  :Country ,
+                  :Country_Subdivision ,
+                  :Domain ,
+                  :Ensemble ,
+                  :EvaluationMetric ,
+                  :Experiment ,
+                  :ExperimentFamily ,
+                  :Field ,
+                  :Forcing ,
+                  :Frequency ,
+                  :GridLabel ,
+                  :Innovation ,
+                  :Institute ,
+                  :Instrument ,
+                  :Keyword ,
+                  :MIPEra ,
+                  :Member ,
+                  :Method ,
+                  :Metric ,
+                  :NaturalHazardType ,
+                  :Natural_Hazard ,
+                  :No_Country_Region ,
+                  :ObservationalDataset ,
+                  :Ocean_Circulation ,
+                  :Paper ,
+                  :PhysicalFeature ,
+                  :PhysicalScheme ,
+                  :Platform ,
+                  :Problem ,
+                  :Project ,
+                  :RCM ,
+                  :Realm ,
+                  :Resolution ,
+                  :Result ,
+                  :SimulationType ,
+                  :Source ,
+                  :SourceComponent ,
+                  :SourceType ,
+                  :SubExperiment ,
+                  :Task ,
+                  :Teleconnection ,
+                  :Variable ,
+                  :Venue ,
+                  :Weather_Event ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Stable internal identifier of the entity within the knowledge graph."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "uuid" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "Stable internal identifier of the entity within the knowledge graph."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#variable_long_name
+:variable_long_name rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Variable ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "Long, descriptive name of a variable."@en ;
+                    rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                    rdfs:label "variable_long_name" ;
+                    <http://www.w3.org/2004/02/skos/core#definition> "Long, descriptive name of a variable."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#variable_units
+:variable_units rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Variable ;
+                rdfs:range xsd:string ;
+                rdfs:comment "Physical units in which a variable is reported."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "variable_units" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "Physical units in which a variable is reported."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#west
+:west rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Country ,
+                  :Country_Subdivision ,
+                  :No_Country_Region ;
+      rdfs:range xsd:string ;
+      rdfs:comment "Western edge of the entity's bounding box, in decimal degrees."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "west" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "Western edge of the entity's bounding box, in decimal degrees."@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://climatepub4kg.github.io/ontology#Activity
+:Activity rdf:type owl:Class ;
+          rdfs:comment "A Model Intercomparison Project (MIP) activity within a MIP era, such as CMIP, ScenarioMIP or DAMIP, that defines and coordinates a related set of climate model experiments. Corresponds to the ESGF activity_id facet."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "Activity" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "A Model Intercomparison Project (MIP) activity within a MIP era, such as CMIP, ScenarioMIP or DAMIP, that defines and coordinates a related set of climate model experiments. Corresponds to the ESGF activity_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Author
+:Author rdf:type owl:Class ;
+        rdfs:comment "A person credited as an author of a publication."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Author" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A person credited as an author of a publication."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#City
+:City rdf:type owl:Class ;
+      rdfs:comment "A populated place, such as a city, town or village, as identified in the GeoNames gazetteer."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "City" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "A populated place, such as a city, town or village, as identified in the GeoNames gazetteer."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#ClimateZone
+:ClimateZone rdf:type owl:Class ;
+             rdfs:comment "A broad climate zone (tropical, arid, temperate, cold or polar) following the top level of the Koppen-Geiger climate classification."@en ;
+             rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+             rdfs:label "ClimateZone" ;
+             <http://www.w3.org/2004/02/skos/core#definition> "A broad climate zone (tropical, arid, temperate, cold or polar) following the top level of the Koppen-Geiger climate classification."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Continent
+:Continent rdf:type owl:Class ;
+           rdfs:comment "A continent, as identified in the GeoNames gazetteer."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "Continent" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "A continent, as identified in the GeoNames gazetteer."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Country
+:Country rdf:type owl:Class ;
+         rdfs:comment "A country or dependent territory, as identified in the GeoNames gazetteer, together with its ISO codes and country-level attributes."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "Country" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "A country or dependent territory, as identified in the GeoNames gazetteer, together with its ISO codes and country-level attributes."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Country_Subdivision
+:Country_Subdivision rdf:type owl:Class ;
+                     rdfs:comment "A first-level administrative subdivision of a country, such as a state, province, region or canton, as identified in the GeoNames gazetteer."@en ;
+                     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                     rdfs:label "Country_Subdivision" ;
+                     <http://www.w3.org/2004/02/skos/core#definition> "A first-level administrative subdivision of a country, such as a state, province, region or canton, as identified in the GeoNames gazetteer."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Domain
+:Domain rdf:type owl:Class ;
+        rdfs:comment "A named spatial domain over which a project or regional climate model is run, such as the CORDEX domains EUR-11 or AFR-44."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Domain" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A named spatial domain over which a project or regional climate model is run, such as the CORDEX domains EUR-11 or AFR-44."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Ensemble
+:Ensemble rdf:type owl:Class ;
+          rdfs:comment "A set of simulations of the same experiment that differ only in their realisation, initialisation, physics or forcing settings, used to sample uncertainty."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "Ensemble" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "A set of simulations of the same experiment that differ only in their realisation, initialisation, physics or forcing settings, used to sample uncertainty."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#EvaluationMetric
+:EvaluationMetric rdf:type owl:Class ;
+                  rdfs:comment "A measure used to evaluate a model, method, task or result, such as root-mean-square error, bias, correlation or skill score."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "EvaluationMetric" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "A measure used to evaluate a model, method, task or result, such as root-mean-square error, bias, correlation or skill score."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Experiment
+:Experiment rdf:type owl:Class ;
+            rdfs:comment "A prescribed simulation protocol that models are run under, such as historical, piControl or ssp585. Corresponds to the ESGF experiment_id facet."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "Experiment" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "A prescribed simulation protocol that models are run under, such as historical, piControl or ssp585. Corresponds to the ESGF experiment_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#ExperimentFamily
+:ExperimentFamily rdf:type owl:Class ;
+                  rdfs:comment "A grouping of experiments that share a common protocol or scientific purpose, such as the DECK, historical or ScenarioMIP families."@en ;
+                  rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                  rdfs:label "ExperimentFamily" ;
+                  <http://www.w3.org/2004/02/skos/core#definition> "A grouping of experiments that share a common protocol or scientific purpose, such as the DECK, historical or ScenarioMIP families."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Field
+:Field rdf:type owl:Class ;
+       rdfs:comment "The research field or discipline a publication belongs to, such as regional climate modelling or detection and attribution."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "Field" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "The research field or discipline a publication belongs to, such as regional climate modelling or detection and attribution."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Forcing
+:Forcing rdf:type owl:Class ;
+         rdfs:comment "An external forcing agent or forcing dataset prescribed by an experiment, such as greenhouse gas concentrations, aerosol emissions, land use or solar variability."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "Forcing" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "An external forcing agent or forcing dataset prescribed by an experiment, such as greenhouse gas concentrations, aerosol emissions, land use or solar variability."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Frequency
+:Frequency rdf:type owl:Class ;
+           rdfs:comment "The temporal sampling frequency at which model output is reported, such as mon, day, 6hr or fx (time-invariant). Corresponds to the ESGF frequency facet."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "Frequency" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "The temporal sampling frequency at which model output is reported, such as mon, day, 6hr or fx (time-invariant). Corresponds to the ESGF frequency facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#GridLabel
+:GridLabel rdf:type owl:Class ;
+           rdfs:comment "The label identifying the grid a dataset is reported on, such as gn (the model's native grid) or gr (a regridded product). Corresponds to the ESGF grid_label facet."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "GridLabel" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "The label identifying the grid a dataset is reported on, such as gn (the model's native grid) or gr (a regridded product). Corresponds to the ESGF grid_label facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Innovation
+:Innovation rdf:type owl:Class ;
+            rdfs:comment "A novel contribution claimed by a publication or method, such as a new scheme, dataset or analysis approach."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "Innovation" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "A novel contribution claimed by a publication or method, such as a new scheme, dataset or analysis approach."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Institute
+:Institute rdf:type owl:Class ;
+           rdfs:comment "The institution that develops a climate model or carries out an experiment. Corresponds to the ESGF institution_id facet."@en ;
+           rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+           rdfs:label "Institute" ;
+           <http://www.w3.org/2004/02/skos/core#definition> "The institution that develops a climate model or carries out an experiment. Corresponds to the ESGF institution_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Instrument
+:Instrument rdf:type owl:Class ;
+            rdfs:comment "A measuring instrument or sensor that observes geophysical variables, such as a satellite radiometer, radar or radiosonde. Aligned with the NASA GCMD instruments vocabulary."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "Instrument" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "A measuring instrument or sensor that observes geophysical variables, such as a satellite radiometer, radar or radiosonde. Aligned with the NASA GCMD instruments vocabulary."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Keyword
+:Keyword rdf:type owl:Class ;
+         rdfs:comment "A subject keyword or concept assigned to a publication, taken from the publication's bibliographic record."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "Keyword" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "A subject keyword or concept assigned to a publication, taken from the publication's bibliographic record."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#MIPEra
+:MIPEra rdf:type owl:Class ;
+        rdfs:comment "A generation of the Model Intercomparison Project, such as CMIP5, CMIP6 or CMIP6Plus."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "MIPEra" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A generation of the Model Intercomparison Project, such as CMIP5, CMIP6 or CMIP6Plus."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Member
+:Member rdf:type owl:Class ;
+        rdfs:comment "A variant label identifying one simulation of an experiment as a combination of realisation, initialisation, physics and forcing indices, such as r1i1p1f1. Corresponds to the ESGF member_id / variant_label facet."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Member" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A variant label identifying one simulation of an experiment as a combination of realisation, initialisation, physics and forcing indices, such as r1i1p1f1. Corresponds to the ESGF member_id / variant_label facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Method
+:Method rdf:type owl:Class ;
+        rdfs:comment "A method, technique, model configuration or analysis procedure that a publication applies."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Method" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A method, technique, model configuration or analysis procedure that a publication applies."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Metric
+:Metric rdf:type owl:Class ;
+        rdfs:comment "A characteristic quantity reported for a model, such as its equilibrium climate sensitivity, transient climate response or effective radiative forcing."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Metric" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A characteristic quantity reported for a model, such as its equilibrium climate sensitivity, transient climate response or effective radiative forcing."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Model
+:Model rdf:type owl:Class ;
+       rdfs:comment "Legacy class for a climate model. Superseded by Source and retained only so that older IRIs continue to resolve; new data should use Source."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "Model" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "Legacy class for a climate model. Superseded by Source and retained only so that older IRIs continue to resolve; new data should use Source."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#NaturalHazardType
+:NaturalHazardType rdf:type owl:Class ;
+                   rdfs:comment "The category a natural hazard belongs to, such as flood, drought, heatwave, wildfire or tropical cyclone."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "NaturalHazardType" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "The category a natural hazard belongs to, such as flood, drought, heatwave, wildfire or tropical cyclone."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Natural_Hazard
+:Natural_Hazard rdf:type owl:Class ;
+                rdfs:comment "A natural hazard studied in the corpus, such as a named flood, drought, wildfire or tropical cyclone."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "Natural_Hazard" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A natural hazard studied in the corpus, such as a named flood, drought, wildfire or tropical cyclone."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#No_Country_Region
+:No_Country_Region rdf:type owl:Class ;
+                   rdfs:comment "A named geographic region that is neither a country nor an administrative subdivision, such as a river basin, mountain range, sea, gulf or ocean sector, as identified in the GeoNames gazetteer."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "No_Country_Region" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "A named geographic region that is neither a country nor an administrative subdivision, such as a river basin, mountain range, sea, gulf or ocean sector, as identified in the GeoNames gazetteer."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#ObservationalDataset
+:ObservationalDataset rdf:type owl:Class ;
+                      rdfs:comment "An observational, reanalysis or reference dataset used to evaluate or drive a model, such as ERA5, GPCP or HadCRUT."@en ;
+                      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                      rdfs:label "ObservationalDataset" ;
+                      <http://www.w3.org/2004/02/skos/core#definition> "An observational, reanalysis or reference dataset used to evaluate or drive a model, such as ERA5, GPCP or HadCRUT."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Ocean_Circulation
+:Ocean_Circulation rdf:type owl:Class ;
+                   rdfs:comment "An ocean current or circulation feature, such as the Atlantic Meridional Overturning Circulation, the Gulf Stream or the Antarctic Circumpolar Current. Aligned with the NASA GCMD science keywords."@en ;
+                   rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                   rdfs:label "Ocean_Circulation" ;
+                   <http://www.w3.org/2004/02/skos/core#definition> "An ocean current or circulation feature, such as the Atlantic Meridional Overturning Circulation, the Gulf Stream or the Antarctic Circumpolar Current. Aligned with the NASA GCMD science keywords."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Paper
+:Paper rdf:type owl:Class ;
+       rdfs:comment "A scientific publication about climate science, identified by its OpenAlex work identifier and, where available, its DOI. Papers are the provenance anchor for the extracted content in the graph."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "Paper" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "A scientific publication about climate science, identified by its OpenAlex work identifier and, where available, its DOI. Papers are the provenance anchor for the extracted content in the graph."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PhysicalFeature
+:PhysicalFeature rdf:type owl:Class ;
+                 rdfs:comment "A physical process or property represented in a model, such as interactive aerosols, dynamic vegetation, an interactive carbon cycle or a prognostic ice sheet."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "PhysicalFeature" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "A physical process or property represented in a model, such as interactive aerosols, dynamic vegetation, an interactive carbon cycle or a prognostic ice sheet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#PhysicalScheme
+:PhysicalScheme rdf:type owl:Class ;
+                rdfs:comment "A parameterisation or numerical scheme implemented in a model, such as a convection, radiation, cloud microphysics or boundary-layer scheme."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "PhysicalScheme" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A parameterisation or numerical scheme implemented in a model, such as a convection, radiation, cloud microphysics or boundary-layer scheme."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Platform
+:Platform rdf:type owl:Class ;
+          rdfs:comment "A platform that carries observing instruments, such as a satellite, aircraft, ship, buoy or ground station. Aligned with the NASA GCMD platforms vocabulary."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "Platform" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "A platform that carries observing instruments, such as a satellite, aircraft, ship, buoy or ground station. Aligned with the NASA GCMD platforms vocabulary."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Problem
+:Problem rdf:type owl:Class ;
+         rdfs:comment "A research problem, limitation or open question that a publication, method or task addresses."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "Problem" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "A research problem, limitation or open question that a publication, method or task addresses."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Project
+:Project rdf:type owl:Class ;
+         rdfs:comment "A research project or coordinated programme that models, experiments and datasets belong to, such as CMIP6, CORDEX or input4MIPs."@en ;
+         rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+         rdfs:label "Project" ;
+         <http://www.w3.org/2004/02/skos/core#definition> "A research project or coordinated programme that models, experiments and datasets belong to, such as CMIP6, CORDEX or input4MIPs."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#RCM
+:RCM rdf:type owl:Class ;
+     rdfs:comment "A regional climate model: a limited-area model run at higher resolution over a specific domain, driven at its boundaries by a global model or a reanalysis."@en ;
+     rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+     rdfs:label "RCM" ;
+     <http://www.w3.org/2004/02/skos/core#definition> "A regional climate model: a limited-area model run at higher resolution over a specific domain, driven at its boundaries by a global model or a reanalysis."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Realm
+:Realm rdf:type owl:Class ;
+       rdfs:comment "A component of the Earth system that a model, model component, experiment or activity addresses, such as atmos, ocean, land, seaIce, landIce, aerosol or atmosChem."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "Realm" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "A component of the Earth system that a model, model component, experiment or activity addresses, such as atmos, ocean, land, seaIce, landIce, aerosol or atmosChem."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Resolution
+:Resolution rdf:type owl:Class ;
+            rdfs:comment "The nominal spatial resolution of a model, experiment or variable, expressed as a distance such as 100 km. Corresponds to the ESGF nominal_resolution facet."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "Resolution" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "The nominal spatial resolution of a model, experiment or variable, expressed as a distance such as 100 km. Corresponds to the ESGF nominal_resolution facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Result
+:Result rdf:type owl:Class ;
+        rdfs:comment "A reported finding or quantitative outcome of a publication, model or method."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Result" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A reported finding or quantitative outcome of a publication, model or method."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#SimulationType
+:SimulationType rdf:type owl:Class ;
+                rdfs:comment "A characteristic style of simulation a model is run in, such as fully coupled, AMIP-style (prescribed sea surface temperatures), nudged or time-slice."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "SimulationType" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A characteristic style of simulation a model is run in, such as fully coupled, AMIP-style (prescribed sea surface temperatures), nudged or time-slice."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Source
+:Source rdf:type owl:Class ;
+        rdfs:comment "A climate or Earth system model: a named, versioned model configuration that produces simulation output. Corresponds to the ESGF source_id facet."@en ;
+        rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+        rdfs:label "Source" ;
+        <http://www.w3.org/2004/02/skos/core#definition> "A climate or Earth system model: a named, versioned model configuration that produces simulation output. Corresponds to the ESGF source_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#SourceComponent
+:SourceComponent rdf:type owl:Class ;
+                 rdfs:comment "A submodel of a climate model, such as its atmosphere, ocean, sea-ice, land-surface or aerosol component, usually together with the component's own version label."@en ;
+                 rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                 rdfs:label "SourceComponent" ;
+                 <http://www.w3.org/2004/02/skos/core#definition> "A submodel of a climate model, such as its atmosphere, ocean, sea-ice, land-surface or aerosol component, usually together with the component's own version label."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#SourceType
+:SourceType rdf:type owl:Class ;
+            rdfs:comment "The category of a climate model, such as AOGCM, AGCM, BGC or CHEM, describing which Earth system components the model couples. Corresponds to the ESGF source_type facet."@en ;
+            rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+            rdfs:label "SourceType" ;
+            <http://www.w3.org/2004/02/skos/core#definition> "The category of a climate model, such as AOGCM, AGCM, BGC or CHEM, describing which Earth system components the model couples. Corresponds to the ESGF source_type facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#SubExperiment
+:SubExperiment rdf:type owl:Class ;
+               rdfs:comment "A refinement of an experiment that fixes additional initialisation conditions, for example a particular start year of a decadal prediction. Corresponds to the ESGF sub_experiment_id facet."@en ;
+               rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+               rdfs:label "SubExperiment" ;
+               <http://www.w3.org/2004/02/skos/core#definition> "A refinement of an experiment that fixes additional initialisation conditions, for example a particular start year of a decadal prediction. Corresponds to the ESGF sub_experiment_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Task
+:Task rdf:type owl:Class ;
+      rdfs:comment "A concrete research task that a publication or method carries out, such as bias correction, downscaling or extreme-event detection."@en ;
+      rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+      rdfs:label "Task" ;
+      <http://www.w3.org/2004/02/skos/core#definition> "A concrete research task that a publication or method carries out, such as bias correction, downscaling or extreme-event detection."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Teleconnection
+:Teleconnection rdf:type owl:Class ;
+                rdfs:comment "A large-scale mode of climate variability that links distant regions, such as ENSO, the North Atlantic Oscillation or the Pacific Decadal Oscillation. Aligned with the NASA GCMD science keywords."@en ;
+                rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+                rdfs:label "Teleconnection" ;
+                <http://www.w3.org/2004/02/skos/core#definition> "A large-scale mode of climate variability that links distant regions, such as ENSO, the North Atlantic Oscillation or the Pacific Decadal Oscillation. Aligned with the NASA GCMD science keywords."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Variable
+:Variable rdf:type owl:Class ;
+          rdfs:comment "A geophysical output quantity reported by a model, such as tas (near-surface air temperature) or pr (precipitation), described by its CF standard name, long name and units. Corresponds to the ESGF variable_id facet."@en ;
+          rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+          rdfs:label "Variable" ;
+          <http://www.w3.org/2004/02/skos/core#definition> "A geophysical output quantity reported by a model, such as tas (near-surface air temperature) or pr (precipitation), described by its CF standard name, long name and units. Corresponds to the ESGF variable_id facet."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Venue
+:Venue rdf:type owl:Class ;
+       rdfs:comment "The journal, conference, book series or repository in which a publication appeared."@en ;
+       rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+       rdfs:label "Venue" ;
+       <http://www.w3.org/2004/02/skos/core#definition> "The journal, conference, book series or repository in which a publication appeared."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Water_Bodies
+:Water_Bodies rdf:type owl:Class ;
+              rdfs:comment "A named body of water, such as a sea, lake or gulf. Retained for backwards compatibility; water bodies are currently represented as No_Country_Region instances."@en ;
+              rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+              rdfs:label "Water_Bodies" ;
+              <http://www.w3.org/2004/02/skos/core#definition> "A named body of water, such as a sea, lake or gulf. Retained for backwards compatibility; water bodies are currently represented as No_Country_Region instances."@en .
+
+
+###  https://climatepub4kg.github.io/ontology#Weather_Event
+:Weather_Event rdf:type owl:Class ;
+               rdfs:comment "A weather or climate event discussed in the literature, such as a particular heatwave, storm, cold spell or extreme rainfall episode."@en ;
+               rdfs:isDefinedBy <https://climatepub4kg.github.io/ontology> ;
+               rdfs:label "Weather_Event" ;
+               <http://www.w3.org/2004/02/skos/core#definition> "A weather or climate event discussed in the literature, such as a particular heatwave, storm, cold spell or extreme rainfall episode."@en .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

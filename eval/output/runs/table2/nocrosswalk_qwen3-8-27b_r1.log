@@ -1,0 +1,95 @@
+90 items to run (0 already in nocrosswalk_qwen3-8-27b_r1.jsonl), model qwen3.8:27b
+[ontology] caching failed for planner (RuntimeError: context caching is not available on the local backend); sending the ontology inline instead
+[ontology] caching failed for climate_nocw (AttributeError: 'OllamaClient' object has no attribute '_api_client'); sending the ontology inline instead
+T01-01    216.6s tools=19 errs=2 tokens=405359/9078 
+T01-02    186.6s tools=21 errs=0 tokens=370271/9667 
+T01-03    201.8s tools=23 errs=2 tokens=281917/9710 
+T01-04    108.7s tools=11 errs=0 tokens=178203/5138 
+T01-05    291.4s tools=20 errs=5 tokens=359341/10792 
+T03-01    116.7s tools= 3 errs=0 tokens=135477/4311 
+T03-02    178.3s tools= 6 errs=0 tokens=265462/8878 
+T03-03     95.9s tools= 3 errs=0 tokens=110918/3775 
+T03-04     65.8s tools= 4 errs=0 tokens=120416/4623 
+T03-05    123.2s tools= 4 errs=0 tokens=133854/4845 
+T04-01    142.0s tools=10 errs=2 tokens=287018/9300 
+T04-02     54.3s tools= 3 errs=0 tokens=109755/4094 
+T04-03    397.3s tools= 3 errs=0 tokens=119818/57957 
+T04-04    126.4s tools=10 errs=1 tokens=318384/5187 
+T04-05    193.9s tools= 9 errs=1 tokens=343052/14316 
+T05-01    122.7s tools= 6 errs=0 tokens=247503/6050 
+T05-02    124.6s tools= 8 errs=0 tokens=245434/6968 
+T05-03     72.9s tools= 4 errs=0 tokens=169950/3801 
+T05-04    244.3s tools=19 errs=0 tokens=421639/25039 
+T05-05    554.1s tools= 5 errs=0 tokens=215713/68069 
+T06-01     88.7s tools= 4 errs=0 tokens=168246/3204 
+T06-02     48.5s tools= 4 errs=0 tokens=167914/3509 
+T06-03     67.0s tools= 6 errs=0 tokens=247918/4626 
+T06-04    107.0s tools= 7 errs=0 tokens=192807/4541 
+T06-05    104.4s tools= 7 errs=1 tokens=274228/4236 
+T07-01    114.9s tools= 6 errs=0 tokens=217340/5345 
+T07-02    161.4s tools=11 errs=0 tokens=356232/8132 
+T07-03    141.6s tools= 6 errs=0 tokens=164138/8298 
+T07-04    251.1s tools= 6 errs=0 tokens=225904/5945 
+T07-05    123.0s tools= 7 errs=0 tokens=215302/6466 
+T07-06    113.7s tools= 6 errs=0 tokens=181924/5532 
+T07-07    152.3s tools= 5 errs=0 tokens=175246/8645 
+T07-08    118.3s tools= 7 errs=0 tokens=216193/5860 
+T07-09    119.3s tools= 9 errs=0 tokens=256212/9034 
+T07-10    138.6s tools= 9 errs=0 tokens=313708/6422 
+T08-01     57.2s tools= 5 errs=0 tokens=47601/2761 
+T08-02     24.8s tools= 2 errs=0 tokens=40274/1824 
+T08-03     41.0s tools= 6 errs=0 tokens=54614/2875 
+T08-04     39.2s tools= 6 errs=0 tokens=54443/2551 
+T08-05     41.2s tools= 4 errs=0 tokens=54410/2720 
+T10-01     64.3s tools= 4 errs=0 tokens=105360/3078 
+T10-02     73.5s tools= 4 errs=0 tokens=119747/5854 
+T10-03     88.1s tools= 6 errs=0 tokens=213025/4866 
+T10-04     69.8s tools= 7 errs=0 tokens=209989/5562 
+T10-05    131.7s tools= 7 errs=0 tokens=248005/7783 
+T11-01     39.0s tools= 5 errs=0 tokens=134034/2680 
+T11-02     43.6s tools= 4 errs=0 tokens=162859/3266 
+T11-03     58.2s tools= 2 errs=0 tokens=100109/5712 
+T11-04     31.7s tools= 3 errs=0 tokens=126084/2374 
+T11-05     38.6s tools= 5 errs=0 tokens=169191/2372 
+T12-01     82.2s tools= 2 errs=0 tokens=128220/4739 
+T12-02     36.6s tools= 1 errs=0 tokens=94241/3296 
+T12-03     81.7s tools= 4 errs=0 tokens=215296/7405 
+T12-04     43.5s tools= 4 errs=0 tokens=159402/3184 
+T12-05     33.4s tools= 3 errs=0 tokens=159592/2420 
+T13-01     44.5s tools= 2 errs=0 tokens=129044/3774 
+T13-02     37.9s tools= 2 errs=0 tokens=128277/3064 
+T13-03     86.7s tools= 9 errs=0 tokens=305438/7799 
+T13-04    107.7s tools= 8 errs=0 tokens=303484/4545 
+T13-05     46.7s tools= 4 errs=0 tokens=193464/3331 
+T14-01     34.7s tools= 1 errs=0 tokens=45427/2112 
+T14-02     21.1s tools= 1 errs=0 tokens=36303/1461 
+T14-03     24.7s tools= 1 errs=0 tokens=37919/1769 
+T14-04     21.9s tools= 1 errs=0 tokens=36039/1604 
+T14-05     28.2s tools= 1 errs=0 tokens=43036/1789 
+T15-01    144.5s tools=12 errs=1 tokens=248190/9547 
+T15-02    703.1s tools=11 errs=0 tokens=380449/75231 
+T15-03    162.3s tools= 5 errs=0 tokens=145955/12529 
+T15-04    282.5s tools=21 errs=1 tokens=430606/20815 
+T15-05    160.5s tools=11 errs=0 tokens=256243/12782 
+T15-06    131.3s tools= 6 errs=0 tokens=149261/6985 
+T15-07    289.0s tools=14 errs=0 tokens=194742/22196 
+T15-08    159.0s tools= 9 errs=1 tokens=214595/8328 
+T15-09    346.2s tools=26 errs=1 tokens=490520/19203 
+T15-10    178.1s tools=10 errs=0 tokens=363022/10789 
+T16-01     86.6s tools= 5 errs=0 tokens=161686/6304 
+T16-02    513.8s tools= 4 errs=0 tokens=108902/86179 
+T16-03    148.6s tools= 9 errs=0 tokens=241272/7037 
+T16-04    207.5s tools=11 errs=1 tokens=293816/18804 
+T16-05    204.3s tools=10 errs=1 tokens=236777/11311 
+T17-01    126.5s tools= 9 errs=0 tokens=216313/6003 
+T17-02    100.9s tools= 4 errs=0 tokens=150904/6282 
+T17-03    118.8s tools=10 errs=0 tokens=223709/5255 
+T17-04    150.0s tools= 5 errs=0 tokens=189844/9397 
+T17-05    126.3s tools= 4 errs=0 tokens=157979/6646 
+T18-01    123.5s tools= 6 errs=0 tokens=156338/5262 
+T18-02    200.3s tools=13 errs=0 tokens=282195/8248 
+T18-03    123.8s tools= 4 errs=0 tokens=124249/5629 
+T18-04    226.5s tools=18 errs=1 tokens=418925/12353 
+T18-05    166.7s tools= 4 errs=0 tokens=164546/8093 
+largest prompt ~46691 tokens (num_ctx 98304)
+-> ./eval/output/runs/table2/nocrosswalk_qwen3-8-27b_r1.jsonl

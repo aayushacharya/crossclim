@@ -1,0 +1,94 @@
+90 items to run (0 already in single_qwen3-8-27b_r1.jsonl), model qwen3.8:27b
+[ontology] caching failed for single (AttributeError: 'OllamaClient' object has no attribute '_api_client'); sending the ontology inline instead
+T01-01     76.9s tools= 5 errs=0 tokens=203683/3215 
+T01-02     34.7s tools= 4 errs=0 tokens=146766/2302 
+T01-03    109.9s tools=16 errs=3 tokens=612672/6206 
+T01-04     27.6s tools= 4 errs=0 tokens=108922/1938 
+T01-05     35.7s tools= 4 errs=0 tokens=113928/2637 
+T03-01     28.4s tools= 3 errs=0 tokens=148642/1785 
+T03-02     41.2s tools= 2 errs=0 tokens=125159/2228 
+T03-03     29.2s tools= 3 errs=0 tokens=146683/1992 
+T03-04     54.0s tools= 7 errs=1 tokens=237767/3398 
+T03-05     37.3s tools= 4 errs=0 tokens=150662/2286 
+T04-01    102.0s tools=12 errs=1 tokens=524600/9378 
+T04-02     55.8s tools= 6 errs=0 tokens=274006/3892 
+T04-03     42.5s tools= 3 errs=0 tokens=162069/2367 
+T04-04     36.9s tools= 6 errs=1 tokens=224048/2221 
+T04-05     41.1s tools= 5 errs=0 tokens=189224/2761 
+T05-01     24.4s tools= 2 errs=0 tokens=110533/1663 
+T05-02     21.8s tools= 2 errs=0 tokens=109466/1413 
+T05-03     20.7s tools= 2 errs=0 tokens=109014/1314 
+T05-04     37.4s tools= 2 errs=0 tokens=117848/2775 
+T05-05     40.4s tools= 2 errs=0 tokens=116697/3180 
+T06-01     27.8s tools= 3 errs=0 tokens=108855/2085 
+T06-02     30.6s tools= 3 errs=0 tokens=108765/2574 
+T06-03     39.9s tools= 7 errs=1 tokens=226784/2762 
+T06-04     34.5s tools= 5 errs=0 tokens=155306/2212 
+T06-05     31.9s tools= 5 errs=0 tokens=146083/2374 
+T07-01     47.9s tools=10 errs=1 tokens=378995/2894 
+T07-02     59.6s tools= 9 errs=0 tokens=364214/3965 
+T07-03     46.4s tools= 7 errs=0 tokens=263317/3197 
+T07-04     35.8s tools= 4 errs=0 tokens=185568/2611 
+T07-05     38.2s tools= 7 errs=0 tokens=257381/2552 
+T07-06     75.2s tools=12 errs=1 tokens=505029/6029 
+T07-07     42.8s tools= 5 errs=0 tokens=224343/3138 
+T07-08     49.1s tools= 9 errs=1 tokens=335581/3601 
+T07-09     46.3s tools= 5 errs=0 tokens=227387/3224 
+T07-10     51.4s tools= 7 errs=0 tokens=266601/4184 
+T08-01     26.3s tools= 3 errs=0 tokens=112361/1672 
+T08-02     14.6s tools= 1 errs=0 tokens=71319/901 
+T08-03     38.6s tools= 5 errs=0 tokens=191690/2304 
+T08-04     18.5s tools= 1 errs=0 tokens=71828/1331 
+T08-05     24.5s tools= 3 errs=0 tokens=108275/1779 
+T10-01     26.4s tools= 3 errs=0 tokens=107586/2120 
+T10-02     30.1s tools= 2 errs=0 tokens=73347/2636 
+T10-03     26.4s tools= 2 errs=0 tokens=75842/1925 
+T10-04     37.8s tools= 4 errs=0 tokens=111750/2748 
+T10-05     39.5s tools= 4 errs=0 tokens=111658/3150 
+T11-01     32.6s tools= 3 errs=0 tokens=117416/2260 
+T11-02     49.8s tools= 5 errs=0 tokens=153675/4437 
+T11-03     43.1s tools= 2 errs=0 tokens=77463/3933 
+T11-04     27.4s tools= 3 errs=0 tokens=115271/1722 
+T11-05     40.5s tools= 6 errs=0 tokens=195531/2671 
+T12-01     29.0s tools= 2 errs=0 tokens=106677/2632 
+T12-02     36.7s tools= 1 errs=0 tokens=71409/3636 
+T12-03     67.1s tools= 8 errs=0 tokens=349844/5035 
+T12-04     38.4s tools= 4 errs=0 tokens=143481/3141 
+T12-05     30.4s tools= 3 errs=0 tokens=144225/2346 
+T13-01     39.7s tools= 2 errs=0 tokens=109392/3936 
+T13-02     28.6s tools= 2 errs=0 tokens=108976/2204 
+T13-03     49.1s tools= 5 errs=0 tokens=224343/4105 
+T13-04     31.8s tools= 2 errs=0 tokens=109708/2277 
+T13-05     55.1s tools= 7 errs=0 tokens=303657/4031 
+T14-01     38.3s tools= 3 errs=0 tokens=81854/2442 
+T14-02     17.7s tools= 1 errs=0 tokens=71790/1196 
+T14-03     19.5s tools= 1 errs=0 tokens=73303/1367 
+T14-04     22.1s tools= 2 errs=0 tokens=107291/1451 
+T14-05     26.6s tools= 1 errs=0 tokens=78502/1723 
+T15-01    149.0s tools=22 errs=1 tokens=629092/8002 
+T15-02    124.8s tools= 9 errs=1 tokens=378832/4095 
+T15-03    108.9s tools=11 errs=1 tokens=452953/4757 
+T15-04    186.1s tools=29 errs=0 tokens=966284/19673 
+T15-05    154.8s tools=19 errs=1 tokens=696121/7261 
+T15-06    109.0s tools=14 errs=0 tokens=401583/7840 
+T15-07    122.9s tools=17 errs=0 tokens=367555/7203 
+T15-08     61.5s tools= 9 errs=1 tokens=297158/4312 
+T15-09    103.0s tools=19 errs=2 tokens=538781/7216 
+T15-10     75.9s tools=13 errs=0 tokens=465080/4968 
+T16-01     35.0s tools= 4 errs=0 tokens=146225/2649 
+T16-02     90.1s tools= 9 errs=0 tokens=331634/8552 
+T16-03     48.2s tools= 8 errs=0 tokens=281851/2936 
+T16-04     84.6s tools=15 errs=0 tokens=263654/4600 
+T16-05     58.9s tools= 5 errs=0 tokens=155264/5038 
+T17-01    128.7s tools=19 errs=0 tokens=608001/6095 
+T17-02     58.8s tools= 6 errs=0 tokens=236674/3665 
+T17-03     93.2s tools=17 errs=0 tokens=457592/6183 
+T17-04     97.6s tools= 4 errs=0 tokens=199348/8604 
+T17-05     44.3s tools= 8 errs=1 tokens=278448/2660 
+T18-01    101.9s tools= 9 errs=0 tokens=286286/5296 
+T18-02     90.4s tools=13 errs=0 tokens=261474/6353 
+T18-03     50.1s tools= 5 errs=0 tokens=119964/3508 
+T18-04     53.7s tools= 7 errs=0 tokens=193157/3726 
+T18-05     93.4s tools= 5 errs=0 tokens=252038/4606 
+largest prompt ~52564 tokens (num_ctx 98304)
+-> ./eval/output/runs/table2/single_qwen3-8-27b_r1.jsonl

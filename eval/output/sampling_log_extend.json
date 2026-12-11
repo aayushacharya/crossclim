@@ -1,0 +1,119 @@
+[
+ {
+  "family": "variable",
+  "anchor": [
+   "snld",
+   "P-3B"
+  ],
+  "kept": "var08"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "rtmt",
+   "DMSP 5D-2/F14"
+  ],
+  "kept": "var09"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Saint Lucia",
+   "rsds",
+   "historical"
+  ],
+  "kept": "place08"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "South Sudan",
+   "tasmin",
+   "rcp45"
+  ],
+  "kept": "place09"
+ },
+ {
+  "family": "platform",
+  "anchor": "GCOM-W1",
+  "kept": "plat08"
+ },
+ {
+  "family": "platform",
+  "anchor": "C-130",
+  "kept": "plat09"
+ },
+ {
+  "family": "paper",
+  "anchor": "CAM_4",
+  "kept": "paper08"
+ },
+ {
+  "family": "paper",
+  "anchor": "10.1038/s41467-023-36207-7",
+  "kept": "paper09"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1186/s40322-017-0036-4",
+   "pr",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1038/s41467-024-50874-0",
+   "fEdge",
+   "ssp585"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.5194/tc-15-571-2021",
+   "pr",
+   "ssp585"
+  ],
+  "skipped": "gold size 33"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1175/jhm-d-20-0132.1",
+   "al",
+   "amip"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.5194/esd-17-291-2026",
+   "ro",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s41748-021-00250-5",
+   "pr",
+   "ssp370"
+  ],
+  "kept": "esgf08"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1038/s41467-026-72220-2",
+   "pr",
+   "historical"
+  ],
+  "kept": "esgf09"
+ }
+]

@@ -1,0 +1,1 @@
+{"counts": {"RACMO22T": 6, "RCA4": 20, "REMO2009": 12}, "url": "https://esgf.nci.org.au/esg-search/search?type=Dataset&latest=true&format=application%2Fsolr%2Bjson&limit=0&facets=rcm_name&project=CORDEX&variable=sfcWind&experiment=rcp26&domain=AFR-44", "index_node": "https://esgf.nci.org.au/esg-search/search", "retrieved_at": "2026-12-03"}

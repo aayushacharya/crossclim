@@ -1,0 +1,667 @@
+{
+ "T01-01": [
+  "FIRE_CI2_KINGAIR_IWC"
+ ],
+ "T01-02": [
+  "ISCCP_D1",
+  "ISCCP_D2"
+ ],
+ "T01-03": [
+  "ISCCP_B3_NAT"
+ ],
+ "T01-04": [
+  "LMOS_AircraftInSitu_ScientificAviation_Data"
+ ],
+ "T01-05": [
+  "ISCCP_D2",
+  "ISCCP_D1",
+  "TOTE-VOTE_Satellite_Data",
+  "STRAT_Satellite_Data",
+  "POLARIS_Satellite_Data"
+ ],
+ "T03-01": [
+  "CRCM5",
+  "REMO2009",
+  "REMO2015"
+ ],
+ "T03-02": [
+  "CCLM4-8-17",
+  "EPISODES2018",
+  "HIRHAM5",
+  "RACMO22E",
+  "RACMO22T",
+  "RCA4",
+  "REMO2009",
+  "REMO2015",
+  "STARS3",
+  "WETTREG2013",
+  "WRF341E",
+  "WRF361H"
+ ],
+ "T03-03": [
+  "CCLM4-8-17-CLM3-5",
+  "CCLM5-0-2",
+  "HIRHAM5",
+  "REMO2015"
+ ],
+ "T03-04": [
+  "CRCM5",
+  "REMO2015"
+ ],
+ "T03-05": [
+  "REMO2009",
+  "REMO2015"
+ ],
+ "T04-01": [
+  "CanESM5",
+  "CESM-WACCM-110L",
+  "ECHAM5",
+  "ECHAM6.3",
+  "AER",
+  "GA4 / Global Atmosphere 4.0",
+  "GLOMAP",
+  "GMXe",
+  "HAM / Hamburg Aerosol Model",
+  "HAMMOZ",
+  "MESSy",
+  "Met Office Unified Model",
+  "MEZON",
+  "Model for Ozone and Related Chemical Tracers (MOZART)",
+  "SALSA",
+  "UKCA"
+ ],
+ "T04-02": [
+  "ACCESS-CM2",
+  "ACCESS-ESM1-5",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CMCC-CM2-SR5",
+  "EC-Earth3",
+  "EC-Earth3-Veg",
+  "FGOALS-g3",
+  "GFDL-ESM4",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MRI-ESM2-0",
+  "NorESM2-LM",
+  "NorESM2-MM",
+  "ERA5",
+  "GPCP",
+  "IMERG",
+  "MSWEP"
+ ],
+ "T04-03": [
+  "ERA5",
+  "ERA-interim",
+  "MERRA2",
+  "CFSR",
+  "JRA-55",
+  "CESM2",
+  "CICE",
+  "NEMO",
+  "POP2",
+  "WRF 3.6",
+  "HYCOM",
+  "CLM4.5",
+  "MPI-OM",
+  "HAMOCC",
+  "CPL7",
+  "GEM-MACH",
+  "CFFEPS",
+  "Full-Stokes 3D Calving Model"
+ ],
+ "T04-04": [],
+ "T04-05": [
+  "ERA5"
+ ],
+ "T05-01": [],
+ "T05-02": [
+  "CIESIN_SEDAC_PD_SSPBSYR_1_8th"
+ ],
+ "T05-03": [
+  "CIESIN_SEDAC_PD_SSPBSYR_1_8th"
+ ],
+ "T05-04": [
+  "M2I3NVASM",
+  "M2T1NXAER",
+  "M2T1NXFLX",
+  "M2T1NXSLV",
+  "M2SDNXSLV",
+  "M2SMNXSLV",
+  "MCD12C1",
+  "MCD43C3",
+  "MOD08_M3",
+  "GPCPDAY",
+  "GPM_3IMERGDF",
+  "TELLUS_GRAC_L3_CSR_RL06_LND_v04",
+  "ECCO_L4_MIXED_LAYER_DEPTH_LLC0090GRID_MONTHLY_V4R4",
+  "NSIDC-0046",
+  "NSIDC-0709",
+  "NSIDC-0770",
+  "CIESIN_SEDAC_GPWv4_APDENS_WPP_2015_R11"
+ ],
+ "T05-05": [],
+ "T06-01": [
+  "NSIDC-0079",
+  "EC-EARTH",
+  "GFDL-ESM2M"
+ ],
+ "T06-02": [
+  "BCC-CSM2-MR",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "MODIS",
+  "Terra"
+ ],
+ "T06-03": [
+  "ML2O3",
+  "CAMS reanalysis"
+ ],
+ "T06-04": [
+  "FGOALS-g3",
+  "ERA-Interim",
+  "NSIDC-0079"
+ ],
+ "T06-05": [
+  "SPL4SMGP",
+  "SPL4SMAU",
+  "SPL4SMLM",
+  "SPL1CTB",
+  "Noah land-surface model",
+  "MERRA-2",
+  "ISMN"
+ ],
+ "T07-01": [
+  "FGOALS-f3-L"
+ ],
+ "T07-02": [
+  "BCC-ESM1",
+  "CanESM5",
+  "CESM2",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "GISS-E2-1-G",
+  "HadGEM3-GC31-LL",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "NorESM2-LM",
+  "NorESM2-MM",
+  "UKESM1-0-LL"
+ ],
+ "T07-03": [],
+ "T07-04": [
+  "UKESM1-0-LL"
+ ],
+ "T07-05": [
+  "CESM2"
+ ],
+ "T07-06": [
+  "NorESM2-LM"
+ ],
+ "T07-07": [
+  "CNRM-ESM2-1",
+  "CNRM-CM6-1",
+  "HadGEM3-GC31-LL",
+  "IPSL-CM6A-LR",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL"
+ ],
+ "T07-08": [
+  "GFDL-ESM4",
+  "UKESM1-0-LL"
+ ],
+ "T07-09": [
+  "HadGEM3-GC31-LL",
+  "HadGEM3-GC31-MM",
+  "KACE-1-0-G",
+  "UKESM1-0-LL"
+ ],
+ "T07-10": [
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-Earth3-Veg",
+  "FGOALS-g3",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "IPSL-CM6A-LR",
+  "MIROC-ES2L",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "NESM3",
+  "UKESM1-0-LL"
+ ],
+ "T08-01": [
+  "MIROC6"
+ ],
+ "T08-02": [
+  "CESM2"
+ ],
+ "T08-03": [
+  "IPSL-CM6A-LR"
+ ],
+ "T08-04": [],
+ "T08-05": [
+  "E3SM-1-0",
+  "E3SM-1-1"
+ ],
+ "T10-01": [
+  "NSIDC-0423"
+ ],
+ "T10-02": [
+  "AERDB_L2_AHI_H08",
+  "AERDB_M3_AHI_H08",
+  "AERDB_D3_AHI_H08",
+  "AERDB_L2G_GEOLEO_Merged",
+  "AERDB_M3_GEOLEO_Merged",
+  "AERDB_D3_GEOLEO_Merged",
+  "XAERDT_L2_AHI_H08",
+  "AHI_H08-STAR-L2P-v2.70",
+  "AHI_H08-STAR-L3C-v2.70",
+  "CER_GEO_Ed4_HIM08_NH",
+  "CER_GEO_Ed4_HIM08_SH",
+  "GPCPDAY",
+  "GPCPMON",
+  "XAERDT_L2_AHI_H09",
+  "Geo_Polar_Blended-OSPO-L4-GLOB-v1.0",
+  "Geo_Polar_Blended_Night-OSPO-L4-GLOB-v1.0",
+  "10.1080/17538947.2019.1597189",
+  "10.5194/essd-12-2209-2020",
+  "10.1175/bams-d-19-0020.1",
+  "10.1038/s43247-022-00652-x",
+  "10.3389/fmars.2019.00485",
+  "10.1007/s44274-026-00571-0",
+  "10.3389/fmars.2019.00420"
+ ],
+ "T10-03": [
+  "ATMOSL1",
+  "ATMOSL2PT",
+  "ATMOSL2AF",
+  "ATMOSL2PF",
+  "ATMOSL2TT",
+  "ATMOSL2TF",
+  "ATMOSL2AT"
+ ],
+ "T10-04": [
+  "10.1029/95gl03093",
+  "10.12942/lrsp-2007-2",
+  "10.1051/0004-6361/201016173",
+  "10.1051/0004-6361/201118702",
+  "10.5194/acp-13-3945-2013",
+  "10.1146/annurev-astro-082812-141007",
+  "10.1051/swsc/2016025",
+  "10.1175/amsmonographs-d-19-0003.1",
+  "ACRIMII_TSI_UARS_NAT"
+ ],
+ "T10-05": [
+  "AVHRR_L4m_ELOEV",
+  "gpmtfmifld",
+  "gpmtmpaifld",
+  "GPCPDAY",
+  "GPCPMON",
+  "DSCOVR_EPIC_L2_COMPOSITE",
+  "NSIDC-0271",
+  "SNDRSNML2RMSSUP",
+  "SNDRJ1ML2RMSSUP",
+  "Sargassum_GOM"
+ ],
+ "T11-01": [
+  "10.1038/s41467-023-39559-2",
+  "10.1175/bams-d-20-0104.1"
+ ],
+ "T11-02": [
+  "10.5194/esd-11-1233-2020"
+ ],
+ "T11-03": [
+  "10.1175/jcli-d-21-0542.1",
+  "10.1175/jcli-d-20-0294.1"
+ ],
+ "T11-04": [
+  "10.1007/s41748-026-01219-y"
+ ],
+ "T11-05": [
+  "10.1175/bams-d-20-0104.1",
+  "10.5194/esd-11-1233-2020",
+  "10.1038/s41467-021-24089-6",
+  "10.1017/9781009157896.008",
+  "10.5194/essd-15-2295-2023"
+ ],
+ "T12-01": [
+  "ACCESS-CM2",
+  "ACCESS-ESM1-5",
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CESM2-WACCM",
+  "CMCC-CM2-SR5",
+  "CMCC-CM2-VHR4",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-Earth3",
+  "EC-Earth3-Veg",
+  "EC-Earth3-Veg-LR",
+  "EC-Earth3P-HR",
+  "FGOALS-g3",
+  "GFDL-ESM4",
+  "HadGEM3-GC31-HM",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "IPSL-CM6A-LR",
+  "JRA-55",
+  "KACE-1-0-G",
+  "MIROC-ES2L",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MPI-ESM1-2-LR",
+  "MRI-ESM2-0",
+  "NorESM2-MM",
+  "TaiESM1",
+  "UKESM1-0-LL"
+ ],
+ "T12-02": [
+  "GFDL-ESM2M",
+  "GFDL-ESM4",
+  "IPSL-CM6A-LR",
+  "MRI-ESM2-0",
+  "BCC-CSM2-MR",
+  "CanESM5",
+  "CNRM-CM6-1",
+  "EC-EARTH",
+  "MOHC-HadGEM2-ES",
+  "MPI-ESM1-2-HR",
+  "NCC-NorESM1-M",
+  "UKESM1-0-LL",
+  "ACCESS-ESM1-5",
+  "CAM_4",
+  "CFSR",
+  "CNRM-CERFACS-CNRM-CM5",
+  "CNRM-ESM2-1",
+  "ECHAM5",
+  "ERA5",
+  "ICHEC-EC-EARTH",
+  "IPSL-IPSL-CM5A-MR",
+  "MERRA",
+  "MERRA2",
+  "MIROC-ES2L",
+  "MIROC-MIROC5",
+  "MIROC6",
+  "MPI-M-MPI-ESM-LR",
+  "NOAA-GFDL-GFDL-ESM2M",
+  "NorESM2-LM",
+  "JRA-55"
+ ],
+ "T12-03": [
+  "BCC-CSM2-MR",
+  "IPSL-CM6A-LR",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "EC-EARTH",
+  "GFDL-ESM2M",
+  "MIROC6",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL",
+  "AWI-CM-1-1-MR",
+  "CanESM5",
+  "CESM2",
+  "CESM2-WACCM",
+  "CNRM-CM6-1-HR",
+  "EC-Earth3-Veg",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "HadGEM3-GC31-LL",
+  "INM-CM4-8",
+  "INM-CM5-0",
+  "MIROC-ES2L",
+  "MOHC-HadGEM2-ES",
+  "MPI-ESM1-2-HR",
+  "MPI-ESM1-2-LR",
+  "MPI-M-MPI-ESM-LR",
+  "NCC-NorESM1-M",
+  "ERA5",
+  "MERRA2"
+ ],
+ "T12-04": [
+  "GFDL-ESM2M"
+ ],
+ "T12-05": [
+  "GFDL-ESM2M",
+  "EC-EARTH",
+  "CFSR",
+  "ERA5"
+ ],
+ "T13-01": [
+  "CCLM4-8-17-CLM3-5",
+  "REMO2015",
+  "The Worldwide C3S CORDEX Grand Ensemble: A Major Contribution to Assess Regional Climate Change in the IPCC AR6 Atlas",
+  "A Standardized Benchmarking Framework to Assess Downscaled Precipitation Simulations",
+  "Typical and extreme weather datasets for studying the resilience of buildings to climate change and heatwaves",
+  "The importance of horizontal model resolution on simulated precipitation in Europe \u2013 from global to regional models",
+  "Deep learning shows declining groundwater levels in Germany until 2100 due to climate change",
+  "Compound Heatwaves in North Africa: Mechanisms and Model Capabilities",
+  "Exacerbated summer European warming not captured by climate models neglecting long-term aerosol changes",
+  "A statistical\u2013dynamical downscaling methodology for the urban heat island applied to the EURO-CORDEX ensemble",
+  "Future evolution of surface solar radiation and photovoltaic potential in Europe: investigating the role of aerosols",
+  "Assessing natural variability in RCM signals: comparison of a multi model EURO-CORDEX ensemble with a 50-member single model large ensemble",
+  "Annex II: Models",
+  "Direct and indirect effects of heat stress on cattle in East Africa",
+  "Surface mass balance projections until 2100 for Folgefonna, a Norwegian ice cap",
+  "Partitioning uncertainty components of mean climate and climate change in a large ensemble of European regional climate model projections",
+  "Simulation of the Hydro-ecological Impacts of Climate Change on an Upland Peatland in the Massif Central"
+ ],
+ "T13-02": [
+  "REMO2015",
+  "10.1007/s00382-019-04755-8",
+  "10.1088/1748-9326/ab6666",
+  "10.5194/gmd-13-5485-2020",
+  "10.1007/s00382-020-05494-x",
+  "10.1007/s00382-020-05229-y",
+  "10.1007/s00382-020-05600-z",
+  "10.5194/wcd-2-181-2021",
+  "10.1175/bams-d-22-0111.1",
+  "10.1038/s41467-022-28770-2",
+  "10.1017/9781009157896.016",
+  "10.1175/jcli-d-23-0317.1",
+  "10.1038/s43247-024-01332-8",
+  "10.1038/s41597-024-03319-8",
+  "10.1007/s41748-026-01164-w",
+  "10.36253/ijam-3827",
+  "10.5194/egusphere-2026-1090",
+  "10.1007/s13157-026-02046-7"
+ ],
+ "T13-03": [
+  "REMO2015",
+  "CCLM4-8-17-CLM3-5",
+  "10.1007/s00382-019-04755-8",
+  "10.1088/1748-9326/ab6666",
+  "10.5194/gmd-13-5485-2020",
+  "10.1007/s00382-020-05494-x",
+  "10.1007/s00382-020-05229-y",
+  "10.1007/s00382-020-05600-z",
+  "10.5194/wcd-2-181-2021",
+  "10.1175/bams-d-22-0111.1",
+  "10.1038/s41467-022-28770-2",
+  "10.1017/9781009157896.016",
+  "10.1175/jcli-d-23-0317.1",
+  "10.1038/s43247-024-01332-8",
+  "10.1038/s41597-024-03319-8",
+  "10.1007/s41748-026-01164-w",
+  "10.36253/ijam-3827",
+  "10.5194/egusphere-2026-1090",
+  "10.1007/s13157-026-02046-7"
+ ],
+ "T13-04": [
+  "REMO2015",
+  "CCLM4-8-17-CLM3-5",
+  "doi:10.1175/bams-d-22-0111.1",
+  "doi:10.1175/jcli-d-23-0317.1",
+  "doi:10.1038/s41597-024-03319-8",
+  "doi:10.5194/wcd-2-181-2021",
+  "doi:10.1038/s41467-022-28770-2",
+  "doi:10.1007/s41748-026-01164-w",
+  "doi:10.1038/s43247-024-01332-8",
+  "doi:10.1007/s00382-020-05600-z",
+  "doi:10.1088/1748-9326/ab6666",
+  "doi:10.1007/s00382-019-04755-8",
+  "doi:10.1017/9781009157896.016",
+  "doi:10.36253/ijam-3827",
+  "doi:10.5194/egusphere-2026-1090",
+  "doi:10.1007/s00382-020-05229-y",
+  "doi:10.1007/s13157-026-02046-7",
+  "doi:10.5194/gmd-13-5485-2020",
+  "doi:10.1007/s00382-020-05494-x"
+ ],
+ "T13-05": [
+  "CCLM4-8-17-CLM3-5",
+  "CCLM4-8-17",
+  "doi:10.1088/1748-9326/11/5/054016",
+  "doi:10.1007/s00382-018-4565-9",
+  "doi:10.1007/s00704-018-2643-x",
+  "doi:10.1007/s00382-018-4239-7",
+  "doi:10.1007/s00382-019-04900-3"
+ ],
+ "T14-01": [
+  "1pctCO2",
+  "abrupt-4xCO2",
+  "amip",
+  "historical",
+  "piControl",
+  "ssp119",
+  "ssp126",
+  "ssp245",
+  "ssp370",
+  "ssp585"
+ ],
+ "T14-02": [
+  "1pctCO2",
+  "abrupt-4xCO2",
+  "amip",
+  "amip-hist",
+  "amip-hld",
+  "amip-TIP",
+  "amip-TIP-nosh",
+  "futSST-pdSIC",
+  "highresSST-future",
+  "highresSST-present",
+  "hist-resIPO",
+  "historical",
+  "lig127k",
+  "midHolocene",
+  "omip1",
+  "omip2",
+  "pdSST-futAntSIC",
+  "pdSST-futArcSIC",
+  "pdSST-pdSIC",
+  "pdSST-piAntSIC",
+  "pdSST-piArcSIC",
+  "piControl",
+  "piSST-pdSIC",
+  "piSST-piSIC",
+  "ssp126",
+  "ssp245",
+  "ssp370",
+  "ssp585"
+ ],
+ "T14-03": [
+  "historical",
+  "1pctCO2"
+ ],
+ "T14-04": [
+  "highresSST-present",
+  "highresSST-future"
+ ],
+ "T14-05": [
+  "control-1950",
+  "hist-1950",
+  "highres-future",
+  "highresSST-present",
+  "highresSST-future"
+ ],
+ "T15-01": [
+  "CloudSat",
+  "10.5194/tc-14-2715-2020",
+  "AIRS_CPR_MAT",
+  "AIRSM_CPR_MAT",
+  "AIRS_CPR_IND"
+ ],
+ "T15-02": [],
+ "T15-03": [
+  "CERES-EBAF-4-1",
+  "ERA-5",
+  "ERA-INT",
+  "GPCP-2-3",
+  "CRU",
+  "ERA-I",
+  "MERRA2",
+  "ISCCP HGG observational climatology"
+ ],
+ "T15-04": [
+  "CESM1-CAM5-SE-LR",
+  "Current status of ocean observation, ensemble reanalysis and CMIP6 models in describing Antarctic Bottom Water"
+ ],
+ "T15-05": [
+  "CloudSat",
+  "ERA5 reanalysis",
+  "MPI-ESM1-2-XR",
+  "10.5194/tc-14-2715-2020",
+  "10.1038/s41467-023-38980-x"
+ ],
+ "T15-06": [
+  "CERES-EBAF-4-1",
+  "GPCP-2-3",
+  "ERA-5 / ERA5",
+  "ERA-INT",
+  "CRU"
+ ],
+ "T15-07": [
+  "ERA5",
+  "ERA-INT",
+  "HadCRUT4.6",
+  "HadISST",
+  "NOAA ERSSTv5",
+  "CRU and Thorne2016",
+  "Loeb et al. (2018)",
+  "Wild et al. (2015, 2019)",
+  "Kato et al. (2018)",
+  "LEcuyer et al. (2015)",
+  "Landsch\u00fctzer et al. [143]",
+  "Buitenhuis et al. [177]",
+  "CMIP6 historical (1850-2014) mean",
+  "multi-model mean"
+ ],
+ "T15-08": [
+  "CloudSat",
+  "NCEP/EMC merged ground-based and radar-derived hourly precipitation dataset"
+ ],
+ "T15-09": [],
+ "T15-10": [
+  "CESM1-WACCM-SC"
+ ],
+ "T16-01": [],
+ "T16-02": [],
+ "T16-03": [
+  "10.1029/2019MS002012"
+ ],
+ "T16-04": [
+  "10.1038/s41467-021-22259-0"
+ ],
+ "T16-05": [],
+ "T17-01": [],
+ "T17-02": [
+  "NASA-GSFC"
+ ],
+ "T17-03": [],
+ "T17-04": [],
+ "T17-05": [
+  "NASA-GMAO"
+ ]
+}

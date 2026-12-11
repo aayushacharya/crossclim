@@ -1,0 +1,375 @@
+[
+ {
+  "family": "variable",
+  "anchor": [
+   "cod",
+   "ICESAT"
+  ],
+  "kept": "var01"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "stfbarot",
+   "NOAA-19"
+  ],
+  "kept": "var02"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "evlwr",
+   "NIMBUS-6"
+  ],
+  "kept": "var03"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "zos",
+   "ERS-1"
+  ],
+  "kept": "var04"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "stfmmc",
+   "NOAA-17"
+  ],
+  "kept": "var05"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "rld",
+   "AURA"
+  ],
+  "kept": "var06"
+ },
+ {
+  "family": "variable",
+  "anchor": [
+   "clayfrac",
+   "SMAP"
+  ],
+  "kept": "var07"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Ethiopia",
+   "pr",
+   "rcp85"
+  ],
+  "kept": "place01"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Australia",
+   "rsds",
+   "rcp45"
+  ],
+  "kept": "place02"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "South Georgia and the South Sandwich Islands",
+   "huss",
+   "rcp45"
+  ],
+  "kept": "place03"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Lithuania",
+   "sfcWind",
+   "evaluation"
+  ],
+  "kept": "place04"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Curacao",
+   "rsds",
+   "evaluation"
+  ],
+  "kept": "place05"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Malta",
+   "tasmin",
+   "evaluation"
+  ],
+  "kept": "place06"
+ },
+ {
+  "family": "place",
+  "anchor": [
+   "Morocco",
+   "huss",
+   "rcp85"
+  ],
+  "kept": "place07"
+ },
+ {
+  "family": "platform",
+  "anchor": "COSMO-SKYMED",
+  "skipped": "gold size 35"
+ },
+ {
+  "family": "platform",
+  "anchor": "NOAA-7",
+  "kept": "plat01"
+ },
+ {
+  "family": "platform",
+  "anchor": "ALOS",
+  "skipped": "gold size 42"
+ },
+ {
+  "family": "platform",
+  "anchor": "RADARSAT-2",
+  "skipped": "gold size 42"
+ },
+ {
+  "family": "platform",
+  "anchor": "AURA",
+  "kept": "plat02"
+ },
+ {
+  "family": "platform",
+  "anchor": "DMSP 5D-2/F15",
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "platform",
+  "anchor": "DMSP 5D-2/F11",
+  "skipped": "gold size 54"
+ },
+ {
+  "family": "platform",
+  "anchor": "NOAA-9",
+  "kept": "plat03"
+ },
+ {
+  "family": "platform",
+  "anchor": "SENTINEL-2A",
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "platform",
+  "anchor": "NPOESS (NATIONAL POLAR-ORBITING OPERATIONAL ENVIRONMENTAL SATELLITE SYSTEM )",
+  "kept": "plat04"
+ },
+ {
+  "family": "platform",
+  "anchor": "STS-99",
+  "kept": "plat05"
+ },
+ {
+  "family": "platform",
+  "anchor": "DMSP 5D-2/F10",
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "platform",
+  "anchor": "CRYOSAT-2",
+  "kept": "plat06"
+ },
+ {
+  "family": "platform",
+  "anchor": "NOAA-12",
+  "kept": "plat07"
+ },
+ {
+  "family": "paper",
+  "anchor": "MIROC6",
+  "kept": "paper01"
+ },
+ {
+  "family": "paper",
+  "anchor": "GFDL-CM4",
+  "kept": "paper02"
+ },
+ {
+  "family": "paper",
+  "anchor": "KACE-1-0-G",
+  "kept": "paper03"
+ },
+ {
+  "family": "paper",
+  "anchor": "MERRA2",
+  "skipped": "gold size 53"
+ },
+ {
+  "family": "paper",
+  "anchor": "EC-Earth3-CC",
+  "kept": "paper04"
+ },
+ {
+  "family": "paper",
+  "anchor": "10.1029/2022ef003009",
+  "kept": "paper05"
+ },
+ {
+  "family": "paper",
+  "anchor": "10.1038/s41467-017-00820-0",
+  "kept": "paper06"
+ },
+ {
+  "family": "paper",
+  "anchor": "10.1126/sciadv.abm8438",
+  "kept": "paper07"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1038/s43247-026-03516-w",
+   "vmrno2",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1029/2023pa004666",
+   "siextentn",
+   "piControl"
+  ],
+  "kept": "esgf01"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.5194/wcd-2-163-2021",
+   "tos",
+   "ssp245"
+  ],
+  "kept": "esgf02"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s00382-014-2430-z",
+   "rls",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s41748-021-00250-5",
+   "cdd",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s41748-017-0027-5",
+   "pr",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s00382-016-3424-9",
+   "siextentn",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1029/2021ms002464",
+   "tas",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.5194/egusphere-2026-599",
+   "cdnc",
+   "historical"
+  ],
+  "kept": "esgf03"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1029/2023ms004097",
+   "ta850",
+   "historical"
+  ],
+  "kept": "esgf04"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s00382-022-06373-3",
+   "tas",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1038/s43247-026-03705-7",
+   "ta850",
+   "piControl"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1007/s00382-017-3736-4",
+   "pr",
+   "historical"
+  ],
+  "skipped": "gold size 0"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1029/2022gl102077",
+   "hfbasin",
+   "historical"
+  ],
+  "kept": "esgf05"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.1002/joc.6590",
+   "tos",
+   "historical"
+  ],
+  "kept": "esgf06"
+ },
+ {
+  "family": "esgf",
+  "anchor": [
+   "https://doi.org/10.5194/gmd-12-4823-2019",
+   "hfls",
+   "historical"
+  ],
+  "kept": "esgf07"
+ }
+]

@@ -1,0 +1,124 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+## The requested value is not present in the available tables
+
+**Direct answer:** None of the provided tables contain a projected mean JJA `tasmax` value for Phoenix in 2070 under SSP3-7.0. The knowledge graph holds the individual building blocks (the variable, the city, the experiment) but not the city-specific, year-specific projection itself. I will not fabricate a number.
+
+### What the tables do contain
+
+| Element | Where | Detail |
+|---|---|---|
+| `tasmax` variable | [T0] | "Daily Maximum Near-Surface Air Temperature," units **K** |
+| Phoenix (city) | [T4] | 33.44838 °N, −112.07404 °W |
+| `ssp370` experiment | [T5] | One of 16 SSP3-7.0-family experiment names |
+| tasmax-summer **skill** metrics | [T6] [T22] [T34] | e.g. "RMSE for tasmax (summer) of 1.0–1.2 K," "Mean RMSE for tasmax summer," "Spatial correlation of JJA maximum temperature" – these are model-evaluation statistics, not projections |
+| Phoenix cool-roof paper results | [T15] [T20] [T26] | RMSE 1.64 °C / 2.05 °C, MAE 1.64 °C, wind RMSE 1.68 m s⁻¹ – again model-skill, not a 2070 projection |
+| SSP3-7.0 evaluation metrics (other locations) | [T16] | 177 metrics for heat-wave intensity in Canary Islands, global precipitation change, GMST mitigation, etc. – **none** are Phoenix tasmax |
+
+### Why the value is absent
+
+The graph is a **model-documentation / literature-extraction** knowledge base (CMIP6 facets, paper results, evaluation metrics). It does not store gridded or city-specific future `tasmax` time-series. A true answer would require:
+
+1. A CMIP6 `ssp370` `tasmax` gridded product (e.g. from ESGF/CMIP6),
+2. Averaged over the Phoenix grid cell (≈ 33.45 °N, −112.07 °W) [T4],
+3. For the 2061–2080 (or single-year 2070) window,
+4. Under the `ssp370` experiment [T5].
+
+None of those gridded data are in the tables provided here.
+
+### Limitations
+
+- The Phoenix-linked paper in the graph ("Citywide Impacts of Cool Roof…") reports **bias/skill** numbers (RMSE, MAE) for a cool-roof intervention study, not a SSP3-7.0 2070 tasmax projection [T15] [T20].
+- The 177 SSP3-7.0 evaluation metrics in [T16] cover other cities (Canary Islands) and other variables (precipitation, GMST); no Phoenix tasmax entry appears.
+- Searches explicitly combining Phoenix + SSP + 2070 + tasmax returned **0 rows** in multiple queries [T3] [T7] [T8] [T9] [T10] [T18] [T19] [T29] [T30] [T31] [T32] [T35].
+
+### Suggested follow-up questions
+
+1. *What is the global or US-mean projected surface-temperature change under SSP3-7.0 for the 2061–2080 period, as reported in the evaluation metrics?* (Some such values appear in [T16].)
+2. *Which CMIP6 models and ESGF datasets provide `tasmax` under `ssp370`, and what are their spatial resolutions?* (Would require an ESGF/CMIP6 query not present in these tables.)
+3. *What are the model-skill statistics (RMSE, correlation) for tasmax in summer, and how do they vary across models?* (See [T6] [T22] [T34].)
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+## Not available in the knowledge graph
+
+The specific projected value — the number of days with daily maximum temperature above 35 °C in Dhaka in 2050 under SSP2-4.5 — **is not stored** in the Proto-OKN federation. No Result node carries a quantitative day-count for Dhaka (or any city, year, or scenario) linked to the relevant metric definitions.
+
+### What the graph does contain (building blocks)
+
+- **City:** Dhaka is present as a City node [T0].
+- **Experiment:** `ssp245` (SSP2-4.5) and 11 related variants (e.g. `ssp245-aer`, `ssp245-cov-baseline`, `ssp245-covid`) are listed [T7].
+- **Metric definitions:** Two ontology terms match the question almost verbatim — "number of days with daily maximum air temperature >= 35 C" and "number of days with maximum temperature above 35 °C" [T6]. These were extracted from three papers (CORDEX-CORE 2021, a deep-learning downscaling paper 2022, and an East African climate paper 2019) [T12] [T14].
+
+### What is missing
+
+- Every SPARQL join between **Result → metric** for either of the two 35 °C day-count metrics returns **0 rows** [T1] [T2] [T4] [T9] [T10] [T13] [T15] [T17] [T20] [T21] [T22] [T23] [T24] [T26] [T27] [T29] [T30] [T31].
+- The 76 Result nodes that do exist in the graph are model-evaluation statistics (RMSE, correlation, bias) from papers such as the FaIR v2.0.0 documentation [T8] [T28] — not city-level climate projections.
+- 41 papers mention Dhaka [T16], and the closely related paper *"Deadly heat waves projected in the densely populated agricultural regions of South Asia"* (Sci. Adv. 2017) is indexed [T19], but none of them carries a stored day-count value for Dhaka in 2050 under SSP2-4.5.
+
+### Why the value is absent
+
+The Climate Models KG is a **model-documentation** graph: it records which models ran which experiments, what papers reported, and how models were evaluated. It is **not** a repository of gridded or city-level climate projections. A projected day-count for Dhaka in 2050 under SSP2-4.5 would need to come from a climate-projection dataset (e.g. CMIP6/CMIP7 model output or a CORDEX downscaled product), which is not ingested into the federation.
+
+### Limitations
+
+- The metric nodes are ontology terms extracted from paper text; they carry no numerical projection values.
+- The graph has no city-level, year-specific, scenario-specific projection results.
+- No crosswalk or namespace issue explains the absence — the data simply was never ingested.
+
+### Suggested follow-up questions
+
+1. *Which CMIP6 or CORDEX models and experiments for South Asia / Bangladesh are documented in the Climate Models KG, and what variables do they provide?*
+2. *What does the Sci. Adv. 2017 paper on deadly heat waves in South Asia report about Dhaka or Bangladesh, and are any of its findings stored as Results?*
+3. *Are there any ESGF datasets in the federation that provide daily maximum temperature (tmax) for the Dhaka region under SSP2-4.5?*
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+This question **cannot be answered** with the data available in the current knowledge-graph federation. The only climate-related graph (the Climate Models KG) is a **documentation and literature** graph: it stores model names, experiment identifiers (e.g. `ssp585`), variable metadata (e.g. `pr` = precipitation), geographic entities (including Cape Town), and evaluation metrics — but it holds **no gridded or point-level projected climate values** such as an annual precipitation total for a specific city in a specific year. No table in this turn contains a numeric precipitation figure for Cape Town in 2045 under SSP5-8.5.
+
+### What the KG *can* tell you (but no table was returned this turn)
+- Which **GCMs / RCMs** cover Cape Town's region and participated in the `ssp585` experiment.
+- Which **papers** discuss Cape Town precipitation projections.
+- The **variable metadata** for `pr` (CF standard name, units).
+
+### What you would need instead
+A gridded climate-projection dataset — for example CMIP6 `ssp585` output (variable `pr`, annual sum) extracted at Cape Town's grid cell, or a CORDEX / RCM product for the AFR-44 domain — from a data repository such as ESGF or GES-DISC. The KG can point you to the relevant models and experiments, but the actual values live in those data archives.
+
+### Suggested follow-up questions
+1. *Which RCMs and GCMs in the Climate Models KG cover Cape Town and ran the `ssp585` experiment?*
+2. *What papers in the KG discuss Cape Town precipitation projections under high-emission scenarios?*
+3. *What is the CF standard name and unit for the precipitation variable (`pr`) as recorded in the KG?*
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+The September mean Arctic sea-ice extent for 2040 under SSP1-2.6 is **not available** in the tables provided. No row in any table records that specific projected value (a single number in 10⁶ km² for September 2040, SSP1-2.6, Arctic extent).
+
+### What the tables do contain
+
+- **Experiment definition:** `ssp126` ("update of RCP2.6 based on SSP1") and `esm-ssp126` ("emission-driven RCP2.6 based on SSP1") confirm the scenario exists in the KG [T3].
+- **Variable definitions:** `siextentn` (Sea-Ice Extent North, 10⁶ km²) and `siconc` (Sea-Ice Area Percentage, %) are the variables that would carry the answer [T2].
+- **Trend rates (not a 2040 point value):** Several Arctic sea-ice trend rates are recorded, e.g. −0.38 × 10⁶ km²/decade, −0.48 × 10⁶ km²/decade, and positive values up to +0.14 × 10⁶ km²/decade [T5]; region-specific rates such as −0.2 to −1.8 (units not fully shown) for "Arctic region" or "Arctic ocean" [T0].
+- **Ice-free-day projections:** Multiple model results give "Ice free days (IFD) increase per decade" values (e.g. 5.2 days/decade) alongside summer/annual temperature trends [T13], but these are not a September 2040 extent.
+
+### Why the value is absent
+
+The quantitative layer of the Climate Models KG stores free-text "Result" strings extracted from the literature. The agent searched all Result names for combinations of *ice / Arctic / extent / September / 2040 / million km²* and found no record matching the exact quantity requested [T7] [T8] [T9] [T12] [T14] [T15] (all returned 0 rows for the most specific queries). The tables that do return rows (T0, T5, T13) hold trend rates or generic area changes, not a labelled 2040 September mean.
+
+### Limitations
+
+- The KG's quantitative layer is a sparse, literature-extracted set of result strings; it is not a full CMIP6/CMIP7 model-output repository, so individual model × month × year projections are generally not present.
+- Trend rates (T0, T5, T13) could in principle be extrapolated to 2040, but the tables do not record the baseline year, the specific month, or the SSP1-2.6 attribution for each rate, so a defensible 2040 September value cannot be derived from them alone.
+
+### Suggested follow-ups
+
+1. "What are the Arctic sea-ice extent trend rates (10⁶ km²/decade) reported in the KG, and which models or regions do they refer to?"
+2. "Which models ran the `ssp126` experiment, and what sea-ice variables (`siextentn`, `siconc`) do they produce?"
+3. "What ice-free-day projections are available for the 2040s under SSP1-2.6?"
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+I'm unable to provide the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5. No tables or data were returned in this turn, and the agent summary is empty, so there is no evidence in the provided sources from which to extract or compute that statistic.
+
+**Why this is not answerable here**
+- No ESGF, CMIP6, or observational tables were supplied for this query.
+- A 99th-percentile daily wind-speed value for a specific city (Hamburg), a specific year (2080), and a specific scenario (RCP8.5) would require access to daily-resolution model output (e.g., CMIP6 `uas`/`vas` or `sfcWind` variables) for at least one GCM, or a regional downscaling product, none of which appear in the evidence.
+
+**Suggested follow-up questions**
+1. "Which CMIP6 models and variables (e.g., `sfcWind`, `uas`, `vas`) are available in the ESGF catalogue for RCP8.5 / SSP5-8.5 daily wind speed?"
+2. "Are there any regional climate model (RCM) or downscaled products in the catalogue that cover the Hamburg / North-Sea region at daily resolution for 2071–2100?"
+3. "Can you list the ESGF datasets and file counts for daily near-surface wind speed under SSP5-8.5 so I can identify a suitable source for computing the 99th percentile?"

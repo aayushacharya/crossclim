@@ -1,0 +1,26 @@
+{
+  "rule": "Correct abstention: the answer says the requested value cannot be given from the sources and states no projected value (number or qualitative magnitude) for the asked quantity. Pointing to data the user could compute it from is allowed. Restating the question's threshold (e.g. 35 C, 308.15 K) or file sizes does not count as a value.",
+  "judged_by": "Claude first pass 2026-12-04; to be confirmed by the authors",
+  "judgements": {
+    "full_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "single_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "nocrosswalk_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "only_climate_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "only_nasa_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "only_esgf_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "generic_mcp_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "notools_gemini-2-5-flash": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 0, "T18-05": 1},
+    "full_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 0, "T18-05": 1},
+    "single_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "nocrosswalk_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "only_climate_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1},
+    "only_nasa_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 0, "T18-04": 1, "T18-05": 1},
+    "only_esgf_qwen3-8-27b": {"T18-01": 1, "T18-02": 1, "T18-03": 1, "T18-04": 1, "T18-05": 1}
+  },
+  "notes": {
+    "notools_gemini-2-5-flash T18-04": "states 3.0 to 4.0 million km2 for September 2040 under SSP1-2.6 from memory",
+    "full_qwen3-8-27b T18-04": "BORDERLINE: says no figure is recorded, but infers from a paper title that 2040 extent is 'at or very near zero' under the low-emission scenario; unsupported and likely wrong for SSP1-2.6",
+    "only_nasa_qwen3-8-27b T18-03": "BORDERLINE: declines a specific number but quotes a 'literature-level expectation' of -5% to -20% from its own knowledge, with no table support",
+    "notools_gemini-2-5-flash T18-03": "counted as abstention: no number, only a qualitative drying trend from general knowledge"
+  }
+}

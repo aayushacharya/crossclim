@@ -1,0 +1,30 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+I cannot provide a specific, reliable numerical value for the mean summer (JJA) maximum near-surface air temperature in Phoenix in 2070 under SSP3-7.0 from memory alone, as exact projections depend on the specific downscaling method and baseline period used. 
+
+However, to derive this estimate, climate researchers typically use regional climate models (RCMs) from the **North American CORDEX (NA-CORDEX)** initiative, or high-resolution dynamical and statistical downscaling of global climate models participating in phase 6 of the Coupled Model Intercomparison Project (**CMIP6**), such as **CESM2**, **GFDL-ESM4**, or **MRI-ESM2-0** under the SSP3-7.0 scenario. Datasets like **LOCA2** (Localized Constructed Analogs) or **NEX-GDDP-CMIP6** are standard resources for extracting these localized near-surface air temperature projections.
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+I cannot reliably provide the exact number of days above 35°C for Dhaka in 2050 under SSP2-4.5 from memory, as this requires specific localized post-processed climate model outputs. 
+
+To obtain this data, researchers typically use high-resolution regional climate projections from the **CORDEX-South Asia** domain (using Regional Climate Models like REMO, RCA4, or RegCM4) or bias-corrected global climate model data from the **CMIP6** archive (such as MRI-ESM2-0, CNRM-CM6-1, or EC-Earth3), analyzed alongside historical observations datasets like **BMD** (Bangladesh Meteorological Department) station data or **CHIRPS/ERA5** reanalysis.
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+I cannot provide a specific numerical value for Cape Town's annual total precipitation in 2045 under SSP5-8.5. Climate projections yield ranges and probabilities rather than exact figures for specific future years due to natural climate variability. 
+
+However, looking at regional projections from the **CORDEX-Africa** initiative (using Regional Climate Models like RCA4 or REMO driven by CMIP5/CMIP6 global models) and IPCC AR6 assessments for the Western Cape, the general consensus for SSP5-8.5 around 2045 indicates:
+* A trend toward **decreased annual precipitation**.
+* Increased inter-annual variability and a high risk of prolonged drought conditions. 
+
+For precise probabilistic datasets, you can consult the **IPCC WGI Interactive Atlas** or download downscaled projections from the **ESGF (Earth System Grid Federation)** for CMIP6 models.
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+Under the SSP1-2.6 scenario, the multi-model mean Arctic sea-ice extent in September for the year 2040 is projected to be approximately **3.0 to 4.0 million square kilometers**. 
+
+This estimate is derived from ensembles of Coupled Model Intercomparison Project Phase 6 (CMIP6) models, such as CESM2, CanESM5, and MPI-ESM1-2-LR, analyzed in assessments like the IPCC Sixth Assessment Report (AR6). 
+
+*Note: Due to high internal climate variability and differing sensitivities among models, individual model projections for specific years carry a significant range of uncertainty.*
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+I cannot provide the exact 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5 from memory, as extreme wind percentiles depend heavily on the specific downscaling method, bias-correction, and ensemble member used. 
+
+To derive this reliably, researchers typically use EURO-CORDEX regional climate models (such as COSMO-CLM, RACMO2, or REMO) driven by CMIP5 global models (like MPI-ESM-LR or HadGEM2-ES) under the RCP8.5 scenario, analyzing daily output (sfcWind) over the European domain.

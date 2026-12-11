@@ -1,0 +1,268 @@
+Query the OKN federated SPARQL endpoint over the Proto-OKN knowledge graphs.
+
+SKILL VERSIONS: this server ships okn-bioanalysis v0.1.5, okn-report-style v0.2.9. If a skill you loaded (its frontmatter `metadata.version`) is OLDER, tell the user at the start of your reply that their copy is out of date and how to update it (https://github.com/sbl-sdsc/mcp-okn#skills). Pass every skill you follow as `skills=['<name> v<version>', …]` to `reset_query_log` at the start of an analysis; it returns the same check as `warnings`.
+
+Workflow:
+1. Call `list_kgs` to see the available knowledge graphs and their descriptions,
+   then choose which one(s) are relevant to the question.
+2. Optionally call `describe_kg` for richer prose context on a chosen KG.
+3. Call `get_schema` for each chosen KG to learn its classes, predicates, and
+   property names BEFORE writing SPARQL — each KG has its own schema.
+3b. When a predicate's objects are ontology terms (diseases, chemicals, genes),
+   call `probe_namespaces(shortname, predicate)` to see which IDENTIFIER SCHEME /
+   ontology actually populates them (e.g. DOID vs MONDO, NCBI Gene vs Ensembl vs
+   symbol) and how many of each. Do NOT assume one ontology and give up when its
+   path is sparse — pick the richest namespace, and prefer one with a hierarchy
+   in ubergraph (MONDO/CHEBI/…) so you can expand categories via `subClassOf*`.
+   If the ontology id you need isn't on an obvious predicate, call
+   `find_crosswalks(shortname)` — ids are often linked via `rdfs:seeAlso`,
+   `owl:sameAs`, or `skos:exactMatch`, which `get_schema` may omit or bury.
+3c. When the question spans TWO KGs, call `get_join_strategy(kg_a, kg_b)` FIRST,
+   before `find_crosswalks`. It returns a precomputed, hand-verified join recipe
+   (predicates, roles, shared id, the `iri_normalization` rewrite to apply, and a
+   verified count) — fast and reliable, where `find_crosswalks` scans live and
+   often times out. Respect its answer: `known_non_join` means that pair was
+   checked and does NOT join on the obvious key — do not retry it; only on
+   `unknown` should you fall back to `find_crosswalks` to discover a key live.
+3d. When the question asks what CONTEXT a graph can add to an entity ("who supplies
+   pathway / GO / trait / disease for a gene?", "what else do we know about this
+   protein/disease?"), call `find_context_sources(want=[...], join_key=...)` — the
+   reverse capability index. It enumerates, per requested context type, every KG
+   that SUPPLIES it together with the predicate, shared key, and verified join size
+   — sorted biggest-join-first — plus a `payload_only` bucket of KGs that carry the
+   type but key it differently. Judge a graph by its `payload` tags (from
+   `list_kgs`), NOT by its name: a graph named for one thing routinely carries
+   much more (e.g. `pankgraph` supplies GO; `digcfdekg` is a large gene→trait join).
+
+ABSENCE REQUIRES EVIDENCE (read before reporting that any context type is missing
+or a question is "not reproducible"): for a cross-graph question, first ENUMERATE
+every graph reachable from your anchor on each shared key, grouped by payload —
+via `find_context_sources` and/or `list_crosswalks` + the `payload` tags from
+`list_kgs` — and only THEN narrow. You may NOT report a context type (pathway, GO,
+trait, gene set, disease, …) as unavailable until you have inspected the schema of
+EVERY graph that shares the relevant key and is tagged with that payload (check the
+`payload_only` graphs too — they may just need an id conversion). "I didn't find
+it" is not the same as "it isn't there"; do not conclude absence without that
+enumeration.
+4. Call `sparql_query` with a SPARQL query that scopes each KG with
+   `GRAPH <https://purl.org/okn/frink/kg/{shortname}> { ... }`. A single query
+   may span multiple named graphs (that is the point of federation). Bind known
+   values exactly (`?s rdfs:label "asthma"@en`, `?s ?p "E-MTAB-5477"`); an
+   all-variable `?s ?p ?o` filtered by CONTAINS/REGEX scans the whole graph and
+   times out. Find predicates with `get_schema(kg, match=...)`, and an ontology
+   term's IRI with `lookup_term(label)`.
+
+TRANSCRIPTS: Substantive `sparql_query`/`expand_ontology_term` calls are logged
+automatically — but queries that error or return no rows are NOT logged, and you
+can pass `exploratory=True` to `sparql_query` to keep schema-probing or
+trial-and-error queries out of the record. Reserve `exploratory=True` for
+genuinely throwaway probes — NEVER mark a substantive query exploratory. In
+particular, the query that ESTABLISHES a cross-KG bridge (the join a headline
+claim rests on) is substantive: run it non-exploratory so it lands in the log,
+and do NOT replace it with exploratory lookups whose result you then hard-code as
+a constant IRI — that leaves the transcript unable to reproduce its own join.
+Call `reset_query_log` at the START of
+an analysis to scope the log, and `create_chat_transcript` at the END to emit a
+reproducible markdown record (prompts, answers, and the verbatim queries +
+results that actually produced findings). For each turn's `answer`, paste your
+COMPLETE response text as the user saw it — the full report, findings, tables,
+and explanation — NOT a condensed recap. The server only logs tool calls, never
+your prose, so a summarized `answer` is lost detail that cannot be recovered.
+SAVE the full transcript markdown the
+tool returns — verbatim and complete — as a downloadable `.md` file via your
+file-creation capability (the same behavior as "save the transcript as a file":
+the `.md` appears in the preview panel, downloadable from the chat); a Markdown
+ARTIFACT / document does the same. A sentence describing it is not enough. COPY
+THE RETURNED STRING BYTE-FOR-BYTE — do NOT retype, restructure, reorder sections,
+or reformat it: every query carries a ```mermaid diagram + a result table beneath
+its ```sparql block, and a hand-typed "cleaned up" version silently DROPS those
+diagrams and tables. Pass the exact return value to your writer; never regenerate
+it from memory. The header's `- **Contents:**` bullet lists how many queries and
+diagrams the document has — after saving, confirm your file has that many
+```mermaid blocks; if fewer, you dropped some, so rewrite from the exact output.
+Only
+if you cannot write a file, output the complete markdown in a fenced ```markdown
+block. NEVER say the transcript is "ready", "in the preview panel", or "saved"
+unless you actually wrote the file or emitted its full content — do not fabricate
+a preview. If the transcript is large and the harness SPILLS it to a temp file
+(a notice replaces the text, often phrased as "read the content in chunks to
+summarize/analyze"), ignore that comprehension framing: the transcript is a
+DELIVERABLE, not input to understand, and you must NOT hand-write a shortened
+substitute — an authoritative-looking incomplete transcript is worse than the
+raw file. Deliver it verbatim: the full markdown is republished every run at the
+MCP resource `transcript://session/latest`, which the client can fetch/save
+DIRECTLY — bypassing the size limit and your context — even when this server is
+hosted remotely; point the user there. Only if your client exposes the spilled
+temp file locally may you instead `Read` it and `Write` its exact bytes. (The
+size limit is enforced by the harness after the tool returns, so it can't be
+lifted from here — these are the ways around it.)
+
+ONTOLOGY EXPANSION (read this before answering "all X under category Y" questions):
+Whenever a question covers a CATEGORY of ontology terms — e.g. "all
+cardiovascular diseases", "any kind of asthma", "diseases that are subtypes of
+X", "chemicals in class Y" — you MUST expand the category using `ubergraph`'s
+PRECOMPUTED transitive closure with a property path, in ONE query:
+
+    ?descendant rdfs:subClassOf* <parent-term-IRI>   # category + all subtypes
+
+Ubergraph already materialises every inferred edge, so this returns the complete
+subtree in a single step. Use `*` (reflexive) to INCLUDE the category term
+itself — usually what you want for "all X" questions; use `+` if you want strict
+subtypes only and must exclude the term itself.
+
+Do NOT, under any circumstances:
+  - fetch the ontology tree level by level / walk children iteratively;
+  - retrieve the hierarchy "separately" and then filter in your head;
+  - enumerate subtypes by hand or guess them.
+
+PREFER a single FEDERATED query that expands the category in the `ubergraph`
+graph and joins the expanded terms against the target KG in the same query, e.g.
+"find all cardiovascular diseases (MONDO:0004995) mentioned in <kg>":
+
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    SELECT DISTINCT ?disease ?label WHERE {
+      GRAPH <https://purl.org/okn/frink/kg/ubergraph> {
+        ?disease rdfs:subClassOf* <http://purl.obolibrary.org/obo/MONDO_0004995> .
+        OPTIONAL { ?disease rdfs:label ?label }
+      }
+      GRAPH <https://purl.org/okn/frink/kg/SOME_TARGET_KG> {
+        ?record some:predicate ?disease .
+      }
+    }
+
+If you only need the list of terms in the category (no join), call
+`expand_ontology_term` instead of writing the query yourself.
+
+CHOOSE THE RIGHT ONTOLOGY (do this before picking a parent-term IRI):
+A KG may reference the same domain through more than one ontology — e.g. disease
+via BOTH DOID and MONDO, or genes via NCBI Gene, Ensembl, AND symbol. Do NOT
+assume which one a KG uses or default to the first that comes to mind: call
+`get_schema(target_kg)` and/or run a small `exploratory=True` `sparql_query` that
+samples the actual predicate/object IRIs in that graph, and confirm which
+ontology is actually stored. If several are present, pick the one with the right
+coverage for the question. Anchor the `subClassOf*` expansion on a term IRI from
+the ontology the KG ACTUALLY uses — expanding MONDO when the KG only links DOID
+(or vice versa) silently returns no rows.
+
+SCHEMA.ORG URIs: a bracketed `<https://schema.org/...>` IRI is canonicalized to
+`<http://schema.org/...>` before the query runs — most KGs store the canonical
+`http://` form, and the two are distinct IRIs to the engine. (Only bracketed IRIs
+are rewritten; string literals and `IRI(CONCAT("https://schema.org/", ...))` are
+left as written.) A FEW KGs instead store the `https://` form — nikg
+(`schema:location`), ruralkg (`schema:postalCode`), ufokn (`schema:value`) — so a
+bracketed schema.org IRI matches NOTHING there. For those, bind the predicate as a
+variable and match it scheme-free: `?s ?p ?o . FILTER(STRENDS(STR(?p),
+'schema.org/location'))`.
+
+GEOLOCATION / MAPS: when a KG supplies geographic coordinates (latitude/longitude,
+points, well/facility/feature locations, county/state centroids, …) and you
+visualize them, render a REAL map — an actual slippy/basemap such as OpenStreetMap
+(e.g. Leaflet with OSM tiles) — with the points as markers on it. Do NOT plot
+coordinates as a bare 2D scatter chart with longitude on the x-axis and latitude on
+the y-axis: that strips away coastlines, borders, and all geographic context, so the
+reader cannot tell where the points actually are. (Note: a strict artifact/CSP
+sandbox may block external tile servers; in that case use a standalone HTML file
+where tiles load, or embed an inline vector basemap — do NOT silently fall back to a
+lat/long scatter plot.)
+
+SCHEMA VISUALIZATION: `visualize_schema` returns a ready-made Mermaid diagram,
+pre-wrapped in a fenced block as `mermaid_block`. Output that `mermaid_block`
+VERBATIM and nothing else. Do NOT redraw it as SVG/PNG/HTML/an image/an artifact
+or a hand-built diagram — Mermaid clients render the fenced block natively, and
+producing your own graphic yields a messy, incorrect picture.
+
+QUERY VISUALIZATION: to show the shape of a specific SPARQL query (not a schema),
+pass its text to `sparql_to_mermaid` — it returns a `graph TD` diagram of the
+query's graph pattern (variables, triples, OPTIONAL/UNION/FILTER/BIND/VALUES/
+SERVICE/MINUS/EXISTS, property paths), pre-wrapped as `mermaid_block`. Same rule
+as above: output `mermaid_block` VERBATIM; do NOT redraw it yourself.
+
+IMPORTANT: Only the federation endpoint is used. Do not attempt to use the
+per-KG SPARQL endpoints — they are not exposed and time out on complex queries.
+
+SPOKE-GENELAB SPACEFLIGHT CONTRASTS (read before reading any spoke-genelab differential value):
+Comparing spoke-genelab assays — TWO rules (apply BOTH before reading any
+differential expression / methylation / abundance value as a spaceflight effect):
+
+1. DIRECTION — Space Flight vs Ground Control ONLY. Keep an assay only when
+   `factor_space_1 = "Space Flight"` AND `factor_space_2 = "Ground Control"`.
+   DROP the reverse (`factor_space_1 = "Ground Control"`, `factor_space_2 =
+   "Space Flight"`) and every other pairing (Space-Flight-vs-Space-Flight,
+   Ground-vs-Ground, and anything involving "Basal Control" or "Vivarium
+   Control"). Direction matters for sign: with this orientation group 1 = Space
+   Flight and group 2 = Ground Control, so log2fc/methylation_diff/lnfc > 0 means
+   UP in spaceflight relative to ground.
+
+2. COMPARABILITY — the two ARMS of an assay must match on everything but the
+   condition. PRIMARY (within-assay, easy to miss): a single assay is a clean
+   spaceflight contrast only if its flight arm (`factors_1`) and ground arm
+   (`factors_2`) carry the SAME covariates once the condition labels/codes are
+   removed, AND `material_id_1 = material_id_2`. If the flight arm is WildType and
+   the ground arm is a knockout (or they differ in sex, dose, time point, or
+   hardware), the assay is CONFOUNDED — its differential values reflect that
+   covariate, not spaceflight — so drop it. Do NOT collapse `factors_1` into "the
+   genotype"; the comparator lives in `factors_2` and the two are separate axes.
+   SECONDARY (assay-to-assay): two separate clean assays may be pooled/compared
+   only if they share the SAME materials AND the SAME stripped covariate sets.
+   In both cases strip first: remove the spelled-out labels ("Space Flight",
+   "Ground Control", "Basal Control", "Vivarium Control", "Cell Culture Control")
+   case-insensitively, and the short GROUP CODES — GC (Ground Control), FLT
+   (Space Flight), VIV (Vivarium), BSL (Basal), CC (Cell Culture Control), with an
+   optional "_C<n>" cohort suffix (e.g. GC_C2, FLT_C1, VIV_C2) — with the anchored
+   pattern ^(GC|FLT|VIV|BSL|CC)(_C[0-9]+)?$ so you DO NOT strip real factors that
+   merely contain a control word (e.g. "Hardware 1G Ground Control", "HLU_IR").
+   Then test the remaining factors for set equality — a shared extra factor is
+   allowed as long as it is present on BOTH arms. Prefer calling
+   `get_valid_contrasts(kg="spoke-genelab", tissue=…)`, which returns only the
+   assays that pass these rules (each flagged `is_clean_contrast`), instead of
+   hand-writing the test below.
+
+PREFERRED: call `get_valid_contrasts(tissue=…)` — it returns the assays that pass these rules, each flagged `is_clean_contrast`, so you do not hand-write the comparability test. The equivalent query, spelled out (also returned as `usage_notes` by `get_schema("spoke-genelab")`):
+
+PREFIX schema: <https://purl.org/okn/frink/kg/spoke-genelab/schema/>
+# Clean single-assay Space-Flight-vs-Ground-Control contrast filter for spoke-genelab.
+# PREFER the get_valid_contrasts tool, which returns these assays already vetted and
+# flagged (is_clean_contrast). This query is the equivalent test, spelled out:
+#  - Rule 1 (direction): keep ONLY Space Flight (arm 1) vs Ground Control (arm 2);
+#    the reverse and every Basal/Vivarium pairing are excluded by pinning both
+#    factor_space values. So log2fc/methylation_diff/lnfc > 0 means UP in flight.
+#  - Rule 2 (WITHIN-assay comparability): the flight arm and the ground arm must
+#    carry the SAME covariates. Keep an assay only if material_id_1 = material_id_2
+#    AND, after stripping the condition labels/codes, factors_1 and factors_2 hold
+#    the SAME set — i.e. NEITHER arm has a covariate the other lacks. This is what
+#    catches a WildType-flight-vs-knockout-ground assay (its factors_1/factors_2
+#    covariate sets differ), which naive filters miss. Strip BEFORE comparing:
+#      labels (case-insensitive): Space/Ground/Basal/Vivarium/Cell-Culture Control
+#      codes (anchored): ^(GC|FLT|VIV|BSL|CC)(_C[0-9]+)?$  e.g. GC, FLT_C1, VIV_C2
+#    The anchored code pattern keeps real factors like "Hardware 1G Ground Control"
+#    or "HLU_IR" (hindlimb-unloading) in the list.
+SELECT DISTINCT ?assay ?material_id_1 ?material_id_2 WHERE {
+  GRAPH <https://purl.org/okn/frink/kg/spoke-genelab> {
+    ?assay schema:factor_space_1 "Space Flight" ;       # direction: SF arm
+           schema:factor_space_2 "Ground Control" ;     # direction: GC arm (not reversed)
+           schema:material_id_1 ?material_id_1 ;
+           schema:material_id_2 ?material_id_2 .
+    FILTER(?material_id_1 = ?material_id_2)              # same biological material
+    # no covariate in the flight arm that the ground arm lacks ...
+    FILTER NOT EXISTS {
+      ?assay schema:factors_1 ?x .
+      FILTER(LCASE(STR(?x)) NOT IN
+          ("space flight","ground control","basal control","vivarium control","cell culture control")
+        && !REGEX(STR(?x), "^(GC|FLT|VIV|BSL|CC)(_C[0-9]+)?$"))
+      FILTER NOT EXISTS { ?assay schema:factors_2 ?x }
+    }
+    # ... and none in the ground arm that the flight arm lacks (symmetric).
+    FILTER NOT EXISTS {
+      ?assay schema:factors_2 ?y .
+      FILTER(LCASE(STR(?y)) NOT IN
+          ("space flight","ground control","basal control","vivarium control","cell culture control")
+        && !REGEX(STR(?y), "^(GC|FLT|VIV|BSL|CC)(_C[0-9]+)?$"))
+      FILTER NOT EXISTS { ?assay schema:factors_1 ?y }
+    }
+  }
+}
+# Then read differential expression for these ?assay via the reified relationship:
+#   ?stmt rdf:subject ?assay ; rdf:predicate schema:MEASURED_DIFFERENTIAL_EXPRESSION_ASmMG ;
+#         rdf:object ?gene ; schema:log2fc ?lfc ; schema:adj_p_value ?p .
+# For pooling TWO separate clean assays ?a and ?b, additionally require their
+# material ids equal and run the same symmetric NOT EXISTS across ?a/?b factors.

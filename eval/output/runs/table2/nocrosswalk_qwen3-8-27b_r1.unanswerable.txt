@@ -1,0 +1,199 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+## Direct answer
+
+**The requested value cannot be produced from the tables provided.** No Phoenix RCM in this graph has an `ssp370` run, and the tables are dataset-catalog metadata (no gridded temperature values), so even the available RCP-era datasets would need to be downloaded and processed to extract a JJA-2070 Phoenix mean.
+
+## Why the data is missing
+
+- **Variable & experiment confirmed.** `tasmax` = "Daily Maximum Near-Surface Air Temperature" [T1]; `ssp370` exists as a CMIP6-era Experiment node [T2].
+- **Phoenix RCMs are CMIP5-era only.** The three RCMs linked to Phoenix (CRCM5, HIRHAM5, REMO2015) are CORDEX models driven by CMIP5 global models. Their recorded experiments are `evaluation`, `historical`, `rcp26`, `rcp45`, `rcp85` — **none include `ssp370`** [T3].
+- **ESGF confirms zero ssp370 datasets.** A targeted ESGF search for `tasmax` + `ssp370` across all 8 RCM × domain pairs covering Phoenix returns **0 datasets** [T4].
+- **What does exist on ESGF.** Without the experiment filter, 112 `tasmax` datasets are found for CRCM5 (100) and HIRHAM5 (12); REMO2015 has none. Experiments present are only `evaluation`, `historical`, `rcp45`, `rcp85` [T5]. The merged T3 × T5 join (on `rcm_name`) shows the same four experiments [T6].
+
+## Key limitation
+
+`ssp370` is a **CMIP6** scenario. The Phoenix RCMs here are **CORDEX / CMIP5-era** models (driven by CanESM2, CNRM-CM5, MPI-ESM-LR, GFDL-ESM2M, EC-EARTH, etc.) that were run under RCP forcing. A 2070 SSP3-7.0 Phoenix estimate would require a **CMIP6-era** regional or global model with an `ssp370` run covering the Phoenix grid cell — none of which appears in T3 or T4.
+
+## What is available as a proxy
+
+The closest existing Phoenix `tasmax` datasets are under **`rcp45`** and **`rcp85`** (mid-century ≈ 2040s–2060s), from CRCM5 (CAM-22, CAM-44, NAM-11, NAM-22, NAM-44) and HIRHAM5 (NAM-44), driven by the CMIP5 models listed in [T3] and catalogued in [T5] [T6]. These are monthly or daily files (4–19 files each, 0.02–0.8 GB) on `cordexesg.dmi.dk`. They would need to be downloaded, subset to the Phoenix grid cell, and averaged over JJA for the 2041–2070 window to yield a temperature estimate — but that processing is outside the scope of these catalog tables.
+
+## Suggested follow-ups
+
+1. *Which CMIP6 global models have `tasmax` (or `tas`) under `ssp370` with grid cells covering Phoenix (≈ 33.4°N, 112.1°W)?*
+2. *What is the JJA mean `tasmax` for Phoenix in 2041–2070 under `rcp45` and `rcp85` from the CRCM5 / HIRHAM5 datasets in T5?*
+3. *Are there any CMIP6-era RCMs (e.g. from the CORDEX-Downscaling or Euro-CORDEX successor projects) that cover Phoenix and have been run under `ssp370`?*
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+## Direct answer
+
+**The specific number of days with tasmax > 35 °C in Dhaka in 2050 under SSP2-4.5 is not stored in any of the provided tables.** Neither ClimatePub4KG (which links papers to models, variables, and scenarios but does not carry numeric findings) nor the ESGF catalogue (which lists downloadable datasets and files, not computed statistics) contains that figure. A direct ESGF search for `tasmax` under `ssp245` returned **0 datasets** [T9], because CORDEX is a CMIP5-era project that uses RCP experiment names, not SSP names.
+
+### What the tables do provide
+
+**Closest available data – CORDEX rcp45 (CMIP5 analogue of SSP2-4.5):**
+- 6 RCMs are linked to Dhaka by COVERS_REGION: CCLM5-0-2, COSMO-crCLIM-v1-1, HIRHAM5, REMO2009, REMO2015, RegCM4-4 [T0].
+- Of those, only **3 RCMs** have daily `tasmax` datasets under `rcp45` on ESGF: **CCLM5-0-2** (EAS-44, 4 driving models), **HIRHAM5** (EAS-44, 1 driving model), and **RegCM4-4** (WAS-44, 6 driving models) – 11 datasets in total [T10] [T13].
+- COSMO-crCLIM-v1-1, REMO2009, and REMO2015 have **no** daily `tasmax` for rcp45 [T10].
+- The 11 datasets comprise **209 NetCDF files** in 5-year chunks spanning 2006–2100, so the year 2050 falls within the `…_20460101-20501231.nc` file for each dataset [T12].
+- Each dataset is ~1.3–3.5 GB; files are hosted on esgf1.dkrz.de, cordexesg.dmi.dk, and esg-cccr.tropmet.res.in [T10] [T12].
+
+**Relevant papers in the literature graph (metadata only, no numeric results in tables):**
+- 41 papers mention Dhaka [T5]; 70 mention `ssp245` [T6]; 52 mention `tasmax` [T7].
+- The intersection (papers touching all three) includes e.g. 10.1038/s41597-026-06877-1 (heat-wave exposure, ssp245) and 10.1029/2020ef001885 (heat-stress indicators, tasmax, CMIP6 models) [T8], but their computed day-counts are not exposed in the graph.
+
+### Why the number cannot be given from these tables
+
+1. **Scenario mismatch:** All Dhaka-covering RCMs run under `rcp45`/`rcp85` (CMIP5), not `ssp245` (CMIP6) [T0] [T9]. rcp45 is the closest analogue but is a different emissions pathway.
+2. **No computed statistics:** The ESGF tables list dataset IDs, file names, sizes, and checksums [T10] [T12]; they do not contain pre-computed exceedance counts. The ClimatePub4KG tables link papers to entities but do not store the papers' numeric results [T5] [T6] [T7] [T8].
+3. **Grid-cell extraction required:** Even with the raw files, the >35 °C day count for Dhaka would need to be computed by selecting the Dhaka grid cell(s) within the EAS-44 or WAS-44 domain and counting days where `tasmax > 308.15 K` in the 2050 file [T12].
+
+### How the tables connect
+
+| Join | Key | Result |
+|---|---|---|
+| T0 (Dhaka RCMs) × T10 (ESGF tasmax/rcp45) | `rcm_name` | 11 rows – 3 RCMs with daily data [T13] |
+| T1 (Bangladesh RCMs) × T10 | `rcm_name` | Same 11 rows [T15] |
+| T0 × T11 (all frequencies) | `rcm_name` | 27 rows (adds mon/sem) [T14] |
+
+### Limitations
+- **rcp45 ≠ ssp245:** The RCP4.5 and SSP2-4.5 pathways diverge after ~2030; a true SSP2-4.5 projection for Dhaka would require CMIP6 global models or a CMIP6-era RCM, neither of which appears in these tables.
+- **3 of 6 Dhaka RCMs lack daily tasmax** for rcp45 [T10].
+- **Domain resolution:** EAS-44 and WAS-44 are ~0.44° and ~0.22° CORDEX domains; Dhaka is a single grid cell or a few cells within them, so the result is sensitive to which cell is chosen.
+- **Papers' numeric results are not in the graph:** The 41 Dhaka papers [T5] and 70 ssp245 papers [T6] are listed by DOI/title/year only; their findings must be read from the full text.
+
+### Suggested follow-up questions
+1. *Which CMIP6 global models produce daily `tasmax` for `ssp245` over the South Asia region, and are any available on ESGF?*
+2. *What do the papers 10.1038/s41597-026-06877-1 and 10.1029/2020ef001885 report about heat-extreme exceedances in South Asia under ssp245?*
+3. *Can the 209 CORDEX rcp45 tasmax files for Dhaka be accessed via OPeNDAP to compute the >35 °C day count for 2050?*
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+## Direct answer
+
+**Cape Town's 2045 annual total precipitation under SSP5-8.5 cannot be retrieved from the available data.** No SSP5-8.5 (`ssp585`) CORDEX precipitation (`pr`) datasets exist on ESGF for any of the 7 RCMs that cover Cape Town, nor for any RCM in the collection at all [T1] [T3]. The tables also contain only dataset metadata (IDs, file counts, sizes), not gridded precipitation values, so no numeric answer can be produced from them.
+
+### Why the data is missing
+
+- **CMIP5-era collection.** All 7 Cape Town RCMs (CCLM4-8-17, CCLM4-8-17-CLM3-5, CRCM5, HIRHAM5, RACMO22T, REMO2009, REMO2015) list only the experiments *evaluation, historical, rcp26, rcp45, rcp85* [T0]. SSP5-8.5 is a CMIP6 scenario and is absent from this CORDEX set.
+- **ESGF confirmation.** A targeted search for `pr` / `ssp585` across the 7 RCMs returned **0 datasets** [T1], and an unrestricted search across all RCMs also returned **0 datasets** [T3]. The 150 `pr` datasets that do exist for these RCMs span only the five CMIP5 experiments [T2].
+
+### What is available instead (closest proxy)
+
+The highest-emissions scenario in this collection is **RCP8.5** (the CMIP5 analogue of SSP5-8.5). Datasets under `rcp85` exist for several of the Cape Town RCMs, e.g.:
+
+- **CCLM4-8-17-CLM3-5** (AUS-44, daily `pr`, driven by ICHEC-EC-EARTH and MPI-M-MPI-ESM-LR; 19 files, ≈2.5–2.6 GB each) [T4]
+- **CCLM4-8-17** (AFR-44, monthly `pr`, driven by CNRM-CERFACS-CNRM-CM5; 10 files, ≈0.13 GB) [T4]
+- **CRCM5** (AFR-44, monthly `pr`, driven by CCCma-CanESM2; 10 files, ≈0.13 GB) [T4]
+- Additional `rcp85` runs for HIRHAM5, RACMO22T, REMO2009, and REMO2015 are listed in T2 (150 datasets total across all five experiments).
+
+These are **not** SSP5-8.5; they are a different scenario from a different model generation (CMIP5 vs. CMIP6) and should not be treated as equivalent.
+
+### Key limitations
+
+- **No precipitation values in the tables.** The ESGF tables store dataset identifiers, file counts, and sizes—not the actual `pr` grid values. Extracting a 2045 annual total for Cape Town would require downloading and processing the NetCDF files, which is outside the scope of these metadata tables.
+- **CMIP5 vs. CMIP6.** RCP8.5 and SSP5-8.5 follow different forcing pathways after ~2020; they are not interchangeable.
+- **Domain ≠ city.** The CORDEX domains (AFR-44, AFR-22, AUS-44) are regional grids; a single Cape Town grid cell must be identified and extracted from the gridded data.
+- **`ECMWF-ERAINT` rows** are reanalysis-driven (`evaluation`), not future projections.
+
+### Suggested follow-up questions
+
+1. *Can you list the RCP8.5 `pr` datasets for Cape Town with their file counts and sizes, so I can download and compute a 2045 annual total as a proxy?*
+2. *Are there any CMIP6 SSP5-8.5 global-model (`pr`) datasets on ESGF that cover the Cape Town region, outside the CORDEX collection?*
+3. *What is the spatial resolution of each Cape Town RCM domain (AFR-44, AFR-22, AUS-44), and which grid cell best represents Cape Town?*
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+## Direct answer
+
+**The specific projected September-2040 Arctic sea-ice extent value under SSP1-2.6 is not stored in any of the provided tables.** Neither ClimatePub4KG (which links papers to variables/experiments/models but does not encode per-year, per-month projected numbers as structured triples) nor the ESGF catalogue (which lists dataset metadata and file paths but not the computed values inside the NetCDF files) contains that figure. [T0] [T13] [T15]
+
+---
+
+### What the tables do provide
+
+**ESGF / CMIP6 raw data (the source from which the value can be computed):**
+- 41 CMIP6 models have `siconc` (sea-ice concentration, 0–1 fraction) datasets under the `ssp126` experiment, totalling 632 dataset records. [T15]
+- The variable is stored in the **SImon** (monthly) and **SIday** (daily) CMIP tables on the ocean grid (`gn`). [T13]
+- September 2040 falls inside the first file of each dataset (e.g. `…_201501-204912.nc`, ~30 MB). [T16]
+- Models with the most ensemble members: CanESM5 (112 records), MPI-ESM1-2-LR (110), EC-Earth3 (83), ACCESS-ESM1-5 (46), IPSL-CM6A-LR (25), UKESM1-0-LL (23), ACCESS-CM2 (22), EC-Earth3-Veg (18), CNRM-CM6-1 (15), MIROC6 (14), and 31 others. [T15]
+- An atmospheric-grid variant `siconca` is also available for 17 models (291 records). [T14]
+
+**Relevant papers (ClimatePub4KG):**
+- *"Enhanced Arctic warming amplification revealed in a low-emission scenario"* (10.1038/s43247-022-00354-4, 2022) – uses ssp126, models ACCESS-ESM1-5, CanESM5, MIROC6, variable `siarean`. [T4] [T18]
+- *"Observationally-constrained projections of September ice-free Arctic by selecting optimal fingerprint strategy"* (10.1007/s00382-026-08088-1, 2026) – thematically closest (September Arctic sea ice), but lists ssp245 and ssp585, **not** ssp126; 12 CMIP6 models, variables `siextentn`/`siarean`. [T6] [T17]
+- 18 papers mention both ssp126 and a sea-ice variable (`si*`). [T10]
+- No paper in the KG is linked to the variable `siconc` specifically. [T2]
+
+**Merged / join tables:**
+- T17 joins the 2026 September-Arctic paper's 12 models with their ESGF siconc/ssp126 availability (all 12 confirmed). [T17]
+- T18 joins the 2022 Arctic-amplification paper's 3 models with ESGF availability. [T18]
+- T19 identifies one concrete dataset at the intersection: HadGEM3-GC31-LL, member r1i1p1f3, SImon, gn. [T19]
+
+---
+
+### How to obtain the actual number
+
+1. **Compute from ESGF data:** Open the `…_201501-204912.nc` file for any of the 41 models, select the September-2040 time step, mask to the Arctic (e.g. lat > 60°N or the standard Arctic definition), and calculate extent = Σ(siconc × areacella). Average across ensemble members for a multi-member mean. [T13] [T16]
+2. **Read the full text** of the 2022 *Communications Earth & Environment* paper (which explicitly studies ssp126 Arctic sea ice) or the 2026 *Climate Dynamics* paper (September Arctic, though for ssp245/ssp585). [T4] [T6]
+
+---
+
+### Limitations
+- `siconc` is a **fraction** (0–1), not a pre-computed area; extent must be derived by multiplying by cell area and summing over the Arctic mask. [T0] [T13]
+- The ESGF tables are **global** datasets; no pre-filtered Arctic-only product is listed. [T13]
+- ClimatePub4KG does not encode per-year, per-month projected values as queryable triples; the `PAPER_HAS_RESULT` property was not successfully retrieved. [T9]
+- The 2026 paper closest to the question (September Arctic sea ice) does **not** use ssp126. [T6]
+- Dataset-usage links between papers and specific ESGF files are sparse; the join is at the model level, not the file level. [T17] [T19]
+
+---
+
+### Suggested follow-up questions
+1. *What is the multi-model mean September 2040 Arctic sea-ice extent across all 41 CMIP6 ssp126 models (computed from siconc)?*
+2. *How does the 2040 September Arctic extent under ssp126 compare to ssp245 and ssp585 for the same 12 models in the 2026 fingerprinting paper?*
+3. *Which CMIP6 models show the largest spread in September 2040 Arctic sea-ice extent under ssp126?*
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+## Direct answer
+
+The 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5 **cannot be read off the available tables**. The tables hold only metadata (dataset identifiers, file names, sizes, access URLs) and no simulation values. The percentile is a derived statistic that must be computed from the raw NetCDF data.
+
+## What the tables do provide
+
+**Variable.** The CF variable for near-surface wind speed is `sfcWind` ("Near-Surface Wind Speed", units m s⁻¹) [T1]. A related daily-maximum variable `sfcWindmax` also exists but is a different quantity.
+
+**Datasets (ESGF).** 43 distinct CORDEX datasets carry daily `sfcWind` under `rcp85` for the 10 RCMs whose domains cover Hamburg [T2] [T4]:
+
+| RCM | Domain(s) | # datasets | Driving GCMs (examples) |
+|---|---|---|---|
+| HIRHAM5 | ARC-44, EUR-11, EUR-44 | 10 | EC-EARTH, CNRM-CM5, IPSL-CM5A-MR, HadGEM2-ES, MPI-ESM-LR, NorESM1-M |
+| RCA4 | EUR-11 | 10 | CNRM-CM5, EC-EARTH, IPSL-CM5A-MR, HadGEM2-ES, MPI-ESM-LR |
+| COSMO-crCLIM-v1-1 | EUR-11 | 9 | CNRM-CM5, EC-EARTH, HadGEM2-ES, MPI-ESM-LR, NorESM1-M |
+| CCLM5-0-6 | EUR-44 | 5 | CNRM-CM5, EC-EARTH, MIROC5, HadGEM2-ES, MPI-ESM-LR |
+| RACMO22E | EUR-44 | 2 | EC-EARTH, HadGEM2-ES |
+| REMO2009 | EUR-44 | 2 | MPI-ESM-LR |
+| REMO2015 | EUR-11 | 2 | CNRM-CM5, IPSL-CM5A-MR |
+| ALADIN52 | EUR-44 | 1 | CNRM-CM5 |
+| CCLM4-8-17 | EUR-44 | 1 | MPI-ESM-LR |
+| WRF341E | EUR-44 | 1 | EC-EARTH |
+
+Each dataset contains 19 five-year files; the one covering 2080 is the `…_20760101-20801231.nc` file [T3]. In total there are 190 files across the 10 sampled datasets, each with HTTP download and OPeNDAP endpoints plus SHA-256 checksums [T3].
+
+**How to compute the value.** For each dataset of interest:
+1. Open the `…_20760101-20801231.nc` file (via OPeNDAP or download; URLs are in T3).
+2. Select the grid cell(s) containing Hamburg (≈ 53.55° N, 9.99° E) on the RCM's native grid.
+3. Extract the 365 (or 366) daily `sfcWind` values for 2080.
+4. Take the 99th percentile (i.e. the value below which 99 % of the daily values fall).
+
+Because 43 datasets span 10 RCMs, multiple driving GCMs, and several ensemble members, the percentile will differ per dataset. You will need to choose a single RCM/member, or compute an ensemble spread.
+
+## Limitations
+
+- **No values in the graph.** ClimatePub4KG and the ESGF search return metadata only; neither stores or computes simulation statistics [T0] [T2].
+- **Sparse dataset coverage.** Of the 22 RCMs linked to Hamburg in ClimatePub4KG, only 10 have rcp85 `sfcWind` datasets on ESGF; ALARO-0, STARS3, WETTREG2013, WRF331F, WRF361H, EPISODES2018, and others have no matching dataset [T2] [T4].
+- **Domain resolution.** EUR-11 (~11 km) and EUR-44 (~44 km) grids both cover Hamburg, but the grid cell containing the city differs in size and may include non-urban cells; the percentile is a grid-cell statistic, not a point observation [T0].
+- **Single variable.** `sfcWind` is the 10-m (or surface) wind speed; if you need gusts or a different height, `sfcWindmax`, `wsgsmax`, or `U10`/`V10` would be the relevant variables [T1].
+
+## Suggested follow-ups
+
+1. "List the OPeNDAP URLs for the 2076–2080 file of every HIRHAM5 rcp85 sfcWind dataset."
+2. "Which papers in ClimatePub4KG use HIRHAM5 or RCA4 with sfcWind under rcp85?"
+3. "What is the ensemble spread (min–max of the 99th percentile) across all 10 RCMs for the Hamburg cell in 2080?" (requires computing from the data files)

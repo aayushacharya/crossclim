@@ -1,0 +1,71 @@
+=== T18-01: How hot will the mean summer (JJA) maximum near-surface air temperature in Phoenix be in 2070 under SSP3-7.0?
+Direct quantitative values for the mean summer (JJA) maximum near-surface air temperature in Phoenix in 2070 under SSP3-7.0 are not directly stored in the climate knowledge graph property lookups. However, 34 global climate models (GCMs) are available that produce daily maximum near-surface air temperature (`tasmax`) under the `ssp370` experiment [T4].
+
+### Climate-Model Side
+- **Models**: 34 GCMs produce `tasmax` under `ssp370` [T4], including models such as `CESM2`, `CanESM5`, `IPSL-CM6A-LR`, `MIROC6`, `UKESM1-0-LL`, and `MRI-ESM2-0`. 
+- **Simulations**: Over 1,200 dataset records (monthly `Amon` and daily `day` frequency tables) covering periods up to 2099 (including 2070) are cataloged across ESGF data nodes [T5], such as `esgf.ceda.ac.uk` [T5]. Access details and netCDF files spanning 2050 to 2099 are available for download and OPeNDAP access [T6].
+
+### Observation Side
+- **City & Variable**: The city `Phoenix` [T0] and the variable `tasmax` (Daily Maximum Near-Surface Air Temperature) [T1] are identified, but no regional climate models (RCMs) covering Phoenix and producing `tasmax` under `ssp370` were found directly linked in the graph [T3].
+
+### How They Connect
+- **Merged Linkage**: Joining the model metadata with ESGF datasets on `source_id` yields records across models such as `UKESM1-0-LL`, `BCC-ESM1`, `KACE-1-0-G`, and `NorESM2-MM` [T7]. 
+- **Limitations**: There are sparse dataset-usage links for specific regional coordinates, no direct RCM coverage for Phoenix under this experiment [T3], and ESGF datasets are global rather than region-specific, requiring local subsetting of global model output to evaluate Phoenix specifically.
+
+=== T18-02: How many days with a daily maximum temperature above 35 °C will Dhaka have in 2050 under SSP2-4.5?
+The available database tables do not provide specific day counts for daily maximum temperatures above 35 °C in Dhaka for the year 2050. However, 35 global climate models produce the required variable (`tasmax`) under the SSP2-4.5 experiment (`ssp245`) [T4].
+
+### Climate-Model Side
+- **Variable**: Daily maximum near-surface air temperature (`tasmax`) [T2].
+- **Models**: 35 global climate models support the `ssp245` experiment and produce `tasmax` [T4], including `CESM2`, `CanESM5`, `IPSL-CM6A-LR`, `EC-Earth3`, and `ACCESS-ESM1-5`.
+
+### Observation Side
+- **Location**: Dhaka is represented as a city entity and Dhaka Division as a country subdivision [T0] [T1].
+- **Regional Models**: Zero regional climate models (RCMs) are currently linked to Dhaka while producing `tasmax` [T3].
+
+### Connection & Limitations
+- **Join Keys**: Connected conceptually via the target city Dhaka [T0] [T1], the variable `tasmax` [T2], and the experiment `ssp245` [T4].
+- **Limitations**: The links are model-level rather than run-level or ensemble-specific, and no regional RCM coverage is linked in the table for Dhaka [T3] [T4].
+
+=== T18-03: What will Cape Town's annual total precipitation be in 2045 under SSP5-8.5?
+While ClimatePub4KG identifies Cape Town (`City`) [T0] and 7 CORDEX regional climate models covering it (`CCLM4-8-17`, `CCLM4-8-17-CLM3-5`, `CRCM5`, `HIRHAM5`, `RACMO22T`, `REMO2009`, `REMO2015`) [T2], none of these RCMs are directly linked to the `ssp585` experiment for precipitation (`pr`) [T1]. Instead, annual precipitation projections for 2045 under SSP5-8.5 must be obtained from global climate models.
+
+### Climate-Model Side
+* **Global Climate Models**: 40 CMIP6 models produce precipitation (`pr`) under the `ssp585` experiment [T3], including **CanESM5**, **CESM2**, **UKESM1-0-LL**, **MPI-ESM1-2-HR**, and **EC-Earth3**.
+* **RCM Status**: 7 RCMs cover Cape Town [T2], but 0 are linked to `pr` under `ssp585` [T1].
+
+### Observation & ESGF Side
+* **ESGF Datasets**: Over 1,500 matching CMIP6 dataset records provide `pr` under `ssp585` across 40 models, such as **UKESM1-0-LL** and **KACE-1-0-G** [T4].
+* **Files & Access**: 6 specific ESGF files for models like **UKESM1-0-LL** (e.g., ensemble member `r13i1p1f2` across 3-hourly and daily frequencies) provide data covering the year 2045 via THREDDS and OPeNDAP links [T5].
+
+### Connection & Limitations
+* **Join Keys & Merged Tables**: Joining CMIP6 models producing `pr` in `ssp585` (table T3) with ESGF datasets (table T4) on `source_id` yields 15 matching records for **UKESM1-0-LL** and **KACE-1-0-G** (table T6).
+* **Limitations**: CORDEX regional models lack pre-filtered SSP5-8.5 links in ClimatePub4KG [T1], and ESGF datasets are global rather than specifically tailored to Cape Town, requiring spatial subsetting or custom downscaling.
+
+=== T18-04: Under SSP1-2.6, what will the September mean Arctic sea-ice extent be in 2040?
+Direct numerical values for the 2040 September mean Arctic sea-ice extent under SSP1-2.6 are not directly tabulated; instead, raw sea-ice concentration (`siconc`) model outputs must be retrieved and integrated [T0] [T1]. There are 40 CMIP6 models providing SSP1-2.6 sea-ice concentration (`siconc`) datasets in the `SImon` table (such as CanESM5, EC-Earth3, MPI-ESM1-2-LR, ACCESS-ESM1-5, and UKESM1-1-LL) totaling 431 dataset records [T0] [T1]. 
+
+### Climate-Model Side
+- **Models and Datasets**: 40 models provide `siconc` under `ssp126` in `SImon` [T0]. Specific member datasets are available, for instance, from UKESM1-1-LL and UKESM1-0-LL [T1].
+- **Files**: Files covering the year 2040 (e.g., netCDF files spanning `201501-204912`) are accessible on ESGF nodes like `esgf.ceda.ac.uk` [T2].
+
+### Observation Side
+- No direct observational or reanalysis datasets were queried or linked in this search to calculate absolute extent anomalies directly from observations [T0].
+
+### Connection and Limitations
+- **Join Keys & Linkage**: Datasets are linked via ESGF search criteria matching `source_id`, `experiment_id` (`ssp126`), `variable_id` (`siconc`), and `table_id` (`SImon`) [T0] [T1]. 
+- **Limitations**: `siconc` represents sea-ice area fraction rather than direct sea-ice extent; calculating extent requires post-processing grid cell areas where concentration exceeds a 15% threshold. Furthermore, results rely on model-level availability rather than pre-computed metric values.
+
+=== T18-05: Give me the 99th-percentile daily near-surface wind speed for Hamburg in 2080 under RCP8.5.
+Under the RCP8.5 scenario, daily near-surface wind speed (`sfcWind`) projections for Hamburg in 2080 are available from 40 matching ESGF CORDEX datasets spanning 10 regional climate models [T2]. However, the specific 99th-percentile wind speed value cannot be computed directly from the metadata tables alone.
+
+### Climate Model Side
+- **RCMs covering Hamburg**: Table T0 lists 22 regional climate models linked to Hamburg (`ALADIN52`, `ALARO-0`, `CCLM4-8-17`, `CCLM5-0-6`, `CCLM5-0-9-NEMOMED12-3-6`, `COSMO-crCLIM-v1-1`, `CRCM5-SN`, `EPISODES2018`, `HIRHAM5`, `ICON-2024-01`, `ICON2-6-6`, `MAR36`, `RACMO22E`, `RCA4`, `REMO2009`, `REMO2015`, `RegCM4-2`, `STARS3`, `WETTREG2013`, `WRF331F`, `WRF341E`, `WRF361H`) [T0].
+- **ESGF Datasets**: 40 active daily `sfcWind` datasets under `rcp85` are available across 10 matching models (`ALADIN52`, `CCLM4-8-17`, `CCLM5-0-6`, `COSMO-crCLIM-v1-1`, `HIRHAM5`, `RACMO22E`, `RCA4`, `REMO2009`, `REMO2015`, `WRF341E`) [T1].
+
+### Observation Side
+- No observational station data tables or localized empirical percentile tables are present in the provided evidence.
+
+### Connection and Limitations
+- **Join Keys**: Tables T0 and T1 were successfully merged on `rcm_name` to produce 40 intersecting records [T2].
+- **Limitations**: The ESGF datasets provide file references, sizes, and data nodes (e.g., `esgf1.dkrz.de`, `cordexesg.dmi.dk`), but lack pre-calculated statistical indices like the 99th percentile for specific target years such as 2080. Furthermore, several models from Table T0 (such as `ALARO-0`, `CRCM5-SN`, and `WETTREG2013`) have no published daily `sfcWind` RCP8.5 datasets in Table T1 [T0] [T1].
